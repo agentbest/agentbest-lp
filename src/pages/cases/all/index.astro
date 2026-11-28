@@ -1,0 +1,30 @@
+---
+// src/pages/cases/all/index.astro … 転職事例の全件一覧の目次（2026-11-29）。仕組みは src/lib/allArticles.ts
+import Layout from '../../../layouts/Layout.astro';
+import Header from '../../../components/Header.astro';
+import AllArticlesIndex from '../../../components/AllArticlesIndex.astro';
+import { casesAllPages } from '../../../lib/allArticles';
+
+const casePages = casesAllPages();
+const total = casePages.reduce((n, p) => n + p.count, 0);
+const title = '転職事例集の事例一覧｜全事例を領域・パターン別に';
+const description = `転職事例集の全${total.toLocaleString()}件を、領域・異動パターンごとに一覧にしています。`;
+---
+<Layout title={title} description={description}>
+  <Header />
+  <section class="all">
+    <nav class="breadcrumb" aria-label="パンくず"><a href="/cases/">転職事例集</a><span>/</span><span>事例一覧</span></nav>
+    <h1>事例一覧</h1>
+    <p class="lead">転職事例集のすべての事例を、領域・異動パターンごとに並べた一覧です。転職メディアの記事は<a href="/media/all/">記事一覧</a>にあります。</p>
+    <AllArticlesIndex blocks={[
+      { title: '転職事例集', base: '/cases/all/', unit: '件', pages: casePages, note: '領域・異動パターンごとに並べています。' },
+    ]} />
+  </section>
+</Layout>
+<style>
+  .all { max-width: 960px; margin: 0 auto; padding: 32px 16px 64px; line-height: 1.8; color: #24292f; }
+  .breadcrumb { font-size: .85rem; color: #6b7684; display: flex; flex-wrap: wrap; gap: .4em; }
+  .breadcrumb a { color: #6b7684; }
+  h1 { font-size: 1.5rem; margin: .4em 0; }
+  .lead { color: #454e59; }
+</style>

@@ -1,0 +1,20 @@
+---
+// src/pages/media/all/[page].astro … 全記事一覧の各ページ（ハブごと・1ページ最大1,000本）。仕組みは src/lib/allArticles.ts
+import { getCollection } from 'astro:content';
+import Layout from '../../../layouts/Layout.astro';
+import Header from '../../../components/Header.astro';
+import AllArticlesPage from '../../../components/AllArticlesPage.astro';
+import { mediaAllPages } from '../../../lib/allArticles';
+
+export async function getStaticPaths() {
+  const pages = mediaAllPages(await getCollection('media'));
+  return pages.map((page) => ({ params: { page: String(page.no) }, props: { page, pages } }));
+}
+const { page, pages } = Astro.props;
+const title = `転職メディアの全記事一覧（${page.no}／${pages.length}ページ）`;
+const description = `転職メディアの記事を職種・業界・企業のカテゴリごとに一覧にしたページです（${page.no}／${pages.length}ページ・${page.count.toLocaleString()}本）。`;
+---
+<Layout title={title} description={description}>
+  <Header />
+  <AllArticlesPage page={page} pages={pages} base="/media/all/" rootLabel="転職メディア" rootHref="/media/" unit="本" />
+</Layout>

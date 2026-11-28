@@ -1,0 +1,32 @@
+---
+// 「記事一覧」の目次ページ（/media/all/・/cases/all/）の本体。各ページに何が載っているかを出す
+import type { ListPage } from '../lib/allArticles';
+import { pageSummary } from '../lib/allArticles';
+export interface Props {
+  blocks: { title: string; base: string; unit: string; pages: ListPage[]; note: string }[];
+}
+const { blocks } = Astro.props;
+---
+{blocks.map((b) => (
+  <section class="blk">
+    <h2>{b.title}<span class="n">{b.pages.reduce((n, p) => n + p.count, 0).toLocaleString()}{b.unit}</span></h2>
+    <p class="note">{b.note}</p>
+    <ol class="plist">
+      {b.pages.map((p) => (
+        <li>
+          <a href={`${b.base}${p.no}/`}>{p.no}ページ目（{p.count.toLocaleString()}{b.unit}）</a>
+          <ul class="sum">{pageSummary(p).map((s) => <li>{s}</li>)}</ul>
+        </li>
+      ))}
+    </ol>
+  </section>
+))}
+<style>
+  .blk h2 { font-size: 1.2rem; margin: 2em 0 .4em; padding: .3em .8em; border-left: 5px solid #1c1c2e; background: #f6f8fa; border-radius: 4px; }
+  .n { margin-left: .5em; font-size: .8rem; color: #6b7684; font-weight: 400; }
+  .note { color: #454e59; font-size: .92rem; }
+  .plist { padding-left: 0; list-style: none; }
+  .plist > li { margin: 1em 0; padding: .8em 1em; border: 1px solid #d8dde3; border-radius: 8px; }
+  .plist > li > a { font-weight: 700; color: #1c1c2e; }
+  .sum { margin: .4em 0 0; padding-left: 1.2em; font-size: .82rem; color: #57606a; line-height: 1.7; }
+</style>

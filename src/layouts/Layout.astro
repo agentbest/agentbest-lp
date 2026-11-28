@@ -91,6 +91,13 @@ const ogImage = image ? new URL(image, Astro.site).href : undefined;
     {showNetworkFooter && (
       <footer style="background:var(--ink);color:var(--paper);margin-top:64px;padding:8px 0 40px">
         <div class="wrap">
+          {/* 全記事・全事例へ3クリックで届くように、/media・/cases の全ページから記事一覧へつなぐ（2026-11-29） */}
+          <nav aria-label="記事一覧" style="display:flex;flex-wrap:wrap;gap:.4em 1.6em;padding:20px 0 4px;font-size:14px">
+            <a href="/media/all/" style="color:var(--paper);font-weight:700">記事一覧</a>
+            <a href="/cases/all/" style="color:var(--paper);font-weight:700">転職事例の一覧</a>
+            <a href="/media/" style="color:var(--paper)">転職メディア</a>
+            <a href="/cases/" style="color:var(--paper)">転職事例集</a>
+          </nav>
           <Fragment set:html={siteNetworkHtml} />
           <p style="margin:24px 0 0;font-size:12px;opacity:.6">&copy; 株式会社エージェントベスト（有料職業紹介事業 許可番号 13-ユ-316964）</p>
         </div>

@@ -1,0 +1,34 @@
+---
+// src/pages/media/all/index.astro … 全記事一覧の目次（2026-11-29）。
+// 全ページ共通フッター（Layout.astro）からここへ → 各ページ → 記事 の3クリックで全記事に届く。仕組みは src/lib/allArticles.ts
+import { getCollection } from 'astro:content';
+import Layout from '../../../layouts/Layout.astro';
+import Header from '../../../components/Header.astro';
+import AllArticlesIndex from '../../../components/AllArticlesIndex.astro';
+import { mediaAllPages, casesAllPages } from '../../../lib/allArticles';
+
+const mediaPages = mediaAllPages(await getCollection('media'));
+const casePages = casesAllPages();
+const total = mediaPages.reduce((n, p) => n + p.count, 0);
+const title = '転職メディアの記事一覧｜全記事を職種・業界・企業別に';
+const description = `転職メディアの全${total.toLocaleString()}本と転職事例集の全事例を、カテゴリごとに一覧にしています。`;
+---
+<Layout title={title} description={description}>
+  <Header />
+  <section class="all">
+    <nav class="breadcrumb" aria-label="パンくず"><a href="/media/">転職メディア</a><span>/</span><span>記事一覧</span></nav>
+    <h1>記事一覧</h1>
+    <p class="lead">転職メディアと転職事例集に載せているすべての記事を、カテゴリごとに並べた一覧です。探し方が決まっていれば<a href="/media/">メディアトップ</a>のカテゴリや検索のほうが早いです。</p>
+    <AllArticlesIndex blocks={[
+      { title: '転職メディア', base: '/media/all/', unit: '本', pages: mediaPages, note: '職種・業界・企業のハブごとに並べています。' },
+      { title: '転職事例集', base: '/cases/all/', unit: '件', pages: casePages, note: '領域・異動パターンごとに並べています。' },
+    ]} />
+  </section>
+</Layout>
+<style>
+  .all { max-width: 960px; margin: 0 auto; padding: 32px 16px 64px; line-height: 1.8; color: #24292f; }
+  .breadcrumb { font-size: .85rem; color: #6b7684; display: flex; flex-wrap: wrap; gap: .4em; }
+  .breadcrumb a { color: #6b7684; }
+  h1 { font-size: 1.5rem; margin: .4em 0; }
+  .lead { color: #454e59; }
+</style>

@@ -1,0 +1,82 @@
+---
+// 「記事一覧」の1ページ（/media/all/{n}/・/cases/all/{n}/）の本体。ページ割りは src/lib/allArticles.ts
+import type { ListPage } from '../lib/allArticles';
+export interface Props {
+  page: ListPage;
+  pages: ListPage[];
+  /** '/media/all/' or '/cases/all/' */
+  base: string;
+  rootLabel: string;
+  rootHref: string;
+  unit: string;
+}
+const { page, pages, base, rootLabel, rootHref, unit } = Astro.props;
+const listLabel = unit === "件" ? "事例一覧" : "記事一覧";
+// セクションをグループ見出しごとにまとめる
+const groups: { name: string; sections: typeof page.sections }[] = [];
+for (const s of page.sections) {
+  if (!groups.length || groups[groups.length - 1].name !== s.group) groups.push({ name: s.group, sections: [] });
+  groups[groups.length - 1].sections.push(s);
+}
+---
+<section class="all">
+  <nav class="breadcrumb" aria-label="パンくず">
+    <a href={rootHref}>{rootLabel}</a><span>/</span><a href={base}>{listLabel}</a><span>/</span><span>{page.no}ページ目</span>
+  </nav>
+  <h1>{rootLabel}の{unit === '件' ? '全事例' : '全記事'}一覧（{page.no}／{pages.length}）</h1>
+  <p class="lead">このページには{page.count.toLocaleString()}{unit}を載せています。カテゴリごとの並びです。</p>
+
+  <nav class="pages" aria-label="一覧のページ">
+    {pages.map((p) => (p.no === page.no
+      ? <span class="now">{p.no}</span>
+      : <a href={`${base}${p.no}/`}>{p.no}</a>))}
+  </nav>
+
+  <nav class="toc" aria-label="このページの目次">
+    <ul>
+      {page.sections.map((s) => <li><a href={`#${s.key}`}>{s.heading}<span class="n">{s.items.length}</span></a></li>)}
+    </ul>
+  </nav>
+
+  {groups.map((g) => (
+    <div class="group">
+      <h2>{g.name}</h2>
+      {g.sections.map((s) => (
+        <section class="sec" id={s.key}>
+          <h3>{s.href ? <a href={s.href}>{s.heading}</a> : s.heading}<span class="n">{s.items.length}{unit}</span></h3>
+          <ul class="links">
+            {s.items.map((it) => <li><a href={it.href}>{it.title}</a></li>)}
+          </ul>
+        </section>
+      ))}
+    </div>
+  ))}
+
+  <nav class="pages" aria-label="一覧のページ">
+    {pages.map((p) => (p.no === page.no
+      ? <span class="now">{p.no}</span>
+      : <a href={`${base}${p.no}/`}>{p.no}</a>))}
+  </nav>
+  <p class="back"><a href={base}>{listLabel}のトップへ</a>　<a href={rootHref}>{rootLabel}のトップへ</a></p>
+</section>
+
+<style>
+  .all { max-width: 960px; margin: 0 auto; padding: 32px 16px 64px; line-height: 1.8; color: #24292f; }
+  .breadcrumb { font-size: .85rem; color: #6b7684; display: flex; flex-wrap: wrap; gap: .4em; }
+  .breadcrumb a { color: #6b7684; }
+  h1 { font-size: 1.5rem; margin: .4em 0; }
+  .lead { color: #454e59; }
+  .pages { display: flex; flex-wrap: wrap; gap: .4em; margin: 1.2em 0; }
+  .pages a, .pages .now { min-width: 2.4em; text-align: center; padding: .3em .7em; border: 1px solid #d8dde3; border-radius: 6px; text-decoration: none; color: #1c1c2e; font-weight: 700; }
+  .pages .now { background: #1c1c2e; color: #fff; border-color: #1c1c2e; }
+  .toc ul { list-style: none; padding: 0; margin: 0; display: flex; flex-wrap: wrap; gap: .3em .9em; font-size: .85rem; }
+  .toc a { color: #1c1c2e; }
+  .n { margin-left: .35em; font-size: .75rem; color: #6b7684; font-weight: 400; }
+  h2 { font-size: 1.2rem; margin: 2em 0 .4em; padding: .3em .8em; border-left: 5px solid #1c1c2e; background: #f6f8fa; border-radius: 4px; }
+  h3 { font-size: 1rem; margin: 1.4em 0 .3em; }
+  h3 a { color: #1c1c2e; }
+  .links { margin: 0; padding-left: 1.2em; font-size: .9rem; columns: 2 360px; column-gap: 2em; }
+  .links li { break-inside: avoid; margin: .1em 0; }
+  .links a { color: #24292f; overflow-wrap: anywhere; }
+  .back { margin-top: 2em; font-size: .9rem; }
+</style>
