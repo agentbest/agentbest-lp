@@ -15,6 +15,9 @@
     { "source": "/choukiintern-1/", "destination": "https://infra.agent-best.net/", "permanent": true },
     { "source": "/choukiintern-1/:path+/", "destination": "https://infra.agent-best.net/", "permanent": true },
 
+    { "source": "/media/ma-news/", "destination": "https://www.matenshoku.com/ma-news/", "permanent": true },
+    { "source": "/media/ma-news/:path+/", "destination": "https://www.matenshoku.com/ma-news/:path+/", "permanent": true },
+
     { "source": "/media/hub/product-manager-career-guide/", "destination": "/media/hub/product-manager/", "permanent": true },
     { "source": "/media/hub/saas-sales-salary/", "destination": "/media/hub/saas-sales/", "permanent": true },
 

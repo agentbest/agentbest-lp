@@ -17,11 +17,7 @@ import { getMediaGroups, hubLabel } from '../../lib/mediaTaxonomy';
 import { getTagGroups } from '../../lib/mediaTags';
 
 const posts = await getCollection('media');
-// M&Aニュース（適時開示の自動まとめ）。記事とは別コレクション
-const news = await getCollection('news');
-const newsLatest = news.length
-  ? news.reduce((d, p) => (p.data.pubDate > d ? p.data.pubDate : d), new Date(0))
-  : null;
+// M&Aニュースは 2026-12-04 に www.matenshoku.com/ma-news/ へ引っ越した（jobs-front で日次生成）
 const fmtDate = (d) => `${d.getFullYear()}.${String(d.getMonth() + 1).padStart(2, '0')}.${String(d.getDate()).padStart(2, '0')}`;
 const { jobGroups, industryGroups, companyHubs } = getMediaGroups(posts);
 // タグはハブと直交する横断の分類。定義は src/lib/mediaTags.ts
@@ -98,7 +94,7 @@ const description =
         <li><a href="#company">企業から探す</a></li>
         <li><a href="#tag">タグから探す</a></li>
         <li><a class="tab-alt" href="/media/companies/">企業名50音</a></li>
-        <li><a class="tab-alt" href="/media/ma-news/">M&Aニュース</a></li>
+        <li><a class="tab-alt" href="https://www.matenshoku.com/ma-news/">M&Aニュース</a></li>
         <li><a class="tab-alt" href="/cases/">転職事例集</a></li>
         <li><a class="tab-alt" href="/media/all/">記事一覧</a></li>
       </ul>
@@ -224,17 +220,15 @@ const description =
 
         <!-- ===== M&Aニュース ===== -->
         <!-- 適時開示の自動まとめ。記事とは毛色が違うので、カテゴリと並べず末尾に導線1本だけ置く -->
-        {news.length > 0 && (
-          <p class="news-link">
-            <a href="/media/ma-news/">
+        <p class="news-link">
+            <a href="https://www.matenshoku.com/ma-news/">
               <span class="nl-label">M&Aニュース</span>
               <span class="nl-note">
-                上場企業の適時開示から日次で自動更新（{news.length.toLocaleString()}件{newsLatest && ` ／ 最終更新 ${fmtDate(newsLatest)}`}）
+                上場企業の適時開示から日次で自動更新（M&A転職サイトに掲載）
               </span>
               <span class="nl-arrow">→</span>
             </a>
           </p>
-        )}
 
         <ShareButtons title={title} label="このページをシェア" />
 
