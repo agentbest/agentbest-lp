@@ -5,6 +5,7 @@
 import Layout from '../../layouts/Layout.astro';
 import Header from '../../components/Header.astro';
 import ShareButtons from '../../components/ShareButtons.astro';
+import CaseHero from '../../components/CaseHero.astro';
 import { CASES, PATTERN_BY_SLUG, casesOfPattern } from '../../lib/cases';
 import { jobsGroupOfCaseArea, jobsGroupUrl } from '../../lib/jobsLink';
 import CaseJobs from '../../components/CaseJobs.astro';
@@ -52,6 +53,7 @@ const breadcrumbLd = {
     <p class="eyebrow">{item.areaLabel}／{pattern.label}</p>
     <h1>{item.title}</h1>
     <p class="sub">{item.subtitle}</p>
+    <CaseHero pattern={pattern} variant="a" />
 
     <table class="facts">
       <tbody>

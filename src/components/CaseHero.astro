@@ -1,0 +1,33 @@
+---
+import type { CasePattern } from '../lib/cases';
+
+interface Props {
+  pattern: CasePattern;
+  variant: 'a' | 'b';
+}
+
+const { pattern, variant } = Astro.props;
+const src = `/images/cases/${pattern.area}/${pattern.slug}-${variant}.webp`;
+---
+
+<figure class="case-hero">
+  <img {src} width="1280" height="720" alt="" decoding="async" />
+  <figcaption>転職事例のイメージ</figcaption>
+</figure>
+
+<style>
+  .case-hero {
+    margin: 24px 0;
+  }
+  img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: 12px;
+  }
+  figcaption {
+    margin-top: 6px;
+    color: #475569;
+    font-size: 0.75rem;
+  }
+</style>
