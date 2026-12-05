@@ -14,6 +14,7 @@ import MediaCard from '../../components/MediaCard.astro';
 import { hubLabel, groupOf, CATEGORY_LABEL, companySortKey, getMediaGroups } from '../../lib/mediaTaxonomy';
 import { getTagGroups, liveTagsOf } from '../../lib/mediaTags';
 import { jobsUrl, jobsGroupOf, jobsGroupUrl, JOBS_URL, SKILL_URL } from '../../lib/jobsLink';
+import eigyoCareerMedia from '../../data/eigyo-career-media.json';
 // 企業記事 → 求人サイトの企業ページ（node tools/jobsite-companies/fetch.mjs で作る）
 import jobsiteCompanies from '../../data/jobsite-companies.json';
 
@@ -103,6 +104,16 @@ const tags = liveTagsOf(post, liveTags);
 /* シェア先に渡すURL。相対だと共有先で解決できないので絶対URLにする */
 const shareUrl = new URL(`/media/${post.slug}/`, Astro.site).href;
 
+// 営業系ハブの記事 → 営業転職 Career の同じ職種の記事3本（記事ごとにずらして、向こうの記事にまんべんなくリンクが付くようにする）
+const eigyo = (eigyoCareerMedia as Record<string, { label: string; hub: string; articles: { slug: string; title: string }[] }>)[post.data.hub ?? ''];
+const EIGYO_BASE = 'https://www.eigyotenshoku.com/career-media/';
+const eigyoPicks = (() => {
+  if (!eigyo || eigyo.articles.length === 0) return [];
+  let h = 0;
+  for (const ch of post.slug) h = (h * 31 + ch.charCodeAt(0)) >>> 0;
+  const n = eigyo.articles.length, k = Math.min(3, n);
+  return Array.from({ length: k }, (_, i) => eigyo.articles[(h + i * Math.max(1, Math.floor(n / k))) % n]);
+})();
 const relatedSlugs = new Set([post.slug, ...related.map((r) => r.slug)]);
 const myIndex = Math.max(0, hubMates.findIndex((p) => p.slug === post.slug));
 const sameHub = [];
@@ -214,6 +225,18 @@ const sideCats = isCompany
             <li><a href={`/media/tag/${t.slug}/`}>{t.label}</a></li>
           ))}
         </ul>
+      </section>
+    )}
+
+    {eigyoPicks.length > 0 && (
+      <section class="eigyo-cm">
+        <h2 class="block-title">{eigyo.label}をもっと知る（営業転職 Career）</h2>
+        <ul>
+          {eigyoPicks.map((a) => (
+            <li><a href={`${EIGYO_BASE}${a.slug}/`}>{a.title}</a></li>
+          ))}
+        </ul>
+        <p class="more"><a href={`${EIGYO_BASE}${eigyo.hub}`}>{eigyo.label}の記事一覧を見る →</a></p>
       </section>
     )}
 
@@ -388,7 +411,11 @@ const sideCats = isCompany
   .media-article hr { border: none; border-top: 1px solid #e6e9ec; margin: 2.5em 0; }
   .media-article strong { color: #1c1c2e; }
   /* 関連記事・同じハブの記事。一覧ページと同じ「タイトル＋説明文」の見せ方に揃えている */
-  .media-article .related, .media-article .same-hub, .media-article .tags { margin-top: 2.8rem; }
+  .media-article .related, .media-article .same-hub, .media-article .tags, .media-article .eigyo-cm { margin-top: 2.8rem; }
+  .media-article .eigyo-cm ul { list-style: none; padding: 0; margin: .9em 0 0; border-top: 1px solid #e6e9ec; }
+  .media-article .eigyo-cm li { margin: 0; border-bottom: 1px solid #e6e9ec; }
+  .media-article .eigyo-cm li a { display: block; padding: .8em .2em; color: #24292f; text-decoration: none; font-weight: 600; line-height: 1.6; }
+  .media-article .eigyo-cm li a:hover { color: #1f6feb; }
   /* タグ。ハブ（縦）と違ってカテゴリ横断で飛べる導線なので、丸いチップで見た目を分けている */
   .media-article .tag-cloud { list-style: none; padding: 0; margin: .9em 0 0; display: flex; flex-wrap: wrap; gap: 7px; }
   .media-article .tag-cloud li { margin: 0; }

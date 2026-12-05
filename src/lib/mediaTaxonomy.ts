@@ -180,6 +180,15 @@ export const HUB_SITE: Record<string, { label: string; href: string }> = {
     label: 'ファーム出身者の次のキャリア（50代）',
     href: 'https://consultingcareerchange50.agent-best.net/',
   },
+  // 営業系のハブ → 営業転職 Career（www.eigyotenshoku.com/career-media/）の同じ職種の一覧。
+  // 2026-12-05 営業転職の記事が未インデックスだったので、登録の多い www から見つけてもらう導線として足した。
+  // 記事ページ側の「営業転職 Career の記事」枠は src/data/eigyo-career-media.json（記事を足したら作り直す）。
+  'saas-sales': { label: '営業転職 Career｜SaaS営業の記事', href: 'https://www.eigyotenshoku.com/career-media/industry/saas/' },
+  'inside-sales': { label: '営業転職 Career｜インサイドセールスの記事', href: 'https://www.eigyotenshoku.com/career-media/style/inside-sales/' },
+  'enterprise-sales': { label: '営業転職 Career｜エンタープライズ営業の記事', href: 'https://www.eigyotenshoku.com/career-media/style/enterprise/' },
+  'partner-sales': { label: '営業転職 Career｜代理店営業・アライアンスの記事', href: 'https://www.eigyotenshoku.com/career-media/style/partner-sales/' },
+  presales: { label: '営業転職 Career｜技術営業・プリセールスの記事', href: 'https://www.eigyotenshoku.com/career-media/style/presales/' },
+  'customer-success': { label: '営業転職 Career｜カスタマーサクセスの記事', href: 'https://www.eigyotenshoku.com/career-media/style/customer-success/' },
   // 未経験→エンジニア（engineertenshoku.com）と学生キャリア支援（student.agent-best.net）は
   // 対応する職種・業界ハブが無いため意図的に繋いでいない。近いハブに寄せると読み手がずれる。
 };

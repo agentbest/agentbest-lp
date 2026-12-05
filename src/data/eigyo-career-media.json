@@ -1,0 +1,746 @@
+{
+ "saas-sales": {
+  "label": "SaaS営業",
+  "hub": "industry/saas/",
+  "articles": [
+   {
+    "slug": "saas-sales-agent",
+    "title": "SaaS・ITの営業への転職でエージェントに相談するとき｜伝える希望の整理"
+   },
+   {
+    "slug": "saas-sales-appointment",
+    "title": "SaaS・ITの営業のアポの取り方｜新規の商談をつくる手順"
+   },
+   {
+    "slug": "saas-sales-big-vs-venture",
+    "title": "SaaS・ITの営業は大手とベンチャーで何が違うか｜裁量・年収・育ち方"
+   },
+   {
+    "slug": "saas-sales-career-path",
+    "title": "SaaS・ITの営業のキャリアパス｜3年後・5年後・10年後の選択肢"
+   },
+   {
+    "slug": "saas-sales-certification",
+    "title": "SaaS・ITの営業に役立つ資格｜評価されるものと後回しでよいもの"
+   },
+   {
+    "slug": "saas-sales-company-choice",
+    "title": "SaaS・ITの営業の会社の選び方｜商材・顧客・評価の3点で比べる"
+   },
+   {
+    "slug": "saas-sales-customers",
+    "title": "SaaS・ITの営業の顧客｜決裁者と商談相手の違いを知る"
+   },
+   {
+    "slug": "saas-sales-daily",
+    "title": "SaaS・ITの営業の1日｜時間の使い方と繁忙期の例"
+   },
+   {
+    "slug": "saas-sales-evaluation",
+    "title": "SaaS・ITの営業はどう評価されるのか｜見られる数字と昇格の条件"
+   },
+   {
+    "slug": "saas-sales-fifties",
+    "title": "50代でSaaS・ITの営業に転職する｜経験を生かせる求人の探し方"
+   },
+   {
+    "slug": "saas-sales-first-90-days",
+    "title": "SaaS・ITの営業に転職して最初の3か月｜立ち上がりで見られること"
+   },
+   {
+    "slug": "saas-sales-first-year",
+    "title": "SaaS・ITの営業の1年目｜最初の1年で身につけたいこと"
+   },
+   {
+    "slug": "saas-sales-fit",
+    "title": "SaaS・ITの営業に向いている人｜成果を出す人の共通点"
+   },
+   {
+    "slug": "saas-sales-forties",
+    "title": "40代でSaaS・ITの営業に転職する｜管理職か現場かの選び方"
+   },
+   {
+    "slug": "saas-sales-from-other-sales",
+    "title": "他業界の営業からSaaS・ITの営業へ｜経験の生かし方と最初につまずく点"
+   },
+   {
+    "slug": "saas-sales-future",
+    "title": "SaaS・ITの営業の将来性｜業界の変化と営業の役割の変わり方"
+   },
+   {
+    "slug": "saas-sales-glossary",
+    "title": "SaaS・ITの営業でよく使う言葉｜転職前に押さえたい業界用語"
+   },
+   {
+    "slug": "saas-sales-hard",
+    "title": "SaaS・ITの営業はきついのか｜大変さの中身と入社前に確かめること"
+   },
+   {
+    "slug": "saas-sales-hearing",
+    "title": "SaaS・ITの営業のヒアリング｜顧客に最初に聞くことと聞き方"
+   },
+   {
+    "slug": "saas-sales-incentive",
+    "title": "SaaS・ITの営業のインセンティブ｜固定給と歩合の比率を求人票で確かめる"
+   },
+   {
+    "slug": "saas-sales-inexperienced",
+    "title": "未経験からSaaS・ITの営業になるには｜採用側が見るところと準備"
+   },
+   {
+    "slug": "saas-sales-interview",
+    "title": "SaaS・ITの営業の面接で聞かれること｜質問の意図と答え方"
+   },
+   {
+    "slug": "saas-sales-job-posting",
+    "title": "SaaS・ITの営業の求人票の見方｜仕事内容・給与・評価の欄で確かめること"
+   },
+   {
+    "slug": "saas-sales-kpi",
+    "title": "SaaS・ITの営業が追う数字｜KPIの例と目標の立て方"
+   },
+   {
+    "slug": "saas-sales-lost-deal",
+    "title": "SaaS・ITの営業で失注する理由｜商談の振り返り方"
+   },
+   {
+    "slug": "saas-sales-manager",
+    "title": "SaaS・ITの営業マネージャーへの転職｜求められるマネジメント経験"
+   },
+   {
+    "slug": "saas-sales-motivation",
+    "title": "SaaS・ITの営業の志望動機｜「なぜこの業界か」を自分の言葉で書く"
+   },
+   {
+    "slug": "saas-sales-next-career",
+    "title": "SaaS・ITの営業経験を活かせる転職先｜評価される業界と職種"
+   },
+   {
+    "slug": "saas-sales-promotion",
+    "title": "SaaS・ITの営業で管理職になるまで｜昇進の時期と求められる実績"
+   },
+   {
+    "slug": "saas-sales-proposal",
+    "title": "SaaS・ITの営業の提案の組み立て方｜顧客の課題から逆算する"
+   },
+   {
+    "slug": "saas-sales-quit-or-stay",
+    "title": "SaaS・ITの営業を辞めたいとき｜辞める前に整理する3つのこと"
+   },
+   {
+    "slug": "saas-sales-quit-reason",
+    "title": "SaaS・ITの営業への転職理由の伝え方｜前向きに聞こえる言い換え"
+   },
+   {
+    "slug": "saas-sales-quota",
+    "title": "SaaS・ITの営業のノルマ｜目標の決まり方と未達のときの扱い"
+   },
+   {
+    "slug": "saas-sales-regulation",
+    "title": "SaaS・ITの営業が知っておきたいルール｜法律・業界の決まりと注意点"
+   },
+   {
+    "slug": "saas-sales-rejected",
+    "title": "SaaS・ITの営業の選考に落ちる理由｜書類と面接で見直すところ"
+   },
+   {
+    "slug": "saas-sales-resume",
+    "title": "SaaS・ITの営業の職務経歴書｜数字と工夫が伝わる書き方の例"
+   },
+   {
+    "slug": "saas-sales-reverse-question",
+    "title": "SaaS・ITの営業の面接の逆質問｜入社後を確かめる聞き方"
+   },
+   {
+    "slug": "saas-sales-salary",
+    "title": "SaaS・ITの営業の年収｜求人の提示額から相場と上がり方を読む"
+   },
+   {
+    "slug": "saas-sales-salary-negotiation",
+    "title": "SaaS・ITの営業に転職するときの年収交渉｜前年実績の示し方"
+   },
+   {
+    "slug": "saas-sales-second-grad",
+    "title": "第二新卒でSaaS・ITの営業へ｜短い社会人経験の伝え方"
+   },
+   {
+    "slug": "saas-sales-self-pr",
+    "title": "SaaS・ITの営業の自己PR｜実績を「なぜ」で語る組み立て方"
+   },
+   {
+    "slug": "saas-sales-skills",
+    "title": "SaaS・ITの営業に必要なスキル｜入社前に身につけておくこと"
+   },
+   {
+    "slug": "saas-sales-small-company",
+    "title": "SaaS・ITの中小企業で営業をする｜大手との違いと会社の見極め方"
+   },
+   {
+    "slug": "saas-sales-stress",
+    "title": "SaaS・ITの営業のストレス｜しんどさの原因と付き合い方"
+   },
+   {
+    "slug": "saas-sales-thirties",
+    "title": "30代でSaaS・ITの営業に転職する｜即戦力として見られる経験"
+   },
+   {
+    "slug": "saas-sales-timing",
+    "title": "SaaS・ITの営業の転職時期｜辞めるタイミングと動き始める時期"
+   },
+   {
+    "slug": "saas-sales-top-performer",
+    "title": "SaaS・ITの営業で成果を出し続ける人の動き方｜行動量と方向の両方"
+   },
+   {
+    "slug": "saas-sales-training",
+    "title": "SaaS・ITの営業の研修と育成｜入社後に一人前になるまで"
+   },
+   {
+    "slug": "saas-sales-trends",
+    "title": "SaaS・ITの営業の転職市場｜求人の傾向と採用が増える時期"
+   },
+   {
+    "slug": "saas-sales-twenties",
+    "title": "20代でSaaS・ITの営業に転職する｜伸びる会社の見分け方"
+   },
+   {
+    "slug": "saas-sales-work",
+    "title": "SaaS・ITの営業の仕事内容｜売るもの・売る相手・商談の流れ"
+   },
+   {
+    "slug": "saas-sales-workstyle",
+    "title": "SaaS・ITの営業の働き方｜残業・休日・転勤・リモートの実態を求人で見る"
+   }
+  ]
+ },
+ "inside-sales": {
+  "label": "インサイドセールス",
+  "hub": "style/inside-sales/",
+  "articles": [
+   {
+    "slug": "inside-sales-career-path",
+    "title": "インサイドセールスのキャリアパス｜経験を積んだ先の選択肢"
+   },
+   {
+    "slug": "inside-sales-daily",
+    "title": "インサイドセールスの1日の流れ｜時間配分の例と忙しくなる時期"
+   },
+   {
+    "slug": "inside-sales-evaluation",
+    "title": "インサイドセールスの評価のされ方｜見られる指標と評価面談で話すこと"
+   },
+   {
+    "slug": "inside-sales-first-90-days",
+    "title": "インサイドセールスとして転職した最初の3か月｜立ち上がりの進め方"
+   },
+   {
+    "slug": "inside-sales-fit",
+    "title": "インサイドセールスに向いている人・向いていない人｜判断の材料"
+   },
+   {
+    "slug": "inside-sales-forties",
+    "title": "40代でインサイドセールスに転職する｜経験の棚卸しと応募先の選び方"
+   },
+   {
+    "slug": "inside-sales-hard",
+    "title": "インサイドセールスはきつい？｜大変と言われる理由と続く人の工夫"
+   },
+   {
+    "slug": "inside-sales-improve",
+    "title": "インサイドセールスで成果が出ないとき｜行動量と方向を見直す手順"
+   },
+   {
+    "slug": "inside-sales-incentive",
+    "title": "インサイドセールスの給与体系｜固定給・インセンティブ・賞与の組み合わせ"
+   },
+   {
+    "slug": "inside-sales-industries",
+    "title": "インサイドセールスの求人が多い業界｜業界ごとの違いと選び方"
+   },
+   {
+    "slug": "inside-sales-inexperienced",
+    "title": "未経験からインサイドセールスになるには｜採用で見られる経験と準備"
+   },
+   {
+    "slug": "inside-sales-interview",
+    "title": "インサイドセールスの面接でよく聞かれる質問｜意図と答え方"
+   },
+   {
+    "slug": "inside-sales-job-posting",
+    "title": "インサイドセールスの求人の見方｜仕事内容と評価の欄で確かめること"
+   },
+   {
+    "slug": "inside-sales-kpi",
+    "title": "インサイドセールスのKPI｜追う数字の例と目標の分け方"
+   },
+   {
+    "slug": "inside-sales-manager-view",
+    "title": "インサイドセールスのマネージャーが部下に見ていること｜評価が上がる動き方"
+   },
+   {
+    "slug": "inside-sales-motivation",
+    "title": "インサイドセールスの志望動機｜書き方の型と前職別の例文"
+   },
+   {
+    "slug": "inside-sales-quit-reason",
+    "title": "インサイドセールスへの転職理由の伝え方｜面接で通じる言い方の例"
+   },
+   {
+    "slug": "inside-sales-resume",
+    "title": "インサイドセールスの職務経歴書｜実績の書き方と見本"
+   },
+   {
+    "slug": "inside-sales-salary",
+    "title": "インサイドセールスの年収｜求人の提示額と、年収が上がる人の動き方"
+   },
+   {
+    "slug": "inside-sales-self-pr",
+    "title": "インサイドセールスの自己PR｜成果の再現性を伝える組み立て方"
+   },
+   {
+    "slug": "inside-sales-skills",
+    "title": "インサイドセールスに必要なスキル｜成果を出す人が身につけていること"
+   },
+   {
+    "slug": "inside-sales-thirties",
+    "title": "30代でインサイドセールスに転職する｜求められる経験と伝え方"
+   },
+   {
+    "slug": "inside-sales-tools",
+    "title": "インサイドセールスが使うツール｜SFA・CRM・営業支援ツールの使われ方"
+   },
+   {
+    "slug": "inside-sales-twenties",
+    "title": "20代でインサイドセールスに転職する｜伸びる環境の見分け方"
+   },
+   {
+    "slug": "inside-sales-work",
+    "title": "インサイドセールスの仕事内容｜ほかの営業スタイルとの違い"
+   }
+  ]
+ },
+ "enterprise-sales": {
+  "label": "エンタープライズ営業",
+  "hub": "style/enterprise/",
+  "articles": [
+   {
+    "slug": "enterprise-career-path",
+    "title": "エンタープライズ営業のキャリアパス｜経験を積んだ先の選択肢"
+   },
+   {
+    "slug": "enterprise-daily",
+    "title": "エンタープライズ営業の1日の流れ｜時間配分の例と忙しくなる時期"
+   },
+   {
+    "slug": "enterprise-evaluation",
+    "title": "エンタープライズ営業の評価のされ方｜見られる指標と評価面談で話すこと"
+   },
+   {
+    "slug": "enterprise-first-90-days",
+    "title": "エンタープライズ営業として転職した最初の3か月｜立ち上がりの進め方"
+   },
+   {
+    "slug": "enterprise-fit",
+    "title": "エンタープライズ営業に向いている人・向いていない人｜判断の材料"
+   },
+   {
+    "slug": "enterprise-forties",
+    "title": "40代でエンタープライズ営業に転職する｜経験の棚卸しと応募先の選び方"
+   },
+   {
+    "slug": "enterprise-hard",
+    "title": "エンタープライズ営業はきつい？｜大変と言われる理由と続く人の工夫"
+   },
+   {
+    "slug": "enterprise-improve",
+    "title": "エンタープライズ営業で成果が出ないとき｜行動量と方向を見直す手順"
+   },
+   {
+    "slug": "enterprise-incentive",
+    "title": "エンタープライズ営業の給与体系｜固定給・インセンティブ・賞与の組み合わせ"
+   },
+   {
+    "slug": "enterprise-industries",
+    "title": "エンタープライズ営業の求人が多い業界｜業界ごとの違いと選び方"
+   },
+   {
+    "slug": "enterprise-inexperienced",
+    "title": "未経験からエンタープライズ営業になるには｜採用で見られる経験と準備"
+   },
+   {
+    "slug": "enterprise-interview",
+    "title": "エンタープライズ営業の面接でよく聞かれる質問｜意図と答え方"
+   },
+   {
+    "slug": "enterprise-job-posting",
+    "title": "エンタープライズ営業の求人の見方｜仕事内容と評価の欄で確かめること"
+   },
+   {
+    "slug": "enterprise-kpi",
+    "title": "エンタープライズ営業のKPI｜追う数字の例と目標の分け方"
+   },
+   {
+    "slug": "enterprise-manager-view",
+    "title": "エンタープライズ営業のマネージャーが部下に見ていること｜評価が上がる動き方"
+   },
+   {
+    "slug": "enterprise-motivation",
+    "title": "エンタープライズ営業の志望動機｜書き方の型と例"
+   },
+   {
+    "slug": "enterprise-quit-reason",
+    "title": "エンタープライズ営業への転職理由の伝え方｜面接で通じる言い方の例"
+   },
+   {
+    "slug": "enterprise-resume",
+    "title": "エンタープライズ営業の職務経歴書｜実績の書き方と見本"
+   },
+   {
+    "slug": "enterprise-salary",
+    "title": "エンタープライズ営業の年収｜求人の提示額と、年収が上がる人の動き方"
+   },
+   {
+    "slug": "enterprise-self-pr",
+    "title": "エンタープライズ営業の自己PR｜成果の再現性を伝える組み立て方"
+   },
+   {
+    "slug": "enterprise-skills",
+    "title": "エンタープライズ営業に必要なスキル｜成果を出す人が身につけていること"
+   },
+   {
+    "slug": "enterprise-thirties",
+    "title": "30代でエンタープライズ営業に転職する｜求められる経験と伝え方"
+   },
+   {
+    "slug": "enterprise-tools",
+    "title": "エンタープライズ営業が使うツール｜SFA・CRM・営業支援ツールの使われ方"
+   },
+   {
+    "slug": "enterprise-twenties",
+    "title": "20代でエンタープライズ営業に転職する｜伸びる環境の見分け方"
+   },
+   {
+    "slug": "enterprise-work",
+    "title": "エンタープライズ営業の仕事内容｜ほかの営業スタイルとの違い"
+   }
+  ]
+ },
+ "partner-sales": {
+  "label": "代理店営業・アライアンス",
+  "hub": "style/partner-sales/",
+  "articles": [
+   {
+    "slug": "partner-sales-career-path",
+    "title": "代理店営業・アライアンスのキャリアパス｜経験を積んだ先の選択肢"
+   },
+   {
+    "slug": "partner-sales-daily",
+    "title": "代理店営業・アライアンスの1日の流れ｜時間配分の例と忙しくなる時期"
+   },
+   {
+    "slug": "partner-sales-evaluation",
+    "title": "代理店営業・アライアンスの評価のされ方｜見られる指標と評価面談で話すこと"
+   },
+   {
+    "slug": "partner-sales-first-90-days",
+    "title": "代理店営業・アライアンスとして転職した最初の3か月｜立ち上がりの進め方"
+   },
+   {
+    "slug": "partner-sales-fit",
+    "title": "代理店営業・アライアンスに向いている人・向いていない人｜判断の材料"
+   },
+   {
+    "slug": "partner-sales-forties",
+    "title": "40代で代理店営業・アライアンスに転職する｜経験の棚卸しと応募先の選び方"
+   },
+   {
+    "slug": "partner-sales-hard",
+    "title": "代理店営業・アライアンスはきつい？｜大変と言われる理由と続く人の工夫"
+   },
+   {
+    "slug": "partner-sales-improve",
+    "title": "代理店営業・アライアンスで成果が出ないとき｜行動量と方向を見直す手順"
+   },
+   {
+    "slug": "partner-sales-incentive",
+    "title": "代理店営業・アライアンスの給与体系｜固定給・インセンティブ・賞与の組み合わせ"
+   },
+   {
+    "slug": "partner-sales-industries",
+    "title": "代理店営業・アライアンスの求人が多い業界｜業界ごとの違いと選び方"
+   },
+   {
+    "slug": "partner-sales-inexperienced",
+    "title": "未経験から代理店営業・アライアンスになるには｜採用で見られる経験と準備"
+   },
+   {
+    "slug": "partner-sales-interview",
+    "title": "代理店営業・アライアンスの面接でよく聞かれる質問｜意図と答え方"
+   },
+   {
+    "slug": "partner-sales-job-posting",
+    "title": "代理店営業・アライアンスの求人の見方｜仕事内容と評価の欄で確かめること"
+   },
+   {
+    "slug": "partner-sales-kpi",
+    "title": "代理店営業・アライアンスのKPI｜追う数字の例と目標の分け方"
+   },
+   {
+    "slug": "partner-sales-manager-view",
+    "title": "代理店営業・アライアンスのマネージャーが部下に見ていること｜評価が上がる動き方"
+   },
+   {
+    "slug": "partner-sales-motivation",
+    "title": "代理店営業・アライアンスの志望動機｜書き方の型と前職別の例文"
+   },
+   {
+    "slug": "partner-sales-quit-reason",
+    "title": "代理店営業・アライアンスへの転職理由の伝え方｜面接で通じる言い方の例"
+   },
+   {
+    "slug": "partner-sales-resume",
+    "title": "代理店営業・アライアンスの職務経歴書｜実績の書き方と見本"
+   },
+   {
+    "slug": "partner-sales-salary",
+    "title": "代理店営業・アライアンスの年収｜求人の提示額と、年収が上がる人の動き方"
+   },
+   {
+    "slug": "partner-sales-self-pr",
+    "title": "代理店営業・アライアンスの自己PR｜成果の再現性を伝える組み立て方"
+   },
+   {
+    "slug": "partner-sales-skills",
+    "title": "代理店営業・アライアンスに必要なスキル｜成果を出す人が身につけていること"
+   },
+   {
+    "slug": "partner-sales-thirties",
+    "title": "30代で代理店営業・アライアンスに転職する｜求められる経験と伝え方"
+   },
+   {
+    "slug": "partner-sales-tools",
+    "title": "代理店営業・アライアンスが使うツール｜SFA・CRM・営業支援ツールの使われ方"
+   },
+   {
+    "slug": "partner-sales-twenties",
+    "title": "20代で代理店営業・アライアンスに転職する｜伸びる環境の見分け方"
+   },
+   {
+    "slug": "partner-sales-work",
+    "title": "代理店営業・アライアンスの仕事内容｜ほかの営業スタイルとの違い"
+   }
+  ]
+ },
+ "presales": {
+  "label": "技術営業・プリセールス",
+  "hub": "style/presales/",
+  "articles": [
+   {
+    "slug": "presales-career-path",
+    "title": "技術営業・プリセールスのキャリアパス｜経験を積んだ先の選択肢"
+   },
+   {
+    "slug": "presales-daily",
+    "title": "技術営業・プリセールスの1日の流れ｜時間配分の例と忙しくなる時期"
+   },
+   {
+    "slug": "presales-evaluation",
+    "title": "技術営業・プリセールスの評価のされ方｜見られる指標と評価面談で話すこと"
+   },
+   {
+    "slug": "presales-first-90-days",
+    "title": "技術営業・プリセールスとして転職した最初の3か月｜立ち上がりの進め方"
+   },
+   {
+    "slug": "presales-fit",
+    "title": "技術営業・プリセールスに向いている人・向いていない人｜判断の材料"
+   },
+   {
+    "slug": "presales-forties",
+    "title": "40代で技術営業・プリセールスに転職する｜経験の棚卸しと応募先の選び方"
+   },
+   {
+    "slug": "presales-hard",
+    "title": "技術営業・プリセールスはきつい？｜大変と言われる理由と続く人の工夫"
+   },
+   {
+    "slug": "presales-improve",
+    "title": "技術営業・プリセールスで成果が出ないとき｜行動量と方向を見直す手順"
+   },
+   {
+    "slug": "presales-incentive",
+    "title": "技術営業・プリセールスの給与体系｜固定給・インセンティブ・賞与の組み合わせ"
+   },
+   {
+    "slug": "presales-industries",
+    "title": "技術営業・プリセールスの求人が多い業界｜業界ごとの違いと選び方"
+   },
+   {
+    "slug": "presales-inexperienced",
+    "title": "未経験から技術営業・プリセールスになるには｜採用で見られる経験と準備"
+   },
+   {
+    "slug": "presales-interview",
+    "title": "技術営業・プリセールスの面接でよく聞かれる質問｜意図と答え方"
+   },
+   {
+    "slug": "presales-job-posting",
+    "title": "技術営業・プリセールスの求人の見方｜仕事内容と評価の欄で確かめること"
+   },
+   {
+    "slug": "presales-kpi",
+    "title": "技術営業・プリセールスのKPI｜追う数字の例と目標の分け方"
+   },
+   {
+    "slug": "presales-manager-view",
+    "title": "技術営業・プリセールスのマネージャーが部下に見ていること｜評価が上がる動き方"
+   },
+   {
+    "slug": "presales-motivation",
+    "title": "技術営業・プリセールスの志望動機｜書き方の型と例"
+   },
+   {
+    "slug": "presales-quit-reason",
+    "title": "技術営業・プリセールスへの転職理由の伝え方｜面接で通じる言い方の例"
+   },
+   {
+    "slug": "presales-resume",
+    "title": "技術営業・プリセールスの職務経歴書｜実績の書き方と見本"
+   },
+   {
+    "slug": "presales-salary",
+    "title": "技術営業・プリセールスの年収｜求人の提示額と、年収が上がる人の動き方"
+   },
+   {
+    "slug": "presales-self-pr",
+    "title": "技術営業・プリセールスの自己PR｜成果の再現性を伝える組み立て方"
+   },
+   {
+    "slug": "presales-skills",
+    "title": "技術営業・プリセールスに必要なスキル｜成果を出す人が身につけていること"
+   },
+   {
+    "slug": "presales-thirties",
+    "title": "30代で技術営業・プリセールスに転職する｜求められる経験と伝え方"
+   },
+   {
+    "slug": "presales-tools",
+    "title": "技術営業・プリセールスが使うツール｜SFA・CRM・営業支援ツールの使われ方"
+   },
+   {
+    "slug": "presales-twenties",
+    "title": "20代で技術営業・プリセールスに転職する｜伸びる環境の見分け方"
+   },
+   {
+    "slug": "presales-work",
+    "title": "技術営業・プリセールスの仕事内容｜ほかの営業スタイルとの違い"
+   }
+  ]
+ },
+ "customer-success": {
+  "label": "カスタマーサクセス",
+  "hub": "style/customer-success/",
+  "articles": [
+   {
+    "slug": "customer-success-career-path",
+    "title": "カスタマーサクセスのキャリアパス｜経験を積んだ先の選択肢"
+   },
+   {
+    "slug": "customer-success-daily",
+    "title": "カスタマーサクセスの1日の流れ｜時間配分の例と忙しくなる時期"
+   },
+   {
+    "slug": "customer-success-evaluation",
+    "title": "カスタマーサクセスの評価のされ方｜見られる指標と評価面談で話すこと"
+   },
+   {
+    "slug": "customer-success-first-90-days",
+    "title": "カスタマーサクセスとして転職した最初の3か月｜立ち上がりの進め方"
+   },
+   {
+    "slug": "customer-success-fit",
+    "title": "カスタマーサクセスに向いている人・向いていない人｜判断の材料"
+   },
+   {
+    "slug": "customer-success-forties",
+    "title": "40代でカスタマーサクセスに転職する｜経験の棚卸しと応募先の選び方"
+   },
+   {
+    "slug": "customer-success-hard",
+    "title": "カスタマーサクセスはきつい？｜大変と言われる理由と続く人の工夫"
+   },
+   {
+    "slug": "customer-success-improve",
+    "title": "カスタマーサクセスで成果が出ないとき｜行動量と方向を見直す手順"
+   },
+   {
+    "slug": "customer-success-incentive",
+    "title": "カスタマーサクセスの給与体系｜固定給・インセンティブ・賞与の組み合わせ"
+   },
+   {
+    "slug": "customer-success-industries",
+    "title": "カスタマーサクセスの求人が多い業界｜業界ごとの違いと選び方"
+   },
+   {
+    "slug": "customer-success-inexperienced",
+    "title": "未経験からカスタマーサクセスになるには｜採用で見られる経験と準備"
+   },
+   {
+    "slug": "customer-success-interview",
+    "title": "カスタマーサクセスの面接でよく聞かれる質問｜意図と答え方"
+   },
+   {
+    "slug": "customer-success-job-posting",
+    "title": "カスタマーサクセスの求人の見方｜仕事内容と評価の欄で確かめること"
+   },
+   {
+    "slug": "customer-success-kpi",
+    "title": "カスタマーサクセスのKPI｜追う数字の例と目標の分け方"
+   },
+   {
+    "slug": "customer-success-manager-view",
+    "title": "カスタマーサクセスのマネージャーが部下に見ていること｜評価が上がる動き方"
+   },
+   {
+    "slug": "customer-success-motivation",
+    "title": "カスタマーサクセスの志望動機｜書き方の型と前職別の例文"
+   },
+   {
+    "slug": "customer-success-quit-reason",
+    "title": "カスタマーサクセスへの転職理由の伝え方｜面接で通じる言い方の例"
+   },
+   {
+    "slug": "customer-success-resume",
+    "title": "カスタマーサクセスの職務経歴書｜実績の書き方と見本"
+   },
+   {
+    "slug": "customer-success-salary",
+    "title": "カスタマーサクセスの年収｜求人の提示額と、年収が上がる人の動き方"
+   },
+   {
+    "slug": "customer-success-self-pr",
+    "title": "カスタマーサクセスの自己PR｜成果の再現性を伝える組み立て方"
+   },
+   {
+    "slug": "customer-success-skills",
+    "title": "カスタマーサクセスに必要なスキル｜成果を出す人が身につけていること"
+   },
+   {
+    "slug": "customer-success-thirties",
+    "title": "30代でカスタマーサクセスに転職する｜求められる経験と伝え方"
+   },
+   {
+    "slug": "customer-success-tools",
+    "title": "カスタマーサクセスが使うツール｜SFA・CRM・営業支援ツールの使われ方"
+   },
+   {
+    "slug": "customer-success-twenties",
+    "title": "20代でカスタマーサクセスに転職する｜伸びる環境の見分け方"
+   },
+   {
+    "slug": "customer-success-work",
+    "title": "カスタマーサクセスの仕事内容｜ほかの営業スタイルとの違い"
+   }
+  ]
+ }
+}
