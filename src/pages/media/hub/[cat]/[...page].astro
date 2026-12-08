@@ -11,6 +11,7 @@ import ShareButtons from '../../../../components/ShareButtons.astro';
 import LineCta from '../../../../components/LineCta.astro';
 import { jobsGroupOf, jobsGroupUrl, jobsUrl, SKILL_URL } from '../../../../lib/jobsLink';
 import GroupJobs from '../../../../components/GroupJobs.astro';
+import careerMediaLinks from '../../../../data/career-media-links.json';
 import { hubLabel, groupOf, CATEGORY_LABEL, KANA_ROWS, companyRow, companySortKey, HUB_SITE } from '../../../../lib/mediaTaxonomy';
 
 export async function getStaticPaths({ paginate }) {
@@ -53,6 +54,8 @@ const isCompany = category === '企業';
 const catLabel = CATEGORY_LABEL[category] ?? category;
 // このハブに対応する特設サイトがあれば、記事一覧の手前に導線を1本出す
 const site = HUB_SITE[hub];
+// コンサル・PM・組み込み・M&A の「〇〇転職 Career」の同じ職種の一覧（12/8 未インデックス対策。営業は HUB_SITE 側に入っている）
+const cm = (careerMediaLinks as Record<string, { site: string; base: string; label: string; hub: string }>)[hub];
 // 同じ職種の求人一覧（求人サイト）。対応が無いハブは求人トップ
 const jobsGroup = jobsGroupOf(hub);
 const jobsHref = jobsGroup
@@ -106,6 +109,13 @@ const description = isCompany
       <p class="hub-site">
         <span class="hub-site-label">特設サイト</span>
         <a href={site.href} target="_blank" rel="noopener">{site.label} ↗</a>
+      </p>
+    )}
+
+    {cm && (
+      <p class="hub-site">
+        <span class="hub-site-label">関連メディア</span>
+        <a href={`${cm.base}${cm.hub}`}>{cm.site}｜{cm.label}の記事 ↗</a>
       </p>
     )}
 

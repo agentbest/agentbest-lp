@@ -15,6 +15,7 @@ import { hubLabel, groupOf, CATEGORY_LABEL, companySortKey, getMediaGroups } fro
 import { getTagGroups, liveTagsOf } from '../../lib/mediaTags';
 import { jobsUrl, jobsGroupOf, jobsGroupUrl, JOBS_URL, SKILL_URL } from '../../lib/jobsLink';
 import eigyoCareerMedia from '../../data/eigyo-career-media.json';
+import careerMediaLinks from '../../data/career-media-links.json';
 // 企業記事 → 求人サイトの企業ページ（node tools/jobsite-companies/fetch.mjs で作る）
 import jobsiteCompanies from '../../data/jobsite-companies.json';
 
@@ -104,9 +105,15 @@ const tags = liveTagsOf(post, liveTags);
 /* シェア先に渡すURL。相対だと共有先で解決できないので絶対URLにする */
 const shareUrl = new URL(`/media/${post.slug}/`, Astro.site).href;
 
-// 営業系ハブの記事 → 営業転職 Career の同じ職種の記事3本（記事ごとにずらして、向こうの記事にまんべんなくリンクが付くようにする）
-const eigyo = (eigyoCareerMedia as Record<string, { label: string; hub: string; articles: { slug: string; title: string }[] }>)[post.data.hub ?? ''];
-const EIGYO_BASE = 'https://www.eigyotenshoku.com/career-media/';
+// 職種・業界ハブの記事 → 各特化サイトの「〇〇転職 Career」の同じ職種の記事3本（記事ごとにずらして、向こうの記事にまんべんなくリンクが付くようにする）
+// 営業は eigyo-career-media.json（12/5）、コンサル・PM・組み込み・M&A は career-media-links.json（12/8・tools/career-media-links/build.mjs で作る）
+type CmLink = { site: string; base: string; label: string; hub: string; articles: { slug: string; title: string }[] };
+const hubKey = post.data.hub ?? '';
+const eigyoRaw = (eigyoCareerMedia as Record<string, Omit<CmLink, 'site' | 'base'>>)[hubKey];
+const eigyo: CmLink | undefined = eigyoRaw
+  ? { site: '営業転職 Career', base: 'https://www.eigyotenshoku.com/career-media/', ...eigyoRaw }
+  : (careerMediaLinks as Record<string, CmLink>)[hubKey];
+const EIGYO_BASE = eigyo?.base ?? '';
 const eigyoPicks = (() => {
   if (!eigyo || eigyo.articles.length === 0) return [];
   let h = 0;
@@ -230,7 +237,7 @@ const sideCats = isCompany
 
     {eigyoPicks.length > 0 && (
       <section class="eigyo-cm">
-        <h2 class="block-title">{eigyo.label}をもっと知る（営業転職 Career）</h2>
+        <h2 class="block-title">{eigyo.label}をもっと知る（{eigyo.site}）</h2>
         <ul>
           {eigyoPicks.map((a) => (
             <li><a href={`${EIGYO_BASE}${a.slug}/`}>{a.title}</a></li>
