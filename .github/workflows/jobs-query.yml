@@ -1,0 +1,48 @@
+# 職種記事の「〇〇の求人を見る」リンクの検索語（src/data/jobs-query.json）の日次更新（2026-12-11）
+#
+# 求人サイト（jobs.agent-best.net）の list.json を取り、tools/jobs-query/build.mjs で語を選び直す。
+# 件数だけ変わった日はコミットしない（記事に出るのは語だけ。毎日 Vercel を回さないため）。
+# 選ぶ語が変わった・5件未満になって大分類の一覧へ切り替わった・職種記事が増えた日だけ push する。
+# 求人サイトの毎朝の更新は遅れて昼ごろ終わることがあるので 21:30 JST に回す。急ぐときは Actions タブ → Run workflow。
+name: 職種記事の求人リンクの検索語
+
+on:
+  schedule:
+    - cron: '30 12 * * *'
+  workflow_dispatch:
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: 検索語を選び直す
+        run: node tools/jobs-query/build.mjs /nonexistent
+
+      - name: 語が変わったときだけコミットしてpush
+        run: |
+          git show HEAD:src/data/jobs-query.json > /tmp/old.json
+          same=$(node -e '
+            const f = (p) => Object.fromEntries(Object.entries(JSON.parse(require("fs").readFileSync(p, "utf8"))).map(([k, v]) => [k, v && v[0]]));
+            const a = f("/tmp/old.json"), b = f("src/data/jobs-query.json");
+            const keys = new Set([...Object.keys(a), ...Object.keys(b)]);
+            const diff = [...keys].filter((k) => a[k] !== b[k]);
+            diff.forEach((k) => console.error(`${k}: ${a[k]} → ${b[k]}`));
+            console.log(diff.length ? "no" : "yes");')
+          if [ "$same" = yes ]; then
+            echo "検索語に変化なし（件数だけの変化は捨てる）"
+            exit 0
+          fi
+          git config user.name  "jobs-query bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add src/data/jobs-query.json
+          git commit -m "職種記事の求人リンクの検索語を更新（自動）"
+          git pull --rebase
+          git push
