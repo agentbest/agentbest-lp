@@ -6,20 +6,25 @@
      { l: 大分類名, n: 掲載件数, j: [[求人ID, 企業名, 職種名, 年収, 勤務地, ロゴ, サイト], ...最大24件] }
    ファイルが無い・読めないときは何も出さない。クリックは jobs_click（placement=cases-jobs）。
    ⚠ 事例はモデルケース。「この事例の人が入った会社」と読める書き方にしない（見出しは「転職先の職種の求人」）。 */
-import { JOBS_URL, jobsGroupUrl } from '../lib/jobsLink';
+import { JOBS_URL, caseJobsUrl } from '../lib/jobsLink';
 
 interface Props {
   /** 求人サイトの職種の大分類slug（jobsGroupOfCaseArea の結果） */
   group: string;
   label: string;
   caseId: string | number;
+  /** 「すべて見る」を大分類の一覧ではなく求人サイトの検索（?q=）にするときの語（データ・AI系の事例など） */
+  q?: string;
+  /** 大分類の24件のうち、求人名にこの語のどれかを含むものだけ出す（2件以上当たったときだけ絞る）。2026-12-11 */
+  kw?: string[];
 }
-const { group, label, caseId } = Astro.props;
-const allHref = jobsGroupUrl(group, { medium: 'cases-jobs', campaign: String(caseId) });
+const { group, label, caseId, q, kw = [] } = Astro.props;
+const allHref = caseJobsUrl({ slug: group, label, q }, { medium: 'cases-jobs', campaign: String(caseId) });
 ---
 
 <section class="case-jobs" data-case-jobs hidden
-  data-src={`${JOBS_URL}data/group-jobs/${group}.json`} data-base={JOBS_URL} data-case={String(caseId)}>
+  data-src={`${JOBS_URL}data/group-jobs/${group}.json`} data-base={JOBS_URL} data-case={String(caseId)}
+  data-kw={kw.join('|')} data-q={q ? '1' : ''}>
   <h2>{label}の募集中の求人</h2>
   <p class="case-jobs-lead">この事例と同じ転職先の職種で、いま募集が出ている求人です。</p>
   <ul class="case-jobs-list"></ul>
@@ -38,10 +43,17 @@ const allHref = jobsGroupUrl(group, { medium: 'cases-jobs', campaign: String(cas
     };
     fetch(d.src).then(function (r) { return r.ok ? r.json() : null; }).then(function (data) {
       if (!data || !data.j || !data.j.length) return;
-      var n = data.j.length, per = Math.min(4, n);
+      var all = data.j;
+      // 転職先の職種の語（data-kw）があれば、求人名にその語を含む求人だけに絞る。2件未満なら絞らない
+      var kws = (d.kw || '').split('|').filter(Boolean).map(function (k) { return k.toLowerCase(); });
+      if (kws.length) {
+        var hit = all.filter(function (j) { var t = String(j[2] || '').toLowerCase(); return kws.some(function (k) { return t.indexOf(k) >= 0; }); });
+        if (hit.length >= 2) all = hit;
+      }
+      var n = all.length, per = Math.min(4, n);
       var start = ((parseInt(String(d.case).replace(/[^0-9]/g, ''), 10) || 0) * per) % n;
       var pick = [];
-      for (var i = 0; i < per; i++) pick.push(data.j[(start + i) % n]);
+      for (var i = 0; i < per; i++) pick.push(all[(start + i) % n]);
       var utm = '?utm_source=corporate&utm_medium=cases-jobs&utm_campaign=' + encodeURIComponent(d.case);
       box.querySelector('.case-jobs-list').innerHTML = pick.map(function (j) {
         var base = j[6] === 's' ? 'https://skill.agent-best.net/' : d.base;
@@ -54,7 +66,8 @@ const allHref = jobsGroupUrl(group, { medium: 'cases-jobs', campaign: String(cas
           + '<span class="cj-name">' + esc(j[2]) + '</span>'
           + '<span class="cj-meta"><b>' + esc(j[3]) + '</b>' + (j[4] ? '・' + esc(j[4]) : '') + '</span></span></a></li>';
       }).join('');
-      if (data.n) box.querySelector('[data-case-jobs-n]').textContent = '（' + Number(data.n).toLocaleString('ja-JP') + '件）';
+      // 件数は大分類全体の数なので、検索（?q=）に飛ばすときは出さない
+      if (data.n && !d.q) box.querySelector('[data-case-jobs-n]').textContent = '（' + Number(data.n).toLocaleString('ja-JP') + '件）';
       box.hidden = false;
     }).catch(function () {});
   })();

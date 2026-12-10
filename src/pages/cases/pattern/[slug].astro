@@ -6,7 +6,7 @@ import Header from '../../../components/Header.astro';
 import ShareButtons from '../../../components/ShareButtons.astro';
 import CaseHero from '../../../components/CaseHero.astro';
 import { PATTERNS, PATTERN_BY_SLUG, casesOfPattern } from '../../../lib/cases';
-import { jobsGroupOfCaseArea, jobsGroupUrl } from '../../../lib/jobsLink';
+import { jobsGroupOfCaseArea, caseJobsUrl } from '../../../lib/jobsLink';
 
 export function getStaticPaths() {
   return PATTERNS.map((p) => ({ params: { slug: p.slug } }));
@@ -16,7 +16,7 @@ const { slug } = Astro.params;
 const pattern = PATTERN_BY_SLUG.get(slug)!;
 // 転職先の領域の求人一覧（求人サイト）
 const caseJobs = jobsGroupOfCaseArea(pattern.area, pattern.slug);
-const caseJobsHref = caseJobs ? jobsGroupUrl(caseJobs.slug, { medium: 'cases', campaign: String(slug) }) : null;
+const caseJobsHref = caseJobs ? caseJobsUrl(caseJobs, { medium: 'cases', campaign: String(slug) }) : null;
 const cases = casesOfPattern(slug);
 
 /** この25件の中での内訳。市場全体の統計ではないので、見出しでもそう書く */

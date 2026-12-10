@@ -2,7 +2,7 @@
 /* 記事の転職ボックスに出す「募集中の求人」カード（2026-10-15）。
    求人は毎朝入れ替わるので記事には焼き込まず、求人サイトが毎朝作る
    https://jobs.agent-best.net/data/media-jobs/<記事slug>.json を閲覧時に読む（作っているのは jobsite の media-jobs.js）。
-     { k: 'co'|'tag'|'hub'|'group', l: 見出しの名前, j: [[求人ID, 企業名, 職種名, 年収, 勤務地, ロゴ, サイト], ...] }
+     { k: 'co'|'tag'|'hub'|'group'|'ind'（ほか未知の値も可・l を見出しに出す）, l: 見出しの名前, j: [[求人ID, 企業名, 職種名, 年収, 勤務地, ロゴ, サイト], ...] }
    k='tag' は Airtable「記事タグ」で選んだ求人（l＝タグ名）。サイトが 's' の求人は skill.agent-best.net（未経験・第二新卒のキャリアチェンジ）にある。
    ファイルが無い・読めないときは何も出さない（ボックスの文字リンクだけが残る＝従来どおり）。
    クリックは Layout.astro の jobs_click（placement＝data-jobs-cta）で数える。
@@ -67,7 +67,9 @@ const isMid = placement === 'mid';
         // JSON は最大6件（jobsite media-jobs.js の PER）。末尾は先頭4件、途中は5・6件目＝同じ求人を2回見せない
         var list = mid ? data.j.slice(4, 6) : data.j.slice(0, 4);
         if (!list.length) return;
-        var name = data.k === 'co' ? (d.company || data.l) : data.k === 'hub' ? d.hub : data.l;
+        // k が 'co'・'hub' 以外（'tag'・'group'・2026-12 に jobsite 側で足す同業界の 'ind' など、知らない値も）は
+        // jobsite が実態に合わせて入れた見出し l をそのまま出す。l が空なら記事のハブ名で代える
+        var name = data.k === 'co' ? (d.company || data.l) : data.k === 'hub' ? d.hub : (data.l || d.hub);
         box.querySelector('.article-jobs-title').textContent = name + 'の募集中の求人';
         var medium = mid ? 'article-jobs-mid' : 'article-jobs';
         var cta = mid ? 'media-article-jobs-mid' : 'media-article-jobs';

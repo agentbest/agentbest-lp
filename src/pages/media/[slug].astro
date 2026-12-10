@@ -16,6 +16,8 @@ import { getTagGroups, liveTagsOf } from '../../lib/mediaTags';
 import { jobsUrl, jobsGroupOf, jobsGroupUrl, JOBS_URL, SKILL_URL } from '../../lib/jobsLink';
 import eigyoCareerMedia from '../../data/eigyo-career-media.json';
 import careerMediaLinks from '../../data/career-media-links.json';
+// 職種記事 jobType → 求人サイトの検索語と件数（node tools/jobs-query/build.mjs で作る）
+import jobsQueryTable from '../../data/jobs-query.json';
 // 企業記事 → 求人サイトの企業ページ（node tools/jobsite-companies/fetch.mjs で作る）
 import jobsiteCompanies from '../../data/jobsite-companies.json';
 
@@ -61,10 +63,25 @@ const toc = headings.filter((h) => h.depth === 2);
    「面談を予約」は重い。求人一覧はその手前に踏める唯一の低摩擦の行動なので、
    面談・LINEと並べて置く。
    キーワードは職種記事のときだけ渡す（業界名・企業名で引くと0件になりやすい）。
-   ⚠ q= は jobs.agent-best.net 側が対応するまで無視され、全件一覧が出る。 */
-const jobsQuery = post.data.category === '職種' ? post.data.jobType ?? '' : '';
-const jobsHref = jobsUrl({ medium: 'article', campaign: post.slug, q: jobsQuery });
-const jobsLabel = jobsQuery ? `${jobsQuery}の求人を見る` : '求人を見る';
+   2026-12-11 jobType（「総合コンサルタント（BIG4等）」など長い職種名）をそのまま ?q= に渡していて、職種記事の
+   299本が検索0件・175本が1〜4件だった。短い語に直して件数を数えた表（src/data/jobs-query.json・
+   node tools/jobs-query/build.mjs で作る）を引き、5件以上ある語だけ ?q= に使う。
+   表に無い・5件未満の職種は、ハブの大分類の一覧（/jobs/<大分類>/）→ 無ければ全件一覧に飛ばす。 */
+const jobsQueryHit = post.data.category === '職種' && post.data.jobType
+  ? (jobsQueryTable as Record<string, [string, number] | null>)[post.data.jobType] ?? null
+  : null;
+const jobsQueryGroup = jobsGroupOf(hub);
+const jobsHref = jobsQueryHit
+  ? jobsUrl({ medium: 'article', campaign: post.slug, q: jobsQueryHit[0] })
+  : jobsQueryGroup
+  ? jobsGroupUrl(jobsQueryGroup.slug, { medium: 'article', campaign: post.slug })
+  : jobsUrl({ medium: 'article', campaign: post.slug });
+// ラベルは記事の職種名のまま（検索語は求人側の表記に合わせた語なので、読み手にはわかりにくいことがある）
+const jobsLabel = jobsQueryHit
+  ? `${post.data.jobType}の求人を見る`
+  : jobsQueryGroup
+  ? `${jobsQueryGroup.label}の求人一覧を見る`
+  : '求人を見る';
 
 /* 「この職種・この会社への転職」ボックス。
    職種記事の多くは職業の解説（英語力・資格・働き方…）で終わっていて、転職サイトの記事として読まれにくかった。

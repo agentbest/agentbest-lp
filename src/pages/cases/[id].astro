@@ -7,7 +7,7 @@ import Header from '../../components/Header.astro';
 import ShareButtons from '../../components/ShareButtons.astro';
 import CaseHero from '../../components/CaseHero.astro';
 import { CASES, PATTERN_BY_SLUG, casesOfPattern } from '../../lib/cases';
-import { jobsGroupOfCaseArea, jobsGroupUrl } from '../../lib/jobsLink';
+import { jobsGroupOfCaseArea, caseJobsUrl } from '../../lib/jobsLink';
 import CaseJobs from '../../components/CaseJobs.astro';
 
 export function getStaticPaths() {
@@ -18,7 +18,7 @@ const { item } = Astro.props;
 const pattern = PATTERN_BY_SLUG.get(item.pattern)!;
 // 転職先の領域の求人一覧（求人サイト）
 const caseJobs = jobsGroupOfCaseArea(pattern.area, pattern.slug);
-const caseJobsHref = caseJobs ? jobsGroupUrl(caseJobs.slug, { medium: 'cases', campaign: String(item.id) }) : null;
+const caseJobsHref = caseJobs ? caseJobsUrl(caseJobs, { medium: 'cases', campaign: String(item.id) }) : null;
 
 // 同じパターンの他の事例。番号が近いものではなく、離れたものを出して幅を見せる
 const siblings = casesOfPattern(item.pattern).filter((c) => c.id !== item.id);
@@ -76,7 +76,7 @@ const breadcrumbLd = {
     ))}
 
     {/* 2026-11-18 転職先の職種の募集中求人（4件）。末尾の文字リンクだけだった導線を本文の直後に */}
-    {caseJobs && <CaseJobs group={caseJobs.slug} label={caseJobs.label} caseId={item.id} />}
+    {caseJobs && <CaseJobs group={caseJobs.slug} label={caseJobs.label} caseId={item.id} q={caseJobs.q} kw={caseJobs.kw} />}
 
     <ul class="tags">
       {item.tags.map((t) => <li>{t}</li>)}
