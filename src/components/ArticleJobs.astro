@@ -70,7 +70,8 @@ const isMid = placement === 'mid';
         // k が 'co'・'hub' 以外（'tag'・'group'・2026-12 に jobsite 側で足す同業界の 'ind' など、知らない値も）は
         // jobsite が実態に合わせて入れた見出し l をそのまま出す。l が空なら記事のハブ名で代える
         var name = data.k === 'co' ? (d.company || data.l) : data.k === 'hub' ? d.hub : (data.l || d.hub);
-        box.querySelector('.article-jobs-title').textContent = name + 'の募集中の求人';
+        // t があれば jobsite が組んだ見出しをそのまま使う（同業界 'ind'：「10Xと同じ業界（インターネット・Webサービス）で募集中の求人」・2026-12-11）
+        box.querySelector('.article-jobs-title').textContent = data.t || (name + 'の募集中の求人');
         var medium = mid ? 'article-jobs-mid' : 'article-jobs';
         var cta = mid ? 'media-article-jobs-mid' : 'media-article-jobs';
         var utm = '?utm_source=corporate&utm_medium=' + medium + '&utm_campaign=' + encodeURIComponent(d.slug);
