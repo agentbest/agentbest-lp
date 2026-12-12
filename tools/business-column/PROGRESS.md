@@ -1,4 +1,4 @@
-公開済み：No.1〜402＝402本（2026-12-12）
+公開済み：No.1〜505＝505本（2026-12-12）
 
 - 進め方：原稿 → `fmt.py`（改行）→ `closed.py <No上限>`（リンクが閉じている公開対象の一覧）→ `check.py` → `npx astro build` → commit → push
 - ビルドがメモリ不足で落ちる端末では `NODE_OPTIONS=--max-old-space-size=5120` を付ける
