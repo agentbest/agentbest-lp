@@ -105,7 +105,7 @@
 - sitemap の `<lastmod>` は `src/data/case-patterns.json` の `generatedAt`（生成器が書く）を `astro.config.mjs` が読む。
   記事側の日付に引きずられないようにするため。ファイルのmtimeを使うとVercelのcloneでビルド日に化けるので使わない。
 
-### 異動パターンの解説（/cases/guide/・120本）
+### 異動パターンの解説（/cases/guide/・220本）
 
 - データは `src/data/case-guides/<slug>.json`（1本1ファイル・手で編集してよい）、読み込みは `src/lib/caseGuides.ts`。`hero` は既存パターンの slug で、画像と「近い異動のモデルケース」に使う。
 - 人物の事例ではなく一般的な解説。**架空の人物・体験談・年収の金額・割合は書かない。**
