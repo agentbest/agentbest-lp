@@ -65,7 +65,7 @@ for s in targets:
         if r and r['check'] != '法': w.append('条文番号: ' + x[:40])
     for para in re.split(r'\n\s*\n', body):
         k = re.sub(r'\s', '', para)
-        if len(k) > 60: paras[k].append(s)
+        if len(k) > 60 and not k.startswith('（出典'): paras[k].append(s)
     if e: bad += 1
     if e or w: print(('NG ' if e else '注意 ') + s + ': ' + ' ／ '.join(e + ['(注意)' + x for x in w]))
 for k, v in paras.items():
