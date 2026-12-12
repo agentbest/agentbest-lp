@@ -1,0 +1,33 @@
+---
+// 異動パターンの解説の目次
+import Layout from '../../../layouts/Layout.astro';
+import Header from '../../../components/Header.astro';
+import { GUIDES, guideGroups } from '../../../lib/caseGuides';
+const groups = guideGroups();
+const description = `「どこから、どこへ」の転職を${GUIDES.length}の異動パターンごとに解説。評価される経験、足りないと見られやすい点、面接の質問、準備の進め方をまとめています。`;
+---
+<Layout title={`異動パターンの解説${GUIDES.length}本｜評価される経験と準備`} description={description}>
+  <Header />
+  <section class="wrap">
+    <nav class="breadcrumb" aria-label="パンくず"><a href="/">ホーム</a><span>/</span><a href="/cases/">転職事例集</a><span>/</span><span>異動パターンの解説</span></nav>
+    <h1>異動パターンの解説</h1>
+    <p>{description}</p>
+    {groups.map((g) => (
+      <>
+        <h2 id={g.key}>{g.label}</h2>
+        <ul>{g.guides.map((x) => <li><a href={`/cases/guide/${x.slug}/`}><b>{x.label}</b><span>{x.question}</span></a></li>)}</ul>
+      </>
+    ))}
+  </section>
+</Layout>
+<style>
+  .wrap { max-width: 980px; margin: 0 auto; padding: 32px 20px 72px; line-height: 1.8; color: #24292f; }
+  .breadcrumb { font-size: .84rem; color: #57606a; display: flex; flex-wrap: wrap; gap: .4em; }
+  h1 { font-size: 1.7rem; margin: .7em 0 .4em; }
+  h2 { font-size: 1.25rem; margin: 2em 0 .7em; }
+  ul { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 380px), 1fr)); gap: 10px; }
+  li a { display: block; height: 100%; background: #fff; border: 1px solid #dfe5e8; border-radius: 8px; padding: .9em 1.1em; }
+  li a:hover { border-color: #1e5f56; }
+  li b { display: block; }
+  li span { font-size: .86rem; color: #57606a; }
+</style>

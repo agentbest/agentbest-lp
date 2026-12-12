@@ -109,6 +109,8 @@ try {
 } catch {
   console.warn('[sitemap] case-patterns.json を読めませんでした。/cases の lastmod は全体の最新日にします');
 }
+// 異動パターンの解説（/cases/guide/）の更新日。中身を直したらここも直す
+const CASE_GUIDES_LASTMOD = new Date('2026-12-12');
 const NEWS_LASTMOD = new Map(NEWS.map((n) => [n.slug, n.date]));
 const NEWS_NEWEST = NEWS.length ? newestOf(NEWS) : null;
 
@@ -135,6 +137,7 @@ export default defineConfig({
         const isCases = item.url.includes('/cases/');
 
         const d =
+          (item.url.includes('/cases/guide/') && CASE_GUIDES_LASTMOD) ||
           (isCases && CASES_LASTMOD) ||
           (newsSlug && NEWS_LASTMOD.get(newsSlug)) ||
           (isNewsIndex && NEWS_NEWEST) ||

@@ -1,0 +1,120 @@
+---
+// 異動パターンの解説ページ。データは src/data/case-guides/、読み込みは src/lib/caseGuides.ts
+import Layout from '../../../layouts/Layout.astro';
+import Header from '../../../components/Header.astro';
+import ShareButtons from '../../../components/ShareButtons.astro';
+import { GUIDES } from '../../../lib/caseGuides';
+import { AREAS, PATTERN_BY_SLUG } from '../../../lib/cases';
+import { jobsGroupOfCaseArea, caseJobsUrl } from '../../../lib/jobsLink';
+
+export function getStaticPaths() {
+  return GUIDES.map((g) => ({ params: { slug: g.slug }, props: { g } }));
+}
+const { g } = Astro.props;
+const area = AREAS[g.area].label;
+const [from, to] = g.label.split(' → ');
+const jobs = jobsGroupOfCaseArea(g.area, g.slug);
+const jobsHref = jobs ? caseJobsUrl(jobs, { medium: 'cases-guide', campaign: g.slug }) : null;
+const same = GUIDES.filter((x) => x.area === g.area);
+const at = same.findIndex((x) => x.slug === g.slug);
+// 前後でつなぐ。先頭6件に固定すると、リンクが偏って届かないページが出る
+const near = Array.from({ length: Math.min(6, same.length - 1) }, (_, i) => same[(at + i + 1) % same.length]);
+const model = PATTERN_BY_SLUG.get(g.hero);
+const url = `https://www.agent-best.net/cases/guide/${g.slug}/`;
+const faqLd = { '@context': 'https://schema.org', '@type': 'FAQPage',
+  mainEntity: [{ q: g.question, a: g.answer }, ...g.faq].map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) };
+const breadcrumbLd = { '@context': 'https://schema.org', '@type': 'BreadcrumbList',
+  itemListElement: [['ホーム', 'https://www.agent-best.net/'], ['転職事例集', 'https://www.agent-best.net/cases/'], ['異動パターンの解説', 'https://www.agent-best.net/cases/guide/'], [g.label, url]]
+    .map(([name, item], i) => ({ '@type': 'ListItem', position: i + 1, name, item })) };
+---
+
+<Layout title={`${g.label}の転職｜評価される経験・面接の質問・準備`} description={g.description}>
+  <Header />
+  <article class="wrap">
+    <nav class="breadcrumb" aria-label="パンくず">
+      <a href="/">ホーム</a><span>/</span><a href="/cases/">転職事例集</a><span>/</span><a href="/cases/guide/">異動パターンの解説</a>
+    </nav>
+    <p class="eyebrow">{area}</p>
+    <h1>{g.label}</h1>
+    <div class="qa"><p class="q">{g.question}</p><p>{g.answer}</p></div>
+    <img class="hero" src={`/images/cases/${g.area}/${g.hero}-b.webp`} width="1280" height="720" alt="" decoding="async" />
+
+    <h2>仕事はどう変わるか</h2>
+    <div class="scroll">
+      <table>
+        <thead><tr><th></th><th>{from}</th><th>{to}</th></tr></thead>
+        <tbody>{g.diff.map((d) => <tr><th>{d.item}</th><td>{d.before}</td><td>{d.after}</td></tr>)}</tbody>
+      </table>
+    </div>
+
+    <h2>評価されやすい経験</h2>
+    {g.valued.map((x) => <><h3>{x.h}</h3><p>{x.p}</p></>)}
+    <h2>足りないと見られやすい点と埋め方</h2>
+    {g.gaps.map((x) => <><h3>{x.h}</h3><p>{x.p}</p></>)}
+    <h2>面接で聞かれやすい質問</h2>
+    {g.questions.map((x) => <div class="card"><h3>{x.q}</h3><p><b>質問の意図</b>{x.intent}</p><p><b>準備すること</b>{x.prep}</p></div>)}
+    <h2>職務経歴書で直すところ</h2>
+    <ul>{g.resume.map((x) => <li>{x}</li>)}</ul>
+    <h2>準備の進め方</h2>
+    <ol>{g.steps.map((x) => <li><b>{x.h}</b><br />{x.p}</li>)}</ol>
+    <h2>年収の考え方</h2>
+    <p>{g.income}</p>
+    <h2>向いている人・急がないほうがよい人</h2>
+    <h3>向いている人</h3>
+    <ul>{g.fit.map((x) => <li>{x}</li>)}</ul>
+    <h3>急がないほうがよい人</h3>
+    <ul>{g.unfit.map((x) => <li>{x}</li>)}</ul>
+    <h2>内定を受ける前に確認したいこと</h2>
+    <ul>{g.check.map((x) => <li>{x}</li>)}</ul>
+    <h2>よくある質問</h2>
+    {g.faq.map((x) => <><h3>{x.q}</h3><p>{x.a}</p></>)}
+
+    <div class="cta">
+      <h2>自分の経歴で考えたいとき</h2>
+      <p>どの経験が評価されそうか、何から準備するかは経歴によって変わります。整理したい方はキャリア相談をご利用ください。</p>
+      <a class="cta-btn" href="/consultation/">キャリア相談について見る →</a>
+      {jobs && jobsHref && <p><a href={jobsHref} target="_blank" rel="noopener" data-jobs-cta="cases">転職先の求人を見る：{jobs.label}の求人一覧 →</a></p>}
+    </div>
+
+    <h2>近い異動パターンの解説</h2>
+    <ul>{near.map((x) => <li><a href={`/cases/guide/${x.slug}/`}>{x.label}</a></li>)}</ul>
+    {model && <p>近い異動のモデルケース：<a href={`/cases/pattern/${model.slug}/`}>{model.label}</a></p>}
+    <ShareButtons title={`${g.label}の転職`} label="この解説をシェア" />
+  </article>
+  <script type="application/ld+json" is:inline set:html={JSON.stringify(faqLd)} />
+  <script type="application/ld+json" is:inline set:html={JSON.stringify(breadcrumbLd)} />
+</Layout>
+
+<style>
+  .wrap { max-width: 760px; margin: 0 auto; padding: 32px 20px 72px; line-height: 1.95; color: #24292f; }
+  .wrap a { color: #1e5f56; text-decoration: underline; }
+  .breadcrumb { font-size: .84rem; display: flex; gap: .4em; flex-wrap: wrap; }
+  .breadcrumb a { color: #57606a; text-decoration: none; }
+  .eyebrow { font-size: .8rem; color: #1e5f56; font-weight: 700; margin: 1.4em 0 .2em; }
+  h1 { font-size: 1.55rem; line-height: 1.5; margin: 0 0 .8em; }
+  h2 { font-size: 1.2rem; margin: 2.2em 0 .6em; padding-left: .6em; border-left: 3px solid #1e5f56; }
+  h3 { font-size: 1rem; margin: 1.3em 0 .3em; }
+  p, li, td, thead th { font-size: .95rem; }
+  p { margin: 0 0 .8em; }
+  li { margin-bottom: .5em; }
+  .qa { background: #fff; border: 1px solid #dfe5e8; border-left: 4px solid #1e5f56; border-radius: 8px; padding: 1.1em 1.3em .4em; }
+  .q { font-weight: 700; }
+  .hero { display: block; width: 100%; height: auto; border-radius: 12px; margin: 24px 0; }
+  .scroll { overflow-x: auto; }
+  table { width: 100%; min-width: 560px; border-collapse: collapse; line-height: 1.7; }
+  th, td { border: 1px solid #dfe5e8; padding: .65em .8em; text-align: left; vertical-align: top; background: #fff; }
+  thead th { background: #eaf2f0; }
+  tbody th { white-space: nowrap; font-size: .88rem; }
+  @media (max-width: 640px) {
+    table { min-width: 0; table-layout: fixed; }
+    th, td, thead th { font-size: .82rem; padding: .55em .5em; overflow-wrap: anywhere; }
+    tbody th { white-space: normal; font-size: .78rem; }
+    table th:first-child { width: 22%; }
+  }
+  .card { background: #fff; border: 1px solid #dfe5e8; border-radius: 8px; padding: .9em 1.2em .3em; margin-bottom: 1em; }
+  .card h3 { margin-top: 0; }
+  .card b { display: block; font-size: .82rem; color: #1e5f56; }
+  .cta { background: #eaf2f0; border-radius: 10px; padding: 1.3em 1.4em .7em; margin: 2.6em 0 1em; }
+  .cta h2 { border: 0; padding: 0; margin: 0 0 .4em; }
+  .wrap .cta-btn { display: inline-block; background: #1e5f56; color: #fff; text-decoration: none; font-weight: 700; border-radius: 8px; padding: .6em 1.2em; margin-bottom: .8em; }
+</style>

@@ -7,6 +7,7 @@ import CaseNote from '../../../components/CaseNote.astro';
 import ShareButtons from '../../../components/ShareButtons.astro';
 import CaseHero from '../../../components/CaseHero.astro';
 import { PATTERNS, PATTERN_BY_SLUG, casesOfPattern } from '../../../lib/cases';
+import { GUIDES } from '../../../lib/caseGuides';
 import { jobsGroupOfCaseArea, caseJobsUrl } from '../../../lib/jobsLink';
 
 export function getStaticPaths() {
@@ -37,6 +38,8 @@ const upCount = incomes.filter((d) => d > 40).length;
 const flatCount = incomes.filter((d) => d >= -40 && d <= 40).length;
 const downCount = incomes.filter((d) => d < -40).length;
 
+// このパターンに近い異動の解説（/cases/guide/）
+const guides = GUIDES.filter((g) => g.hero === slug);
 const related = PATTERNS.filter((p) => p.area === pattern.area && p.slug !== slug).slice(0, 6);
 
 const title = `${pattern.label}の転職事例${cases.length}件｜転職事例集`;
@@ -125,6 +128,15 @@ const breadcrumbLd = {
         </li>
       ))}
     </ol>
+
+    {guides.length > 0 && (
+      <>
+        <h2>近い異動の解説</h2>
+        <ul class="rel">
+          {guides.map((g) => <li><a href={`/cases/guide/${g.slug}/`}>{g.label}</a></li>)}
+        </ul>
+      </>
+    )}
 
     {related.length > 0 && (
       <>
