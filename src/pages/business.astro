@@ -32,7 +32,6 @@ const services = [
     body: '当社が面談したうえで、求人に合う方だけをご紹介します。費用は入社が決まったときにだけ発生します。求人票がまだ固まっていない段階からご相談いただけます。',
     price: '成功報酬（入社決定時のみ）',
     items: [
-      { label: '人材紹介について詳しく', note: '進め方・ご依頼の流れ・よくあるご質問', href: '/business/recruiting/', internal: true },
       ...(hasColumns ? [{ label: '採用ご担当者さま向けコラム', note: '人材紹介の使い方・中途採用の進め方', href: '/business/column/', internal: true }] : []),
     ],
     cta: { href: '#contact', label: '求人を依頼する', internal: true, type: '人材紹介（求人のご依頼）' },
@@ -48,7 +47,7 @@ const services = [
     items: [
       { label: 'スカウト代行', note: 'OpenWork・BizReach・doda・AMBIなど／月額0円のプランから', href: 'https://scout.agent-best.net/' },
       { label: 'OfferBox運用代行', note: '新卒／入社承諾時のみ20万円の完全成果報酬', href: 'https://offerboxapp.com/', child: true },
-      { label: 'Green運用代行', note: 'IT・Web中途／成功報酬・入社時1名50万円', href: 'https://green.agent-best.net/', child: true },
+      { label: 'Green運用代行', note: 'IT・Web中途／完全成果報酬・面談課金・月額の3プラン', href: 'https://green.agent-best.net/', child: true },
     ],
     cta: null,
   },
