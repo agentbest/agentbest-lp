@@ -14,7 +14,7 @@ sources:
     url: "https://www.mhlw.go.jp/content/001003997.pdf"
   - name: "個人情報保護委員会「個人情報の保護に関する法律についてのガイドライン」に関するQ&A"
     url: "https://www.ppc.go.jp/personalinfo/faq/APPI_QA/"
-  - name: "厚生労働省「公正な採用選考の基本」"
+  - name: "厚生労働省「採用選考時に配慮すべき事項」"
     url: "https://kouseisaiyou.mhlw.go.jp/consider.html"
 ---
 
