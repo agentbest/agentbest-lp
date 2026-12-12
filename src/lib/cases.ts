@@ -46,6 +46,11 @@ export interface CasePattern {
   count: number;
 }
 
+/** 事例集全体の注記。/cases 配下の全ページが CaseNote.astro 経由で表示する。外さないこと（2026-12-12 復活） */
+export const DISCLAIMER =
+  '転職市場でよく見られる異動をもとに作成した架空の事例で、実在の方の転職記録や当社の支援実績ではありません。' +
+  '年齢・年収・応募社数などの数字も例として設定したもので、実際の選考結果や年収を示すものではありません。';
+
 export const CASES = casesJson as unknown as CaseItem[];
 export const PATTERNS = (patternsJson as any).patterns as CasePattern[];
 export const AREAS = (patternsJson as any).areas as Record<string, { label: string; note: string }>;

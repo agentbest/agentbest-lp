@@ -4,6 +4,7 @@
 // ⚠ 事例はモデルケース（実支援実績ではない）。「当社が支援した」と読める表現を足さないこと。
 import Layout from '../../layouts/Layout.astro';
 import Header from '../../components/Header.astro';
+import CaseNote from '../../components/CaseNote.astro';
 import ShareButtons from '../../components/ShareButtons.astro';
 import CaseHero from '../../components/CaseHero.astro';
 import { CASES, PATTERN_BY_SLUG, casesOfPattern } from '../../lib/cases';
@@ -27,7 +28,7 @@ const others = [0, 6, 12, 18].map((i) => siblings[i % siblings.length]).filter(B
 
 const title = `${item.title}｜${item.subtitle}｜転職事例集`;
 const description =
-  `${item.age}歳、${item.before.company}の${item.before.role}から${item.after.company}の${item.after.role}へ。` +
+  `【モデルケース】${item.age}歳、${item.before.company}の${item.before.role}から${item.after.company}の${item.after.role}へ。` +
   `年収${item.before.income}万円→${item.after.income}万円。${item.summary}`;
 
 const breadcrumbLd = {
@@ -50,9 +51,10 @@ const breadcrumbLd = {
       <a href={`/cases/pattern/${pattern.slug}/`}>{pattern.label}</a>
     </nav>
 
-    <p class="eyebrow">{item.areaLabel}／{pattern.label}</p>
+    <p class="eyebrow">モデルケース／{item.areaLabel}／{pattern.label}</p>
     <h1>{item.title}</h1>
     <p class="sub">{item.subtitle}</p>
+    <CaseNote />
     <CaseHero pattern={pattern} variant="a" />
 
     <table class="facts">

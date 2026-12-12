@@ -3,11 +3,12 @@
 // 結果はURLで変わるので noindex（実体のページは /cases/pattern/… と /cases/{id}/ 側にある）。
 import Layout from '../../../layouts/Layout.astro';
 import Header from '../../../components/Header.astro';
+import CaseNote from '../../../components/CaseNote.astro';
 import { CASES } from '../../../lib/cases';
 
 const total = CASES.length;
 const title = '事例をしぼり込む｜転職事例集';
-const description = `転職事例${total.toLocaleString()}件を、領域・年代・年収帯・キーワードでしぼり込めます。`;
+const description = `転職のモデルケース${total.toLocaleString()}件を、領域・年代・年収帯・キーワードでしぼり込めます。`;
 ---
 
 <Layout title={title} description={description} noindex={true}>
@@ -19,6 +20,7 @@ const description = `転職事例${total.toLocaleString()}件を、領域・年�
 
     <h1>事例をしぼり込む</h1>
     <p class="lead">全{total.toLocaleString()}件から、領域・年代・年収帯・キーワードで絞り込めます。</p>
+    <CaseNote />
 
     <form class="case-search" role="search" id="f" action="/cases/search/" method="get">
       <label class="sr-only" for="q">キーワード</label>

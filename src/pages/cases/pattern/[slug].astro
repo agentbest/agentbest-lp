@@ -3,6 +3,7 @@
 // /cases/ の中で最も情報量が多い階層。1パターン＝1つの問いに答えるページとして作る。
 import Layout from '../../../layouts/Layout.astro';
 import Header from '../../../components/Header.astro';
+import CaseNote from '../../../components/CaseNote.astro';
 import ShareButtons from '../../../components/ShareButtons.astro';
 import CaseHero from '../../../components/CaseHero.astro';
 import { PATTERNS, PATTERN_BY_SLUG, casesOfPattern } from '../../../lib/cases';
@@ -40,7 +41,7 @@ const related = PATTERNS.filter((p) => p.area === pattern.area && p.slug !== slu
 
 const title = `${pattern.label}の転職事例${cases.length}件｜転職事例集`;
 const description =
-  `${pattern.question} この移動の事例を${cases.length}件掲載しています。` +
+  `${pattern.question} この移動のモデルケースを${cases.length}件掲載しています。` +
   '転職前後の職種、年収がどう動いたか、選考でネックになった点とその進め方までをまとめました。';
 
 const faqLd = {
@@ -51,8 +52,8 @@ const faqLd = {
     name: pattern.question,
     acceptedAnswer: {
       '@type': 'Answer',
-      text: `${pattern.lead} この移動の事例を${cases.length}件掲載しています。` +
-        `選考でネックになりやすいのは「${barrierTally.map(([k]) => k).slice(0, 3).join('」「')}」。`,
+      text: `${pattern.lead} この移動のモデルケース（架空の事例）を${cases.length}件掲載しています。` +
+        `モデルケースで選考の論点として多く設定しているのは「${barrierTally.map(([k]) => k).slice(0, 3).join('」「')}」。`,
     },
   }],
 };
@@ -77,17 +78,18 @@ const breadcrumbLd = {
     <p class="eyebrow">{pattern.areaLabel}</p>
     <h1>{pattern.label}</h1>
     <p class="lead">{pattern.lead}</p>
+    <CaseNote />
     <CaseHero pattern={pattern} variant="b" />
 
     <div class="qa">
       <p class="q">{pattern.question}</p>
       <p class="a">
-        この移動の事例を<strong>{cases.length}件</strong>掲載しています。
+        この移動のモデルケースを<strong>{cases.length}件</strong>掲載しています。
         この{cases.length}件の中で選考の論点になっていたのは、
         {barrierTally.map(([k], i) => (<><b>「{k}」</b>{i < barrierTally.length - 1 ? '、' : ''}</>))}。
         年収は{flatCount === 0 && downCount === 0          ? <><b>{cases.length}件すべてで上がっています</b>。</>          : <><b>上がったケースが{upCount}件</b>、横ばいが{flatCount}件、下がったケースが{downCount}件です。</>}
       </p>
-      <p class="a-note">※ 市場全体の統計ではなく、この事例集に収録した{cases.length}件の内訳です。</p>
+      <p class="a-note">※ 収録したモデルケース{cases.length}件の内訳です。実際の転職者や市場の統計ではありません。</p>
     </div>
 
     <div class="cols">
@@ -105,7 +107,7 @@ const breadcrumbLd = {
       </div>
     </div>
 
-    <h2 id="cases">事例{cases.length}件</h2>
+    <h2 id="cases">モデルケース{cases.length}件</h2>
     <ol class="case-list">
       {cases.map((c, i) => (
         <li>

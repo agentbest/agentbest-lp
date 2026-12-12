@@ -4,6 +4,7 @@
 // ここは「どのパターンから読むか」を選ばせる階層。
 import Layout from '../../layouts/Layout.astro';
 import Header from '../../components/Header.astro';
+import CaseNote from '../../components/CaseNote.astro';
 import ShareButtons from '../../components/ShareButtons.astro';
 import { CASES, PATTERNS, patternGroups } from '../../lib/cases';
 import { jobsUrl, skillUrl } from '../../lib/jobsLink';
@@ -19,7 +20,7 @@ const samples = groups
 
 const title = `転職事例集｜${total.toLocaleString()}件の異動パターンから探す`;
 const description =
-  `IT・SaaS・コンサル・M&A領域の転職事例を${total.toLocaleString()}件収録。` +
+  `IT・SaaS・コンサル・M&A領域の転職のモデルケースを${total.toLocaleString()}件収録（実在の方の記録ではありません）。` +
   `「大手SIerのPjM→SaaSのPdM」のような${PATTERNS.length}種類の異動パターンごとに、` +
   `転職前後の職種・年収の動き・選考でネックになった点・その突破の仕方をまとめています。`;
 
@@ -51,10 +52,11 @@ const breadcrumbLd = {
 
     <h1>転職事例集</h1>
     <p class="lead">
-      「どこから、どこへ」で整理した転職の事例集です。全<strong>{total.toLocaleString()}件</strong>を
+      「どこから、どこへ」で整理した、転職のモデルケース集です。全<strong>{total.toLocaleString()}件</strong>を
       <strong>{PATTERNS.length}種類</strong>の異動パターンに分けて収録しています。
       1件ごとに、転職前の状況・きっかけ・<strong>選考でネックになったこと</strong>・どう進めたか・年収の動きまでを記載しました。
     </p>
+    <CaseNote />
 
     <form class="case-search" action="/cases/search/" method="get" role="search">
       <label class="sr-only" for="q">事例を検索</label>
