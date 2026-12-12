@@ -1,0 +1,508 @@
+---
+/* 人材紹介（企業さま向け）のLP。2026-12-12 作成。
+   /business/ は3サービスの一覧で、人材紹介はカード1枚だけだったため、人材紹介だけの説明ページを足した。
+   方針（ハチワレさん 12/12）：料金の料率・実績（取引企業名・紹介人数）は載せない。
+   フォームは /business/ ・ /contact/ と同じGoogleフォーム。entry ID を変えると全部壊れる。
+   本文の先頭を「【ご相談の種類】人材紹介（求人のご依頼）」にしておくと、
+   問い合わせ表（打ち合わせベース）の自動仕分けで「採用・人材紹介のご依頼」に入る。 */
+import Layout from '../../layouts/Layout.astro';
+import Header from '../../components/Header.astro';
+import ShareButtons from '../../components/ShareButtons.astro';
+import FooterSites from '../../components/FooterSites.astro';
+import { getCollection } from 'astro:content';
+
+const FORM_ACTION =
+  'https://docs.google.com/forms/d/e/1FAIpQLSd8Zk9Rxsg292K8R_ttnRYa5d4uXMBkSFrnlEVTFts6feRx6g/formResponse';
+const ENTRY = {
+  company: 'entry.1620407772',
+  name: 'entry.2140471957',
+  email: 'entry.417521654',
+  message: 'entry.1952858857',
+};
+
+const areas = [
+  { name: 'IT・Web', roles: 'PM・PdM／エンジニア（Web・インフラ・組込み・FDE）／SaaSの営業・CS・マーケ' },
+  { name: 'スタートアップ', roles: '事業開発・BizDev／経営企画／コーポレート（経理・人事・法務）／立ち上げ期の1人目の人事・エンジニア' },
+  { name: 'M&A', roles: 'M&Aアドバイザー・仲介／FAS／事業会社のM&A・PMI担当' },
+  { name: 'コンサルティング', roles: '戦略・総合・ITコンサル／業務改革・PMO／ファーム出身者の事業会社転職' },
+];
+
+const worries = [
+  '求人を出しても、合わない人の書類ばかり届く',
+  'エージェントに依頼したのに、推薦がほとんど来ない',
+  '採りたい人物像を、うまく言葉にできていない',
+  '面接まで進んでも、辞退や内定承諾で止まる',
+  '初めての中途採用で、何から決めればよいかわからない',
+];
+
+const strengths = [
+  {
+    t: '面談した方だけをご紹介します',
+    d: '書類を右から左へ流すことはしません。当社が面談し、経歴だけでなく志向や転職の理由まで聞いたうえで、求人に合う方だけを推薦します。推薦のたびに、なぜ合うと考えたかを添えます。',
+  },
+  {
+    t: '求人票が固まる前から一緒に考えます',
+    d: '「こういう人がほしいが、条件の決め方がわからない」という段階からご相談いただけます。業務・チーム・評価のされ方を伺い、候補者に伝わる求人票の形にします。',
+  },
+  {
+    t: '面接の観点を伺い、候補者の準備まで行います',
+    d: '書類が通ったら、面接官と見たい観点を必ず伺います。候補者には企業の事業や面接の観点を伝えて準備してもらうので、面接の時間を見極めに使っていただけます。',
+  },
+  {
+    t: '選考が止まらないよう、こちらから確認します',
+    d: '推薦後しばらく結果が出ない場合は当社から状況を伺います。面接後の評価は候補者に丁寧に伝え、辞退の理由や迷っている点も隠さず共有します。',
+  },
+];
+
+const flow = [
+  { t: 'お問い合わせ', d: 'フォームから、採用したい職種・時期など、わかる範囲でお送りください。' },
+  { t: 'ご契約', d: '人材紹介の基本契約を結びます。費用は入社が決まったときにだけ発生します。' },
+  { t: 'ヒアリング・求人票', d: '事業・チーム・求める人物像を伺い、求人票を整えます。オンラインで1時間ほどです。' },
+  { t: '候補者探し・面談', d: '当社の求職者や新たに集めた候補者と面談し、合う方を選びます。' },
+  { t: 'ご推薦・面接', d: '推薦理由を添えてご紹介します。日程調整は当社が行います。' },
+  { t: '内定・入社', d: '条件のすり合わせや入社日の調整まで、候補者との間に入ります。' },
+];
+
+const faqs = [
+  {
+    q: '費用はいつ、どのくらいかかりますか？',
+    a: '入社が決まったときにだけ、成功報酬をいただきます。ご依頼や推薦、面接の段階では費用はかかりません。料率と、早期に退職した場合の返金の規定は、ご契約の前にご説明します。',
+  },
+  {
+    q: '求人票がなくても依頼できますか？',
+    a: 'できます。ヒアリングで伺った内容をもとに、当社で求人票の案をお作りします。',
+  },
+  {
+    q: 'どんな職種・年代の方を紹介できますか？',
+    a: 'IT・スタートアップ・M&A・コンサルティングの4領域で、20代・30代の方が中心です。それ以外の職種も、まずはご相談ください。お役に立てない場合は正直にお伝えします。',
+  },
+  {
+    q: 'ほかのエージェントと並行して依頼してもよいですか？',
+    a: 'もちろんです。同じ方が重複して推薦された場合の扱いは、契約の内容に沿って整理します。',
+  },
+  {
+    q: '1名だけの採用や、急ぎの採用でも対応できますか？',
+    a: '対応できます。急ぎの場合は、最初のヒアリングで「いつまでに・何名」を伺い、候補者探しの進め方を決めます。',
+  },
+  {
+    q: 'スカウト媒体の運用代行もお願いできますか？',
+    a: 'できます。自社で媒体を契約している場合は、スカウト代行のほうが合うこともあります。どちらがよいかも含めてご相談ください。',
+  },
+];
+
+const types = ['人材紹介（求人のご依頼）', '人材紹介について相談したい（まだ依頼は決まっていない）', 'その他'];
+
+/* 企業向けコラム（/business/column/）の新着。0本のあいだは節ごと出さない */
+const columns = (await getCollection('business'))
+  .sort((a, b) => b.data.pubDate.getTime() - a.data.pubDate.getTime())
+  .slice(0, 6);
+
+const title = '人材紹介のご依頼（採用企業さま向け）｜IT・スタートアップ・M&A・コンサル｜株式会社エージェントベスト';
+const description =
+  '株式会社エージェントベストの人材紹介サービスです。IT・スタートアップ・M&A・コンサルティングの4領域で、当社が面談した20代・30代の候補者をご紹介します。費用は入社が決まったときだけ。求人票が固まる前からご相談いただけます。';
+---
+
+<Layout title={title} description={description}>
+  <Header />
+
+  <main>
+    <!-- ============ HERO ============ -->
+    <section class="r-hero">
+      <div class="wrap">
+        <p class="r-crumb"><a href="/business/">採用ご担当者さまへ</a> ／ 人材紹介</p>
+        <span class="eyebrow">Recruiting Agency</span>
+        <h1 class="r-hero-title">会って確かめた人だけを、<br />ご紹介します。</h1>
+        <p class="r-hero-lead">
+          IT・スタートアップ・M&amp;A・コンサルティングの4領域で、20代・30代の候補者をご紹介する人材紹介サービスです。
+          当社が面談し、求人に合うと判断した方だけを推薦します。費用は入社が決まったときにだけかかります。
+        </p>
+        <div class="r-hero-cta">
+          <a href="#contact" class="btn">求人を依頼する <span class="arrow" aria-hidden="true">→</span></a>
+          <a href="#flow" class="r-link">ご依頼の流れを見る</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ お悩み ============ -->
+    <section class="section r-worries">
+      <div class="wrap">
+        <header class="r-head reveal">
+          <span class="eyebrow">Issues</span>
+          <h2>こんなお悩みはありませんか</h2>
+        </header>
+        <ul class="r-checks reveal">
+          {worries.map((w) => <li>{w}</li>)}
+        </ul>
+        <p class="r-note reveal">どれも、求人票の段階から候補者と面接の準備まで一緒に進めることで改善できることがあります。</p>
+      </div>
+    </section>
+
+    <!-- ============ 領域 ============ -->
+    <section class="section r-areas">
+      <div class="wrap">
+        <header class="r-head reveal">
+          <span class="eyebrow">Areas</span>
+          <h2>ご紹介できる領域</h2>
+          <p class="r-desc">20代・30代の、経験を積んで次の役割を探している方が中心です。</p>
+        </header>
+        <div class="r-area-grid">
+          {areas.map((a) => (
+            <div class="r-area reveal">
+              <h3>{a.name}</h3>
+              <p>{a.roles}</p>
+            </div>
+          ))}
+        </div>
+        <p class="r-note reveal">上に無い職種も、まずはご相談ください。お役に立てない場合は正直にお伝えします。</p>
+      </div>
+    </section>
+
+    <!-- ============ 特長 ============ -->
+    <section class="section r-strengths">
+      <div class="wrap">
+        <header class="r-head reveal">
+          <span class="eyebrow">Our Approach</span>
+          <h2>エージェントベストの進め方</h2>
+        </header>
+        <ol class="r-str-list">
+          {strengths.map((s, i) => (
+            <li class="r-str reveal">
+              <span class="r-str-no">{String(i + 1).padStart(2, '0')}</span>
+              <div>
+                <h3>{s.t}</h3>
+                <p>{s.d}</p>
+              </div>
+            </li>
+          ))}
+        </ol>
+      </div>
+    </section>
+
+    <!-- ============ 流れ ============ -->
+    <section id="flow" class="section r-flow">
+      <div class="wrap">
+        <header class="r-head reveal">
+          <span class="eyebrow">Flow</span>
+          <h2>ご依頼の流れ</h2>
+        </header>
+        <ol class="r-steps">
+          {flow.map((f, i) => (
+            <li class="r-step reveal">
+              <span class="r-step-no">STEP {i + 1}</span>
+              <h3>{f.t}</h3>
+              <p>{f.d}</p>
+            </li>
+          ))}
+        </ol>
+        <p class="r-price reveal">費用：成功報酬（入社が決まったときのみ）。料率と返金の規定はご契約前にご説明します。</p>
+      </div>
+    </section>
+
+    <!-- ============ FAQ ============ -->
+    <section class="section r-faq">
+      <div class="wrap">
+        <header class="r-head reveal">
+          <span class="eyebrow">FAQ</span>
+          <h2>よくあるご質問</h2>
+        </header>
+        <div class="r-faq-list">
+          {faqs.map((f) => (
+            <details class="r-qa reveal">
+              <summary>{f.q}</summary>
+              <p>{f.a}</p>
+            </details>
+          ))}
+        </div>
+      </div>
+    </section>
+
+    {columns.length > 0 && (
+      <section class="section r-columns">
+        <div class="wrap">
+          <header class="r-head reveal">
+            <span class="eyebrow">Column</span>
+            <h2>採用ご担当者さま向けのコラム</h2>
+          </header>
+          <div class="r-col-grid">
+            {columns.map((c) => (
+              <a class="r-col reveal" href={`/business/column/${c.slug}/`}>
+                <span class="r-col-cat">{c.data.category}</span>
+                <span class="r-col-title">{c.data.title}</span>
+              </a>
+            ))}
+          </div>
+          <p class="r-more"><a href="/business/column/">コラムの一覧へ →</a></p>
+        </div>
+      </section>
+    )}
+
+    <!-- ============ お問い合わせ ============ -->
+    <section id="contact" class="section r-contact">
+      <div class="wrap r-contact-grid">
+        <header class="r-head">
+          <span class="eyebrow">Contact</span>
+          <h2>求人のご依頼・ご相談</h2>
+          <p class="r-desc">内容を確認のうえ、担当者よりご連絡いたします。営業のお電話はいたしません。</p>
+          <p class="r-alt">
+            スカウト代行・求人広告などほかのサービスは<a href="/business/">サービス一覧</a>をご覧ください。<br />
+            転職をお考えの方は<a href="/consultation/">キャリア相談の窓口</a>へどうぞ。
+          </p>
+        </header>
+
+        <div class="r-form-wrap">
+          <form id="contact-form" novalidate
+            data-action={FORM_ACTION}
+            data-company={ENTRY.company}
+            data-name={ENTRY.name}
+            data-email={ENTRY.email}
+            data-message={ENTRY.message}
+          >
+            <div class="field">
+              <label for="type">ご相談の種類</label>
+              <select id="type" name="type">
+                {types.map((t) => <option value={t}>{t}</option>)}
+              </select>
+            </div>
+            <div class="field">
+              <label for="company">会社名 <span class="req">必須</span></label>
+              <input type="text" id="company" name="company" required autocomplete="organization" />
+            </div>
+            <div class="field">
+              <label for="name">お名前 <span class="req">必須</span></label>
+              <input type="text" id="name" name="name" required autocomplete="name" />
+            </div>
+            <div class="field">
+              <label for="email">メールアドレス <span class="req">必須</span></label>
+              <input type="email" id="email" name="email" required autocomplete="email" />
+            </div>
+            <div class="field">
+              <label for="howfound">当社を知ったきっかけ <span class="opt">任意</span></label>
+              <select id="howfound" name="howfound">
+                <option value="">選択してください</option>
+                <option>検索（Google・Yahoo!など）</option>
+                <option>生成AI（ChatGPT・Gemini・Claudeなど）</option>
+                <option>記事・コラムを読んで</option>
+                <option>SNS（X・note・LinkedInなど）</option>
+                <option>ご紹介・口コミ</option>
+                <option>採用媒体・パートナー企業から</option>
+                <option>以前から知っていた・取引がある</option>
+                <option>その他</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="message">ご依頼・ご相談の内容 <span class="req">必須</span></label>
+              <textarea id="message" name="message" rows="6" required placeholder="採用したい職種・人数・時期など、わかる範囲でご記入ください。求人票がまだ無くても構いません。"></textarea>
+            </div>
+
+            <p class="form-error" id="form-error" role="alert"></p>
+            <button type="submit" class="btn submit-btn" id="submit-btn">
+              送信する <span class="arrow" aria-hidden="true">→</span>
+            </button>
+            <p class="privacy-note">送信いただいた情報は、お問い合わせ対応の目的にのみ利用いたします。</p>
+          </form>
+
+          <div class="thanks" id="thanks" hidden>
+            <span class="thanks-mark" aria-hidden="true"></span>
+            <h3>送信しました</h3>
+            <p>
+              お問い合わせありがとうございます。<br />
+              内容を確認のうえ、担当者よりご連絡いたします。
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="wrap">
+      <ShareButtons title={title} label="このページをシェア" />
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <div class="footer-brand">
+        <img class="footer-logo" src="/logo-white.png" alt="エージェントベスト" width="508" height="120" loading="lazy" decoding="async" />
+        <p class="footer-tag">20代・30代ハイクラスのための転職エージェント</p>
+      </div>
+      <p class="footer-meta">
+        株式会社エージェントベスト　有料職業紹介事業 許可番号 13-ユ-316964<br />
+        東京都港区六本木4-8-7　嶋田ビル5階
+      </p>
+      <FooterSites />
+    </div>
+    <div class="wrap footer-base">
+      <small>&copy; {new Date().getFullYear()} Agent Best Inc.</small>
+    </div>
+  </footer>
+
+  <script>
+    const els = document.querySelectorAll('.reveal');
+    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches || !('IntersectionObserver' in window)) {
+      els.forEach((el) => el.classList.add('is-in'));
+    } else {
+      const io = new IntersectionObserver((entries) => {
+        entries.forEach((e) => {
+          if (e.isIntersecting) { e.target.classList.add('is-in'); io.unobserve(e.target); }
+        });
+      }, { threshold: 0.12, rootMargin: '0px 0px -8% 0px' });
+      els.forEach((el) => io.observe(el));
+    }
+
+    /* フォーム送信（/business/ と同じGoogleフォーム。種類は本文の先頭に付けて送る） */
+    const typeSel = document.getElementById('type') as HTMLSelectElement | null;
+    const form = document.getElementById('contact-form') as HTMLFormElement | null;
+    const thanks = document.getElementById('thanks');
+    const errBox = document.getElementById('form-error');
+    const submitBtn = document.getElementById('submit-btn') as HTMLButtonElement | null;
+
+    if (form && thanks && errBox && submitBtn) {
+      form.addEventListener('submit', async (e) => {
+        e.preventDefault();
+        errBox.textContent = '';
+        const get = (id: string) =>
+          (document.getElementById(id) as HTMLInputElement | HTMLTextAreaElement).value.trim();
+        const company = get('company');
+        const name = get('name');
+        const email = get('email');
+        const message = get('message');
+        const type = typeSel ? typeSel.value : '';
+
+        if (!company || !name || !email || !message) {
+          errBox.textContent = 'すべての項目をご入力ください。';
+          return;
+        }
+        if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
+          errBox.textContent = 'メールアドレスの形式をご確認ください。';
+          return;
+        }
+
+        submitBtn.disabled = true;
+        submitBtn.textContent = '送信中...';
+
+        const howSel = document.getElementById('howfound') as HTMLSelectElement | null;
+        let ref = '';
+        try { ref = sessionStorage.getItem('ab_ref') || ''; } catch (e) {}
+        const trail = `\n\n知ったきっかけ：${howSel && howSel.value ? howSel.value : '未回答'}\n流入元：${ref || '不明'}`;
+
+        const data = new FormData();
+        data.append(form.dataset.company!, company);
+        data.append(form.dataset.name!, name);
+        data.append(form.dataset.email!, email);
+        data.append(form.dataset.message!, `【ご相談の種類】${type}\n\n${message}${trail}\n\nお問い合わせ元：コーポレート 人材紹介LP（求人のご依頼）`);
+
+        try {
+          await fetch(form.dataset.action!, { method: 'POST', mode: 'no-cors', body: data });
+          form.hidden = true;
+          thanks.hidden = false;
+        } catch (err) {
+          submitBtn.disabled = false;
+          submitBtn.textContent = '送信する';
+          errBox.textContent = '送信に失敗しました。お手数ですが、時間をおいて再度お試しください。';
+        }
+      });
+    }
+  </script>
+
+  <style>
+    .r-hero { padding-block: clamp(56px, 9vw, 112px) clamp(36px, 5vw, 60px); }
+    .r-crumb { font-size: 0.8rem; color: var(--slate); margin-bottom: 1.4rem; }
+    .r-crumb a { color: var(--teal); text-decoration: underline; text-underline-offset: 3px; }
+    .r-hero-title { font-size: clamp(1.9rem, 4.8vw, 3rem); margin-top: 1rem; letter-spacing: 0.04em; line-height: 1.5; }
+    .r-hero-lead { color: var(--slate); margin-top: 1.6rem; line-height: 2; max-width: 42em; }
+    .r-hero-cta { display: flex; flex-wrap: wrap; align-items: center; gap: 1rem 1.8rem; margin-top: 2.2rem; }
+    .r-link { color: var(--teal); text-decoration: underline; text-underline-offset: 4px; font-size: 0.92rem; }
+
+    .r-head h2 { font-size: clamp(1.5rem, 3.4vw, 2.1rem); margin-top: 0.8rem; letter-spacing: 0.04em; }
+    .r-desc { color: var(--slate); margin-top: 1rem; line-height: 1.9; }
+    .r-note { color: var(--slate); margin-top: 1.6rem; line-height: 1.9; font-size: 0.92rem; }
+
+    .r-worries { background: var(--paper-deep); }
+    .r-checks { list-style: none; margin: clamp(24px, 4vw, 36px) 0 0; padding: 0; display: grid; gap: 10px; }
+    .r-checks li {
+      position: relative; padding: 1rem 1.2rem 1rem 3rem; background: var(--paper);
+      border: 1px solid var(--hairline); border-radius: 2px; line-height: 1.7;
+    }
+    .r-checks li::before {
+      content: ""; position: absolute; left: 1.2rem; top: 1.25rem; width: 0.9rem; height: 0.5rem;
+      border-left: 2px solid var(--teal); border-bottom: 2px solid var(--teal); transform: rotate(-45deg);
+    }
+
+    .r-area-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 14px; margin-top: clamp(24px, 4vw, 40px); }
+    @media (max-width: 640px) { .r-area-grid { grid-template-columns: 1fr; } }
+    .r-area { padding: clamp(20px, 3vw, 30px); border: 1px solid var(--hairline); border-radius: 3px; background: var(--paper); }
+    .r-area h3 { font-size: 1.2rem; color: var(--teal); letter-spacing: 0.04em; }
+    .r-area p { margin-top: 0.7rem; color: var(--slate); line-height: 1.9; font-size: 0.92rem; }
+
+    .r-strengths { background: var(--paper-deep); }
+    .r-str-list { list-style: none; margin: clamp(24px, 4vw, 40px) 0 0; padding: 0; display: grid; gap: 16px; }
+    .r-str {
+      display: grid; grid-template-columns: auto 1fr; gap: clamp(16px, 3vw, 32px);
+      padding: clamp(22px, 3.4vw, 36px); background: var(--paper); border: 1px solid var(--hairline); border-radius: 3px;
+    }
+    .r-str-no { font-family: var(--font-display); font-size: clamp(1.5rem, 3vw, 2rem); color: var(--teal); line-height: 1; }
+    .r-str h3 { font-size: clamp(1.1rem, 2.4vw, 1.35rem); letter-spacing: 0.03em; line-height: 1.6; }
+    .r-str p { margin-top: 0.7rem; color: var(--slate); line-height: 1.95; font-size: 0.94rem; }
+    @media (max-width: 560px) { .r-str { grid-template-columns: 1fr; } }
+
+    .r-steps { list-style: none; margin: clamp(24px, 4vw, 40px) 0 0; padding: 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
+    @media (max-width: 860px) { .r-steps { grid-template-columns: 1fr 1fr; } }
+    @media (max-width: 560px) { .r-steps { grid-template-columns: 1fr; } }
+    .r-step { padding: 1.3rem 1.4rem; border: 1px solid var(--hairline); border-radius: 2px; background: var(--paper); }
+    .r-step-no { font-size: 0.72rem; letter-spacing: 0.1em; color: var(--teal); font-weight: 700; }
+    .r-step h3 { margin-top: 0.4rem; font-size: 1.05rem; }
+    .r-step p { margin-top: 0.5rem; color: var(--slate); font-size: 0.88rem; line-height: 1.85; }
+    .r-price { margin-top: 1.8rem; font-weight: 700; color: var(--teal); line-height: 1.8; }
+
+    .r-faq { background: var(--paper-deep); }
+    .r-faq-list { margin-top: clamp(24px, 4vw, 40px); display: grid; gap: 10px; }
+    .r-qa { background: var(--paper); border: 1px solid var(--hairline); border-radius: 2px; padding: 1.1rem 1.3rem; }
+    .r-qa summary { cursor: pointer; font-weight: 700; line-height: 1.7; }
+    .r-qa p { margin-top: 0.8rem; color: var(--slate); line-height: 1.95; font-size: 0.94rem; }
+
+    .r-col-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; margin-top: clamp(24px, 4vw, 40px); }
+    @media (max-width: 860px) { .r-col-grid { grid-template-columns: 1fr 1fr; } }
+    @media (max-width: 560px) { .r-col-grid { grid-template-columns: 1fr; } }
+    .r-col { display: block; padding: 1.1rem 1.2rem; background: var(--paper); border: 1px solid var(--hairline); border-radius: 2px; transition: border-color .2s ease; }
+    .r-col:hover { border-color: var(--teal); }
+    .r-col-cat { display: block; font-size: 0.72rem; letter-spacing: 0.08em; color: var(--teal); font-weight: 700; }
+    .r-col-title { display: block; margin-top: 0.4rem; font-weight: 700; line-height: 1.6; font-size: 0.94rem; }
+    .r-more { margin-top: 1.4rem; }
+    .r-more a { color: var(--teal); text-decoration: underline; text-underline-offset: 3px; }
+
+    .r-contact-grid { display: grid; gap: clamp(32px, 5vw, 64px); align-items: start; }
+    @media (min-width: 880px) { .r-contact-grid { grid-template-columns: 0.85fr 1.15fr; } }
+    .r-alt { margin-top: 1.4rem; font-size: 0.88rem; color: var(--slate); padding-top: 1.2rem; border-top: 1px solid var(--hairline); line-height: 1.9; }
+    .r-alt a { color: var(--teal); text-decoration: underline; text-underline-offset: 3px; }
+    .r-form-wrap { background: var(--paper); border: 1px solid var(--hairline); padding: clamp(24px, 4vw, 48px); border-radius: 3px; }
+    .field { margin-bottom: 1.5rem; }
+    .field label { display: block; font-size: 0.86rem; font-weight: 700; letter-spacing: 0.04em; margin-bottom: 0.6rem; color: var(--ink); }
+    .opt { font-size: .64rem; font-weight: 700; opacity: .6; border: 1px solid currentColor; border-radius: 999px; padding: .1em .7em; margin-left: .5em; letter-spacing: .08em; vertical-align: 1px; }
+    .req { font-size: 0.66rem; font-weight: 600; color: var(--teal); border: 1px solid var(--teal); border-radius: 999px; padding: 0.1em 0.7em; margin-left: 0.4em; letter-spacing: 0.08em; vertical-align: 1px; }
+    .field input, .field textarea, .field select {
+      width: 100%; font-family: var(--font-sans); font-size: 1rem; color: var(--ink); background: var(--paper);
+      border: 1px solid var(--hairline); border-radius: 2px; padding: 0.85em 1em; transition: border-color .2s ease, box-shadow .2s ease;
+    }
+    .field textarea { resize: vertical; line-height: 1.8; }
+    .field input:focus, .field textarea:focus, .field select:focus { outline: none; border-color: var(--teal); box-shadow: 0 0 0 3px color-mix(in srgb, var(--teal) 14%, transparent); }
+    .form-error { color: #B23B3B; font-size: 0.86rem; min-height: 1.2em; margin-bottom: 0.6rem; }
+    .submit-btn { width: 100%; justify-content: center; font-size: 0.98rem; padding-block: 1.05em; }
+    .submit-btn:disabled { opacity: .6; cursor: default; }
+    .privacy-note { margin-top: 1.2rem; font-size: 0.74rem; color: var(--slate-mute); text-align: center; }
+    .thanks { text-align: center; padding-block: clamp(20px, 4vw, 48px); }
+    .thanks-mark { width: 48px; height: 48px; border-radius: 50%; border: 2px solid var(--teal); display: inline-block; position: relative; }
+    .thanks-mark::after { content: ""; position: absolute; left: 16px; top: 9px; width: 12px; height: 22px; border-right: 2px solid var(--teal); border-bottom: 2px solid var(--teal); transform: rotate(40deg); }
+    .thanks h3 { font-size: clamp(1.4rem, 3vw, 1.8rem); margin-top: 1.4rem; }
+    .thanks p { color: var(--slate); margin-top: 1rem; line-height: 2; }
+
+    .site-footer { background: var(--ink); color: var(--paper); padding-top: clamp(48px, 7vw, 80px); border-top: 1px solid var(--hairline-on-dark); }
+    .footer-inner { display: grid; gap: clamp(28px, 5vw, 48px); padding-bottom: clamp(40px, 6vw, 64px); }
+    @media (min-width: 720px) { .footer-inner { grid-template-columns: 1fr 1fr; align-items: end; } }
+    .footer-brand { display: flex; flex-direction: column; gap: 0.4rem; }
+    .footer-logo { display: block; align-self: flex-start; height: 40px; width: auto; max-width: 100%; margin-bottom: 0.2rem; }
+    .footer-tag { color: #AEB6C2; font-size: 0.84rem; }
+    .footer-meta { color: #AEB6C2; font-size: 0.82rem; line-height: 1.9; }
+    @media (min-width: 720px) { .footer-meta { text-align: right; } }
+    .footer-base { border-top: 1px solid var(--hairline-on-dark); padding-block: 1.6rem; }
+    .footer-base small { color: var(--slate-mute); letter-spacing: 0.06em; }
+  </style>
+</Layout>

@@ -1,0 +1,155 @@
+---
+/* 企業さま向けコラムの記事ページ（2026-12-12〜）。原稿は src/content/business/*.md。
+   本文の後ろに人材紹介LP（/business/recruiting/）への案内を必ず出す。 */
+import { getCollection } from 'astro:content';
+import Layout from '../../../layouts/Layout.astro';
+import Header from '../../../components/Header.astro';
+import ShareButtons from '../../../components/ShareButtons.astro';
+import FooterSites from '../../../components/FooterSites.astro';
+import { categorySlug } from '../../../lib/businessColumn';
+
+export async function getStaticPaths() {
+  const posts = await getCollection('business');
+  return posts.map((post) => ({ params: { slug: post.slug }, props: { post, all: posts } }));
+}
+
+const { post, all } = Astro.props;
+const { Content, headings } = await post.render();
+const SITE = 'https://www.agent-best.net';
+const url = `${SITE}/business/column/${post.slug}/`;
+const NOW = new Date();
+const shown = post.data.pubDate > NOW ? NOW : post.data.pubDate;
+const toc = headings.filter((h) => h.depth === 2);
+
+const bySlug = new Map(all.map((p) => [p.slug, p]));
+const picked = (post.data.related ?? []).map((s) => bySlug.get(s)).filter(Boolean);
+const sameCat = all
+  .filter((p) => p.slug !== post.slug && p.data.category === post.data.category && !picked.includes(p))
+  .sort((a, b) => b.data.pubDate.getTime() - a.data.pubDate.getTime());
+const related = [...picked, ...sameCat].slice(0, 6);
+
+const fmt = (d: Date) => `${d.getFullYear()}年${d.getMonth() + 1}月${d.getDate()}日`;
+const jsonLd = {
+  '@context': 'https://schema.org',
+  '@type': 'Article',
+  headline: post.data.title,
+  description: post.data.description,
+  datePublished: shown.toISOString(),
+  dateModified: shown.toISOString(),
+  mainEntityOfPage: url,
+  author: { '@type': 'Organization', name: '株式会社エージェントベスト', url: SITE },
+  publisher: { '@id': `${SITE}/#organization` },
+};
+const crumbLd = {
+  '@context': 'https://schema.org',
+  '@type': 'BreadcrumbList',
+  itemListElement: [
+    { '@type': 'ListItem', position: 1, name: '採用ご担当者さまへ', item: `${SITE}/business/` },
+    { '@type': 'ListItem', position: 2, name: 'コラム', item: `${SITE}/business/column/` },
+    { '@type': 'ListItem', position: 3, name: post.data.title, item: url },
+  ],
+};
+---
+<Layout title={`${post.data.title}｜採用ご担当者さま向けコラム｜エージェントベスト`} description={post.data.description}>
+  <script type="application/ld+json" is:inline set:html={JSON.stringify(jsonLd)} />
+  <script type="application/ld+json" is:inline set:html={JSON.stringify(crumbLd)} />
+  <Header />
+  <main class="ba">
+    <div class="wrap ba-wrap">
+      <p class="ba-crumb">
+        <a href="/business/">採用ご担当者さまへ</a> ／ <a href="/business/column/">コラム</a> ／
+        <a href={`/business/column/#${categorySlug(post.data.category)}`}>{post.data.category}</a>
+      </p>
+      <h1 class="ba-title">{post.data.title}</h1>
+      <p class="ba-meta">公開日 {fmt(shown)}　｜　株式会社エージェントベスト（有料職業紹介事業 許可番号 13-ユ-316964）</p>
+      <p class="ba-desc">{post.data.description}</p>
+
+      {toc.length >= 3 && (
+        <nav class="ba-toc" aria-label="目次">
+          <p class="ba-toc-h">目次</p>
+          <ol>{toc.map((h) => <li><a href={`#${h.slug}`}>{h.text}</a></li>)}</ol>
+        </nav>
+      )}
+
+      <article class="ba-body">
+        <Content />
+      </article>
+
+      {post.data.sources && post.data.sources.length > 0 && (
+        <aside class="ba-sources">
+          <p class="ba-sources-h">出典</p>
+          <ul>{post.data.sources.map((s) => <li>{s.url ? <a href={s.url} target="_blank" rel="noopener">{s.name}</a> : s.name}</li>)}</ul>
+        </aside>
+      )}
+
+      <aside class="ba-cta">
+        <p class="ba-cta-k">人材紹介のご依頼</p>
+        <p class="ba-cta-t">会って確かめた人だけを、ご紹介します。</p>
+        <p class="ba-cta-d">IT・スタートアップ・M&amp;A・コンサルティングの4領域で、当社が面談した20代・30代の候補者をご紹介します。費用は入社が決まったときだけ。求人票が固まる前からご相談いただけます。</p>
+        <a class="btn" href="/business/recruiting/#contact">求人を依頼する・相談する <span class="arrow" aria-hidden="true">→</span></a>
+        <a class="ba-cta-sub" href="/business/recruiting/">人材紹介サービスについて見る</a>
+      </aside>
+
+      <ShareButtons title={post.data.title} label="この記事をシェア" />
+
+      {related.length > 0 && (
+        <section class="ba-rel">
+          <h2>あわせて読みたい</h2>
+          <ul>{related.map((p) => <li><a href={`/business/column/${p!.slug}/`}>{p!.data.title}</a></li>)}</ul>
+          <p><a href="/business/column/">コラムの一覧へ →</a></p>
+        </section>
+      )}
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <p class="footer-meta">株式会社エージェントベスト　有料職業紹介事業 許可番号 13-ユ-316964<br />東京都港区六本木4-8-7　嶋田ビル5階</p>
+      <FooterSites />
+    </div>
+    <div class="wrap footer-base"><small>&copy; {new Date().getFullYear()} Agent Best Inc.</small></div>
+  </footer>
+
+  <style>
+    .ba-wrap { max-width: 780px; padding-block: clamp(40px, 7vw, 80px); }
+    .ba-crumb { font-size: 0.8rem; color: var(--slate); }
+    .ba-crumb a { color: var(--teal); }
+    .ba-title { font-size: clamp(1.5rem, 3.6vw, 2.1rem); line-height: 1.55; margin-top: 1.2rem; letter-spacing: 0.02em; }
+    .ba-meta { font-size: 0.78rem; color: var(--slate-mute); margin-top: 1rem; }
+    .ba-desc { margin-top: 1.4rem; color: var(--slate); line-height: 2; }
+    .ba-toc { margin-top: 2rem; padding: 1.2rem 1.4rem; background: var(--paper-deep); border: 1px solid var(--hairline); border-radius: 2px; }
+    .ba-toc-h { font-weight: 700; font-size: 0.9rem; }
+    .ba-toc ol { margin: 0.6rem 0 0; padding-left: 1.4em; line-height: 2; font-size: 0.92rem; }
+    .ba-toc a { color: var(--teal); }
+    .ba-body { margin-top: 2.4rem; line-height: 2.05; }
+    .ba-body :global(h2) { font-size: clamp(1.25rem, 2.8vw, 1.5rem); margin: 2.8rem 0 1rem; padding-bottom: 0.5rem; border-bottom: 2px solid var(--teal); line-height: 1.6; }
+    .ba-body :global(h3) { font-size: 1.12rem; margin: 2rem 0 0.8rem; padding-left: 0.7rem; border-left: 4px solid var(--teal); line-height: 1.6; }
+    .ba-body :global(p) { margin: 1rem 0; }
+    .ba-body :global(ul), .ba-body :global(ol) { margin: 1rem 0; padding-left: 1.5em; }
+    .ba-body :global(li) { margin: 0.3rem 0; }
+    .ba-body :global(table) { width: 100%; border-collapse: collapse; margin: 1.4rem 0; font-size: 0.92rem; display: block; overflow-x: auto; }
+    .ba-body :global(th), .ba-body :global(td) { border: 1px solid var(--hairline); padding: 0.6rem 0.8rem; text-align: left; vertical-align: top; }
+    .ba-body :global(th) { background: var(--paper-deep); }
+    .ba-body :global(blockquote) { margin: 1.4rem 0; padding: 1rem 1.2rem; background: var(--paper-deep); border-left: 4px solid var(--teal); }
+    .ba-body :global(a) { color: var(--teal); text-decoration: underline; text-underline-offset: 3px; }
+    .ba-sources { margin-top: 2rem; font-size: 0.82rem; color: var(--slate); }
+    .ba-sources-h { font-weight: 700; }
+    .ba-sources a { color: var(--teal); }
+    .ba-cta { margin: 3rem 0 2rem; padding: clamp(24px, 4vw, 36px); background: var(--ink); color: var(--paper); border-radius: 3px; }
+    .ba-cta-k { font-size: 0.78rem; letter-spacing: 0.1em; color: #AEB6C2; }
+    .ba-cta-t { font-size: clamp(1.2rem, 2.8vw, 1.5rem); font-weight: 700; margin-top: 0.5rem; }
+    .ba-cta-d { margin: 0.9rem 0 1.4rem; color: #CBD2DC; line-height: 1.9; font-size: 0.92rem; }
+    .ba-cta-sub { display: block; margin-top: 1rem; font-size: 0.86rem; color: #AEB6C2; text-decoration: underline; text-underline-offset: 3px; }
+    .ba-rel { margin-top: 2.4rem; }
+    .ba-rel h2 { font-size: 1.2rem; }
+    .ba-rel ul { list-style: none; padding: 0; margin: 1rem 0; }
+    .ba-rel li { border-bottom: 1px solid var(--hairline); }
+    .ba-rel li a { display: block; padding: 0.8rem 0.2rem; font-weight: 600; line-height: 1.7; }
+    .ba-rel p a { color: var(--teal); }
+    .site-footer { background: var(--ink); color: var(--paper); padding-top: clamp(40px, 6vw, 64px); border-top: 1px solid var(--hairline-on-dark); }
+    .footer-inner { display: grid; gap: 28px; padding-bottom: 40px; }
+    .footer-meta { color: #AEB6C2; font-size: 0.82rem; line-height: 1.9; }
+    .footer-base { border-top: 1px solid var(--hairline-on-dark); padding-block: 1.6rem; }
+    .footer-base small { color: var(--slate-mute); letter-spacing: 0.06em; }
+  </style>
+</Layout>

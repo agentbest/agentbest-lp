@@ -7,6 +7,10 @@ import Layout from '../layouts/Layout.astro';
 import Header from '../components/Header.astro';
 import ShareButtons from '../components/ShareButtons.astro';
 import FooterSites from '../components/FooterSites.astro';
+import { getCollection } from 'astro:content';
+
+/* 企業さま向けコラムが1本以上あるときだけ、人材紹介の欄にコラムへのリンクを出す */
+const hasColumns = (await getCollection('business')).length > 0;
 
 const FORM_ACTION =
   'https://docs.google.com/forms/d/e/1FAIpQLSd8Zk9Rxsg292K8R_ttnRYa5d4uXMBkSFrnlEVTFts6feRx6g/formResponse';
@@ -27,7 +31,10 @@ const services = [
     lead: 'IT・スタートアップ・M&A・コンサルティングの4領域で、20代・30代の候補者をご紹介します。',
     body: '当社が面談したうえで、求人に合う方だけをご紹介します。費用は入社が決まったときにだけ発生します。求人票がまだ固まっていない段階からご相談いただけます。',
     price: '成功報酬（入社決定時のみ）',
-    items: [],
+    items: [
+      { label: '人材紹介について詳しく', note: '進め方・ご依頼の流れ・よくあるご質問', href: '/business/recruiting/', internal: true },
+      ...(hasColumns ? [{ label: '採用ご担当者さま向けコラム', note: '人材紹介の使い方・中途採用の進め方', href: '/business/column/', internal: true }] : []),
+    ],
     cta: { href: '#contact', label: '求人を依頼する', internal: true, type: '人材紹介（求人のご依頼）' },
   },
   {
@@ -136,8 +143,8 @@ const description =
                   <ul class="b-svc-items">
                     {s.items.map((it) => (
                       <li class:list={[{ 'is-child': it.child }]}>
-                        <a href={it.href} target="_blank" rel="noopener">
-                          <span class="b-item-label">{it.label} <span aria-hidden="true">↗</span></span>
+                        <a href={it.href} {...(it.internal ? {} : { target: '_blank', rel: 'noopener' })}>
+                          <span class="b-item-label">{it.label} <span aria-hidden="true">{it.internal ? '→' : '↗'}</span></span>
                           <span class="b-item-note">{it.note}</span>
                         </a>
                       </li>

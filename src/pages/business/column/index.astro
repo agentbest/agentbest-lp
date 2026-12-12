@@ -1,0 +1,90 @@
+---
+/* 企業さま向けコラムの一覧（2026-12-12〜）。求職者向け /media とは別。
+   記事が0本のあいだは noindex にして、空のページを検索に出さない。 */
+import { getCollection } from 'astro:content';
+import Layout from '../../../layouts/Layout.astro';
+import Header from '../../../components/Header.astro';
+import FooterSites from '../../../components/FooterSites.astro';
+import { BUSINESS_CATEGORIES } from '../../../lib/businessColumn';
+
+const posts = (await getCollection('business')).sort((a, b) => b.data.pubDate.getTime() - a.data.pubDate.getTime());
+const groups = BUSINESS_CATEGORIES.map((c) => ({ ...c, posts: posts.filter((p) => p.data.category === c.name) })).filter((g) => g.posts.length > 0);
+
+const title = '採用ご担当者さま向けコラム｜人材紹介の使い方・中途採用の進め方｜株式会社エージェントベスト';
+const description = '人材紹介の仕組みや手数料、エージェントの選び方、求人票の書き方、職種別の採用の進め方など、中途採用を進める企業さま向けのコラムです。';
+---
+<Layout title={title} description={description} noindex={posts.length === 0}>
+  <Header />
+  <main class="bc">
+    <section class="bc-hero">
+      <div class="wrap">
+        <p class="bc-crumb"><a href="/business/">採用ご担当者さまへ</a> ／ コラム</p>
+        <span class="eyebrow">Column for Companies</span>
+        <h1>採用ご担当者さま向けコラム</h1>
+        <p class="bc-lead">人材紹介の使い方と、中途採用の進め方をまとめています。転職をお考えの方向けの記事は<a href="https://jobs.agent-best.net/media/">転職メディア</a>へ。</p>
+        <nav class="bc-cats" aria-label="カテゴリ">
+          {groups.map((g) => <a href={`#${g.slug}`}>{g.name}（{g.posts.length}）</a>)}
+        </nav>
+      </div>
+    </section>
+
+    {posts.length === 0 && (
+      <section class="section"><div class="wrap"><p>コラムは準備中です。</p></div></section>
+    )}
+
+    {groups.map((g) => (
+      <section id={g.slug} class="section bc-group">
+        <div class="wrap">
+          <h2>{g.name}</h2>
+          <p class="bc-glead">{g.lead}</p>
+          <ul class="bc-list">
+            {g.posts.map((p) => (
+              <li><a href={`/business/column/${p.slug}/`}>{p.data.title}</a></li>
+            ))}
+          </ul>
+        </div>
+      </section>
+    ))}
+
+    <section class="section bc-cta">
+      <div class="wrap">
+        <h2>人材紹介のご依頼・ご相談</h2>
+        <p>IT・スタートアップ・M&amp;A・コンサルティングの4領域で、当社が面談した候補者をご紹介します。</p>
+        <a class="btn" href="/business/recruiting/">人材紹介について見る <span class="arrow" aria-hidden="true">→</span></a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <p class="footer-meta">株式会社エージェントベスト　有料職業紹介事業 許可番号 13-ユ-316964<br />東京都港区六本木4-8-7　嶋田ビル5階</p>
+      <FooterSites />
+    </div>
+    <div class="wrap footer-base"><small>&copy; {new Date().getFullYear()} Agent Best Inc.</small></div>
+  </footer>
+
+  <style>
+    .bc-hero { padding-block: clamp(56px, 9vw, 104px) clamp(24px, 4vw, 40px); }
+    .bc-crumb { font-size: 0.8rem; color: var(--slate); margin-bottom: 1.2rem; }
+    .bc-crumb a, .bc-lead a { color: var(--teal); text-decoration: underline; text-underline-offset: 3px; }
+    .bc-hero h1 { font-size: clamp(1.8rem, 4.4vw, 2.6rem); margin-top: 0.8rem; letter-spacing: 0.04em; }
+    .bc-lead { color: var(--slate); margin-top: 1.2rem; line-height: 2; }
+    .bc-cats { display: flex; flex-wrap: wrap; gap: 0.5rem 1.2rem; margin-top: 1.6rem; font-size: 0.88rem; }
+    .bc-cats a { color: var(--teal); }
+    .bc-group:nth-of-type(even) { background: var(--paper-deep); }
+    .bc-group h2 { font-size: clamp(1.3rem, 3vw, 1.7rem); letter-spacing: 0.04em; }
+    .bc-glead { color: var(--slate); margin-top: 0.6rem; font-size: 0.92rem; }
+    .bc-list { list-style: none; padding: 0; margin: 1.4rem 0 0; display: grid; grid-template-columns: 1fr 1fr; gap: 0 2rem; }
+    @media (max-width: 720px) { .bc-list { grid-template-columns: 1fr; } }
+    .bc-list li { border-bottom: 1px solid var(--hairline); }
+    .bc-list a { display: block; padding: 0.9rem 0.2rem; line-height: 1.7; font-weight: 600; }
+    .bc-list a:hover { color: var(--teal); }
+    .bc-cta { background: var(--ink); color: var(--paper); text-align: center; }
+    .bc-cta p { margin: 1rem 0 1.6rem; color: #AEB6C2; line-height: 1.9; }
+    .site-footer { background: var(--ink); color: var(--paper); padding-top: clamp(40px, 6vw, 64px); border-top: 1px solid var(--hairline-on-dark); }
+    .footer-inner { display: grid; gap: 28px; padding-bottom: 40px; }
+    .footer-meta { color: #AEB6C2; font-size: 0.82rem; line-height: 1.9; }
+    .footer-base { border-top: 1px solid var(--hairline-on-dark); padding-block: 1.6rem; }
+    .footer-base small { color: var(--slate-mute); letter-spacing: 0.06em; }
+  </style>
+</Layout>

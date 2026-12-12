@@ -27,4 +27,29 @@ const media = defineCollection({
 
 // M&Aニュース（旧 news コレクション）は 2026-12-04 に jobs-front（www.matenshoku.com/ma-news/）へ引っ越した
 
-export const collections = { media };
+// 企業さま向けコラム（/business/column/・2026-12-12〜）。求職者向けの /media とは分ける（ハチワレさん）。
+// /media と違い jobs.agent-best.net へは移さず www のまま公開する（media-on-jobs.mjs の対象外）。
+const business = defineCollection({
+  type: 'content',
+  schema: z.object({
+    title: z.string(),
+    description: z.string(),
+    category: z.enum([
+      '人材紹介の基本',
+      '手数料・契約',
+      'エージェントの選び方',
+      '求人の依頼',
+      '選考・内定',
+      '職種別の採用',
+      '状況別の採用',
+      '採用手法の比較',
+      '採用市場',
+    ]),
+    tags: z.array(z.string()).default([]),
+    pubDate: z.date(),
+    related: z.array(z.string()).optional(),
+    sources: z.array(z.object({ name: z.string(), url: z.string().optional() })).optional(),
+  }),
+});
+
+export const collections = { media, business };
