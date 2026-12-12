@@ -155,6 +155,15 @@ export const HUB_LABEL: Record<string, string> = {
   ma: 'M&A・投資ファンド',
   pm: '事業会社・SIer',
   startup: 'スタートアップ・IT',
+  'co-it': 'IT・通信企業',
+  'co-service': 'サービス企業',
+  'co-trade-retail': '商社・小売',
+  'co-machinery': '電機・機械・自動車',
+  'co-materials': '素材・化学',
+  'co-consumer': '食品・医薬・生活用品',
+  'co-finance': '金融',
+  'co-realestate': '不動産・建設',
+  'co-infra': 'インフラ・運輸',
 };
 
 /**
@@ -296,6 +305,16 @@ export const COMPANY_HUBS: { hub: string; name: string; note: string }[] = [
   { hub: 'ma', name: 'M&A・投資ファンド', note: 'M&A仲介・FA・PE・VC・証券' },
   { hub: 'pm', name: '事業会社・SIer', note: 'メーカー・金融・通信・SIer' },
   { hub: 'startup', name: 'スタートアップ・IT', note: 'SaaS・メガベンチャー・IT' },
+  // 2026-12-05 上場企業の追加に合わせて東証33業種をまとめた9ハブを新設（既存4ハブの記事は動かさない）
+  { hub: 'co-it', name: 'IT・通信企業', note: '情報・通信業' },
+  { hub: 'co-service', name: 'サービス企業', note: '人材・広告・教育・医療介護など' },
+  { hub: 'co-trade-retail', name: '商社・小売', note: '卸売業・小売業' },
+  { hub: 'co-machinery', name: '電機・機械・自動車', note: '電気機器・機械・精密機器・輸送用機器' },
+  { hub: 'co-materials', name: '素材・化学', note: '化学・鉄鋼・非鉄・金属・ガラス・繊維・紙・ゴムなど' },
+  { hub: 'co-consumer', name: '食品・医薬・生活用品', note: '食料品・医薬品・その他製品' },
+  { hub: 'co-finance', name: '金融', note: '銀行・証券・保険・その他金融' },
+  { hub: 'co-realestate', name: '不動産・建設', note: '不動産業・建設業' },
+  { hub: 'co-infra', name: 'インフラ・運輸', note: '電力・ガス・陸運・海運・空運・倉庫' },
 ];
 
 export const CATEGORY_LABEL = { 職種: '職種別', 業界: '業界別', 企業: '企業別' } as const;

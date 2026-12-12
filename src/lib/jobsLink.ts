@@ -73,7 +73,7 @@ put('internet-service', 'インターネットサービス', [
   'saas-industry', 'ai-industry', 'fintech-industry', 'hrtech-industry', 'healthtech-industry', 'edtech-industry',
   'legaltech-industry', 'proptech-industry', 'logitech-industry', 'adtech-industry', 'govtech-industry',
   'ec-industry', 'web3-industry', 'mobility-industry', 'iot-industry', 'game-industry', 'security-industry',
-  'cloud-industry', 'megaventure-industry', 'startup',
+  'cloud-industry', 'megaventure-industry', 'startup', 'co-it',
 ]);
 
 /** ハブに対応する求人サイトの職種一覧。無ければ null */

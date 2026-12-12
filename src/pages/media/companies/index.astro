@@ -17,7 +17,12 @@ const companies = posts
 
 const HUB_SHORT: Record<string, string> = {
   consul: 'コンサル', ma: 'M&A・投資', pm: '事業会社', startup: 'スタートアップ',
+  'co-it': 'IT・通信', 'co-service': 'サービス', 'co-trade-retail': '商社・小売', 'co-machinery': '電機・機械',
+  'co-materials': '素材・化学', 'co-consumer': '食品・医薬', 'co-finance': '金融', 'co-realestate': '不動産・建設', 'co-infra': 'インフラ',
 };
+
+// 記事が1本も無いハブはページが作られないので、リンクも出さない
+const companyHubs = COMPANY_HUBS.filter((c) => companies.some((p) => p.data.hub === c.hub));
 
 const byRow = new Map(KANA_ROWS.map((r) => [r, [] as typeof companies]));
 for (const p of companies) {
@@ -50,7 +55,7 @@ const description = `評判・年収・働き方・選考対策の記事を掲�
     </nav>
 
     <p class="hub-note">
-      領域ごとの一覧は{COMPANY_HUBS.map((c, i) => (
+      領域ごとの一覧は{companyHubs.map((c, i) => (
         <>{i > 0 ? '／' : ''}<a href={`/media/hub/${c.hub}/`}>{c.name}</a></>
       ))}からもご覧いただけます。
     </p>
