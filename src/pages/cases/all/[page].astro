@@ -2,6 +2,7 @@
 // src/pages/cases/all/[page].astro … 転職事例の全件一覧の各ページ（パターンごと・1ページ最大1,000件）。仕組みは src/lib/allArticles.ts
 import Layout from '../../../layouts/Layout.astro';
 import Header from '../../../components/Header.astro';
+import CaseNote from '../../../components/CaseNote.astro';
 import AllArticlesPage from '../../../components/AllArticlesPage.astro';
 import { casesAllPages } from '../../../lib/allArticles';
 
@@ -11,9 +12,13 @@ export async function getStaticPaths() {
 }
 const { page, pages } = Astro.props;
 const title = `転職事例集の全事例一覧（${page.no}／${pages.length}ページ）`;
-const description = `転職事例集の事例を領域・異動パターンごとに一覧にしたページです（${page.no}／${pages.length}ページ・${page.count.toLocaleString()}件）。`;
+const description = `転職事例集のモデルケースを領域・異動パターンごとに一覧にしたページです（${page.no}／${pages.length}ページ・${page.count.toLocaleString()}件）。`;
 ---
 <Layout title={title} description={description}>
   <Header />
+  <div class="note-wrap"><CaseNote /></div>
   <AllArticlesPage page={page} pages={pages} base="/cases/all/" rootLabel="転職事例集" rootHref="/cases/" unit="件" />
 </Layout>
+<style>
+  .note-wrap { max-width: 960px; margin: 0 auto; padding: 16px 16px 0; }
+</style>
