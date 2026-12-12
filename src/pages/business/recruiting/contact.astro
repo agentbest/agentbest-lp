@@ -1,0 +1,209 @@
+---
+/* 人材紹介のお問い合わせフォーム（LPとは別ページ・12/12 ハチワレさん「お問い合わせフォームとLPはあくまで分けて」）。
+   LP：/business/recruiting/（recruiting.astro）。
+   フォームは /business/ ・ /contact/ と同じGoogleフォーム。entry ID を変えると全部壊れる。
+   本文の先頭を「【ご相談の種類】人材紹介（求人のご依頼）」にしておくと、
+   問い合わせ表（打ち合わせベース）の自動仕分けで「採用・人材紹介のご依頼」に入る。 */
+import Layout from '../../../layouts/Layout.astro';
+import Header from '../../../components/Header.astro';
+import FooterSites from '../../../components/FooterSites.astro';
+
+const FORM_ACTION =
+  'https://docs.google.com/forms/d/e/1FAIpQLSd8Zk9Rxsg292K8R_ttnRYa5d4uXMBkSFrnlEVTFts6feRx6g/formResponse';
+const ENTRY = {
+  company: 'entry.1620407772',
+  name: 'entry.2140471957',
+  email: 'entry.417521654',
+  message: 'entry.1952858857',
+};
+const CHECK = '<path d="M5 12l4 4 10-10"/>';
+const types = ['人材紹介（求人のご依頼）', '人材紹介について相談したい（まだ依頼は決まっていない）', 'その他'];
+
+const title = '人材紹介のご依頼・ご相談フォーム｜株式会社エージェントベスト';
+const description = '株式会社エージェントベストへの人材紹介（求人）のご依頼・ご相談はこちらのフォームから。求人票が無くてもご相談いただけます。費用は入社決定時のみです。';
+---
+
+<Layout title={title} description={description}>
+  <Header />
+  <main class="cf">
+    <div class="wrap cf-grid">
+      <header class="cf-head">
+        <p class="cf-crumb"><a href="/business/">採用ご担当者さまへ</a> ／ <a href="/business/recruiting/">人材紹介</a> ／ お問い合わせ</p>
+        <h1>人材紹介のご依頼・ご相談</h1>
+        <p class="cf-lead">内容を確認のうえ、担当者よりご連絡いたします。採用したい職種・人数・時期など、わかる範囲でご記入ください。</p>
+        <ul class="lp-contact-points">
+          <li><svg viewBox="0 0 24 24" set:html={CHECK} />ご依頼・ご相談は無料です</li>
+          <li><svg viewBox="0 0 24 24" set:html={CHECK} />求人票が無くても構いません</li>
+          <li><svg viewBox="0 0 24 24" set:html={CHECK} />費用は入社が決まったときのみ</li>
+        </ul>
+        <p class="cf-back"><a href="/business/recruiting/">← 人材紹介サービスの説明に戻る</a></p>
+        <p class="cf-alt">スカウト代行・求人広告などは<a href="/business/">サービス一覧</a>へ。転職をお考えの方は<a href="/consultation/">キャリア相談の窓口</a>へどうぞ。</p>
+      </header>
+
+        <div class="lp-form-wrap">
+          <form id="contact-form" novalidate
+            data-action={FORM_ACTION}
+            data-company={ENTRY.company}
+            data-name={ENTRY.name}
+            data-email={ENTRY.email}
+            data-message={ENTRY.message}
+          >
+            <div class="field">
+              <label for="type">ご相談の種類</label>
+              <select id="type" name="type">
+                {types.map((t) => <option value={t}>{t}</option>)}
+              </select>
+            </div>
+            <div class="field">
+              <label for="company">会社名 <span class="req">必須</span></label>
+              <input type="text" id="company" name="company" required autocomplete="organization" />
+            </div>
+            <div class="field">
+              <label for="name">お名前 <span class="req">必須</span></label>
+              <input type="text" id="name" name="name" required autocomplete="name" />
+            </div>
+            <div class="field">
+              <label for="email">メールアドレス <span class="req">必須</span></label>
+              <input type="email" id="email" name="email" required autocomplete="email" />
+            </div>
+            <div class="field">
+              <label for="howfound">当社を知ったきっかけ <span class="opt">任意</span></label>
+              <select id="howfound" name="howfound">
+                <option value="">選択してください</option>
+                <option>検索（Google・Yahoo!など）</option>
+                <option>生成AI（ChatGPT・Gemini・Claudeなど）</option>
+                <option>記事・コラムを読んで</option>
+                <option>SNS（X・note・LinkedInなど）</option>
+                <option>ご紹介・口コミ</option>
+                <option>採用媒体・パートナー企業から</option>
+                <option>以前から知っていた・取引がある</option>
+                <option>その他</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="message">ご依頼・ご相談の内容 <span class="req">必須</span></label>
+              <textarea id="message" name="message" rows="6" required placeholder="採用したい職種・人数・時期など、わかる範囲でご記入ください。求人票がまだ無くても構いません。"></textarea>
+            </div>
+
+            <p class="form-error" id="form-error" role="alert"></p>
+            <button type="submit" class="lp-btn lp-btn-primary submit-btn" id="submit-btn">
+              送信する <span aria-hidden="true">→</span>
+            </button>
+            <p class="privacy-note">送信いただいた情報は、お問い合わせ対応の目的にのみ利用いたします。</p>
+          </form>
+
+          <div class="thanks" id="thanks" hidden>
+            <span class="thanks-mark" aria-hidden="true"></span>
+            <h3>送信しました</h3>
+            <p>お問い合わせありがとうございます。<br />内容を確認のうえ、担当者よりご連絡いたします。</p>
+          </div>
+        </div>
+      </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <p class="footer-meta">株式会社エージェントベスト　有料職業紹介事業 許可番号 13-ユ-316964<br />東京都港区六本木4-8-7　嶋田ビル5階</p>
+      <FooterSites />
+    </div>
+    <div class="wrap footer-base"><small>&copy; {new Date().getFullYear()} Agent Best Inc.</small></div>
+  </footer>
+
+  <script>
+    /* フォーム送信（/business/ と同じGoogleフォーム。種類は本文の先頭に付けて送る） */
+    const typeSel = document.getElementById('type') as HTMLSelectElement | null;
+    const form = document.getElementById('contact-form') as HTMLFormElement | null;
+    const thanks = document.getElementById('thanks');
+    const errBox = document.getElementById('form-error');
+    const submitBtn = document.getElementById('submit-btn') as HTMLButtonElement | null;
+
+    if (form && thanks && errBox && submitBtn) {
+      form.addEventListener('submit', async (e) => {
+        e.preventDefault();
+        errBox.textContent = '';
+        const get = (id: string) =>
+          (document.getElementById(id) as HTMLInputElement | HTMLTextAreaElement).value.trim();
+        const company = get('company');
+        const name = get('name');
+        const email = get('email');
+        const message = get('message');
+        const type = typeSel ? typeSel.value : '';
+
+        if (!company || !name || !email || !message) {
+          errBox.textContent = 'すべての項目をご入力ください。';
+          return;
+        }
+        if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
+          errBox.textContent = 'メールアドレスの形式をご確認ください。';
+          return;
+        }
+
+        submitBtn.disabled = true;
+        submitBtn.textContent = '送信中...';
+
+        const howSel = document.getElementById('howfound') as HTMLSelectElement | null;
+        let ref = '';
+        try { ref = sessionStorage.getItem('ab_ref') || ''; } catch (e) {}
+        const trail = `\n\n知ったきっかけ：${howSel && howSel.value ? howSel.value : '未回答'}\n流入元：${ref || '不明'}`;
+
+        const data = new FormData();
+        data.append(form.dataset.company!, company);
+        data.append(form.dataset.name!, name);
+        data.append(form.dataset.email!, email);
+        data.append(form.dataset.message!, `【ご相談の種類】${type}\n\n${message}${trail}\n\nお問い合わせ元：コーポレート 人材紹介LP（求人のご依頼）`);
+
+        try {
+          await fetch(form.dataset.action!, { method: 'POST', mode: 'no-cors', body: data });
+          form.hidden = true;
+          thanks.hidden = false;
+        } catch (err) {
+          submitBtn.disabled = false;
+          submitBtn.textContent = '送信する';
+          errBox.textContent = '送信に失敗しました。お手数ですが、時間をおいて再度お試しください。';
+        }
+      });
+    }
+  </script>
+
+  <style>
+    .cf { background: var(--paper-deep); padding-block: clamp(48px, 8vw, 96px); }
+    .cf-grid { display: grid; gap: clamp(28px, 5vw, 56px); align-items: start; }
+    @media (min-width: 900px) { .cf-grid { grid-template-columns: .8fr 1.2fr; } }
+    .cf-crumb { font-size: .78rem; color: var(--slate); }
+    .cf-crumb a, .cf-back a, .cf-alt a { color: var(--teal); text-decoration: underline; text-underline-offset: 3px; }
+    .cf-head h1 { margin-top: 1.2rem; font-size: clamp(1.6rem, 3.6vw, 2.2rem); letter-spacing: .04em; line-height: 1.5; }
+    .cf-lead { margin-top: 1rem; color: var(--slate); line-height: 1.95; }
+    .lp-contact-points { list-style: none; padding: 0; margin: 1.6rem 0 0; display: grid; gap: .7rem; }
+    .lp-contact-points li { display: flex; gap: .6rem; align-items: center; font-weight: 700; }
+    .lp-contact-points svg { width: 1.1em; height: 1.1em; fill: none; stroke: var(--teal); stroke-width: 2.6; stroke-linecap: round; stroke-linejoin: round; flex: none; }
+    .cf-back { margin-top: 1.8rem; font-size: .9rem; }
+    .cf-alt { margin-top: 1rem; padding-top: 1rem; border-top: 1px solid var(--hairline); font-size: .84rem; color: var(--slate); line-height: 1.9; }
+    .lp-form-wrap { background: #fff; border-radius: 16px; padding: clamp(24px, 4vw, 44px); box-shadow: 0 16px 40px rgba(22,32,46,.10); }
+    .lp-btn { display: inline-flex; align-items: center; justify-content: center; gap: .6em; padding: 1.05em 1.8em; border-radius: 999px; font-weight: 700; letter-spacing: .04em; font-size: .98rem; }
+    .lp-btn-primary { background: #C9A45C; color: var(--ink); box-shadow: 0 8px 24px rgba(201,164,92,.35); }
+    .field { margin-bottom: 1.4rem; }
+    .field label { display: block; font-size: .86rem; font-weight: 700; letter-spacing: .04em; margin-bottom: .55rem; }
+    .opt { font-size: .64rem; font-weight: 700; opacity: .6; border: 1px solid currentColor; border-radius: 999px; padding: .1em .7em; margin-left: .5em; vertical-align: 1px; }
+    .req { font-size: .66rem; font-weight: 700; color: #fff; background: #C0533A; border-radius: 4px; padding: .15em .6em; margin-left: .4em; vertical-align: 1px; }
+    .field input, .field textarea, .field select {
+      width: 100%; font-family: var(--font-sans); font-size: 1rem; color: var(--ink); background: var(--paper);
+      border: 1px solid var(--hairline); border-radius: 8px; padding: .85em 1em; transition: border-color .2s ease, box-shadow .2s ease;
+    }
+    .field textarea { resize: vertical; line-height: 1.8; }
+    .field input:focus, .field textarea:focus, .field select:focus { outline: none; border-color: var(--teal); box-shadow: 0 0 0 3px color-mix(in srgb, var(--teal) 14%, transparent); }
+    .form-error { color: #B23B3B; font-size: .86rem; min-height: 1.2em; margin-bottom: .6rem; }
+    .submit-btn { width: 100%; border: 0; cursor: pointer; font-family: var(--font-sans); }
+    .submit-btn:disabled { opacity: .6; cursor: default; }
+    .privacy-note { margin-top: 1.1rem; font-size: .74rem; color: var(--slate-mute); text-align: center; }
+    .thanks { text-align: center; padding-block: clamp(20px, 4vw, 48px); }
+    .thanks-mark { width: 48px; height: 48px; border-radius: 50%; border: 2px solid var(--teal); display: inline-block; position: relative; }
+    .thanks-mark::after { content: ""; position: absolute; left: 16px; top: 9px; width: 12px; height: 22px; border-right: 2px solid var(--teal); border-bottom: 2px solid var(--teal); transform: rotate(40deg); }
+    .thanks h3 { font-size: clamp(1.4rem, 3vw, 1.8rem); margin-top: 1.4rem; }
+    .thanks p { color: var(--slate); margin-top: 1rem; line-height: 2; }
+    .site-footer { background: var(--ink); color: var(--paper); padding-top: clamp(40px, 6vw, 64px); }
+    .footer-inner { display: grid; gap: 28px; padding-bottom: 40px; }
+    .footer-meta { color: #AEB6C2; font-size: .82rem; line-height: 1.9; }
+    .footer-base { border-top: 1px solid var(--hairline-on-dark); padding-block: 1.6rem; }
+    .footer-base small { color: var(--slate-mute); letter-spacing: .06em; }
+  </style>
+</Layout>
