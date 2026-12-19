@@ -34,7 +34,8 @@ const canonicalPath = Astro.url.pathname.endsWith('/')
 const canonicalURL = new URL(canonicalPath, Astro.site);
 
 // og:image は絶対URLでないと各社のクローラが拾えない
-const ogImage = image ? new URL(image, Astro.site).href : undefined;
+// 指定がないページ（/media/・/cases/・/business/ のトップなど）は会社トップと同じ画像にする
+const ogImage = new URL(image || '/ogp/home.png', Astro.site).href;
 ---
 <!DOCTYPE html>
 <html lang="ja">
