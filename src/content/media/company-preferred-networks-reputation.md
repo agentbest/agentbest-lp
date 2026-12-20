@@ -1,6 +1,6 @@
 ---
-title: "Preferred Networksの評判｜年収・働き方・選考対策まで解説"
-description: "Preferred Networksを公式の会社概要から整理。AI半導体から計算基盤・生成AI基盤モデルまで垂直統合する事業構成と、株主にSBI・NTT・トヨタ・日立が並ぶ意味を解説します。"
+title: "Preferred Networksの評判｜年収非公開の理由と事業・選考の確認点"
+description: "Preferred Networksは非上場で、平均年収・従業員数・売上は公表されていません。公式の会社概要から、AI半導体・計算基盤・生成AI基盤モデルまで垂直統合する事業構成、SBI・NTT・トヨタ・日立が並ぶ株主、面接で確かめたい点を整理します。"
 category: "企業"
 companyName: "Preferred Networks"
 hub: "startup"

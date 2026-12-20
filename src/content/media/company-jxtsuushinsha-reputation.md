@@ -1,6 +1,6 @@
 ---
-title: "JX通信社の評判｜年収・働き方・選考対策まで解説"
-description: "JX通信社を公式情報から整理。FASTALERTとNewsDigestという2つの柱と、報道機関が株主に並ぶ構造を解説します。"
+title: "JX通信社の評判・年収｜FASTALERT・NewsDigestの会社の働き方"
+description: "JX通信社は非上場で、平均年収・従業員数は公式に開示されていません。AIで事件・災害の速報を配信する「FASTALERT」と、600万ダウンロードを超える「NewsDigest」の2本柱、共同通信グループなど報道機関が株主に並ぶ構造、選考の準備を整理。"
 category: "企業"
 companyName: "JX通信社"
 hub: "startup"
