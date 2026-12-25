@@ -1,4 +1,5 @@
 ---
+import { mediaCover } from '../lib/mediaCover';
 // src/components/MediaCard.astro … メディア記事のカード（ポータル風レイアウト用・2026-11-14）
 // variant:
 //   lead … 注目枠の大きいカード（画像＋ラベル・日付・タイトル・説明文）
@@ -28,12 +29,13 @@ for (const ch of hub || d.category) h = (h * 31 + ch.charCodeAt(0)) >>> 0;
 const tone = PALETTE[h % PALETTE.length];
 const thumbWord = isCompany ? (d.companyName ?? label) : label;
 const Heading = heading;
+const thumb = mediaCover(post.slug, d.image);
 ---
 
 <a class={`mc mc-${variant}`} href={`/media/${post.slug}/`}>
   <span class="mc-thumb">
-    {d.image
-      ? <img src={d.image} alt="" loading="lazy" decoding="async" width="1200" height="630" />
+    {thumb
+      ? <img src={thumb} alt="" loading="lazy" decoding="async" width="1200" height="630" />
       : <span class="mc-fallback" style={`background:${tone}`}><span class="mc-fb-word">{thumbWord}</span></span>}
   </span>
   <span class="mc-body">

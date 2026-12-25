@@ -172,3 +172,7 @@
   4. 既存ページ・データの削除（記事の一括置換・大規模リライトを含む）
   5. 複数リポジトリへの一括変更
 - Publicリポジトリ。push前にトークン・APIキーの混入をgrepで確認する。
+
+## 記事・事例ごとの画像（2026-12-26〜）
+- /media は `public/images/media-cover/<slug>.webp`、/cases は `public/images/case-cover/<id>.webp`（1200×630・タイトル入りイラスト）。あればアイキャッチ・一覧サムネ・og:image・JSON-LD に使い、無ければ従来の画像に戻る（`src/lib/mediaCover.ts`・`src/pages/cases/[id].astro`）。
+- ⚠ **記事を足したら push 前に** `py C:\Users\user\content-expansion\tools\article-art\md_covers.py --site www --src src/content/media --out public/images/media-cover --badge-field theme`（同じ内容はスキップ）。事例を足したら content-expansion の README の手順で cases のリストを作り直して batch.py。

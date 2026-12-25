@@ -1,4 +1,5 @@
 ---
+import { mediaCover } from '../../../../lib/mediaCover';
 // src/pages/media/tag/[tag]/[...page].astro … タグごとの記事一覧
 //
 // ハブ一覧（/media/hub/...）と同じページング方式。
@@ -108,7 +109,7 @@ const description =
       {page.data.map((p) => (
         <li>
           <a href={`/media/${p.slug}/`}>
-            <img class="art-image" src={p.data.image ?? `/images/media/${p.slug}.png`} alt="" loading="lazy" decoding="async" width="1200" height="630" />
+            <img class="art-image" src={mediaCover(p.slug, p.data.image ?? `/images/media/${p.slug}.png`)} alt="" loading="lazy" decoding="async" width="1200" height="630" />
             <span class="art-body">
               <span class="art-title">{p.data.title}</span>
               <span class="art-desc">{p.data.description}</span>

@@ -7,6 +7,8 @@ import Header from '../../components/Header.astro';
 import CaseNote from '../../components/CaseNote.astro';
 import ShareButtons from '../../components/ShareButtons.astro';
 import CaseHero from '../../components/CaseHero.astro';
+import fs from 'node:fs';
+import path from 'node:path';
 import { CASES, PATTERN_BY_SLUG, casesOfPattern } from '../../lib/cases';
 import { jobsGroupOfCaseArea, caseJobsUrl } from '../../lib/jobsLink';
 import CaseJobs from '../../components/CaseJobs.astro';
@@ -41,9 +43,11 @@ const breadcrumbLd = {
     { '@type': 'ListItem', position: 4, name: item.title, item: `https://www.agent-best.net/cases/${item.id}/` },
   ],
 };
+// 事例ごとの画像（2026-12-25〜・content-expansion の tools/article-art で public/images/case-cover/<id>.webp を作る）。無ければ従来の型ごとの写真。
+const cover = fs.existsSync(path.join(process.cwd(), 'public', 'images', 'case-cover', `${item.id}.webp`)) ? `/images/case-cover/${item.id}.webp` : undefined;
 ---
 
-<Layout title={title} description={description}>
+<Layout title={title} description={description} image={cover}>
   <Header />
   <article class="wrap">
     <nav class="breadcrumb" aria-label="パンくず">
@@ -55,7 +59,9 @@ const breadcrumbLd = {
     <h1>{item.title}</h1>
     <p class="sub">{item.subtitle}</p>
     <CaseNote />
-    <CaseHero pattern={pattern} variant="a" />
+    {cover
+      ? <img class="case-cover" src={cover} alt="" width="1200" height="630" decoding="async" fetchpriority="high" />
+      : <CaseHero pattern={pattern} variant="a" />}
 
     <table class="facts">
       <tbody>
@@ -120,6 +126,7 @@ const breadcrumbLd = {
 </Layout>
 
 <style>
+  .case-cover { display: block; width: 100%; height: auto; aspect-ratio: 1200 / 630; border-radius: 12px; margin: 24px 0; }
   .wrap { max-width: 760px; margin: 0 auto; padding: 32px 20px 72px; line-height: 1.95; color: #24292f; }
   .breadcrumb { font-size: .84rem; color: #6b7684; display: flex; gap: .4em; flex-wrap: wrap; }
   .breadcrumb a { color: #6b7684; }

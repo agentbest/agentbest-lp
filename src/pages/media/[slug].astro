@@ -11,6 +11,7 @@ import SalaryFacts from '../../components/SalaryFacts.astro';
 import HiringCompanies from '../../components/HiringCompanies.astro';
 import Header from '../../components/Header.astro';
 import MediaCard from '../../components/MediaCard.astro';
+import { mediaCover } from '../../lib/mediaCover';
 import { hubLabel, groupOf, CATEGORY_LABEL, companySortKey, getMediaGroups } from '../../lib/mediaTaxonomy';
 import { getTagGroups, liveTagsOf } from '../../lib/mediaTags';
 import { jobsUrl, jobsGroupOf, jobsGroupUrl, JOBS_URL, SKILL_URL } from '../../lib/jobsLink';
@@ -37,6 +38,7 @@ const { post, all, liveTags, groups } = Astro.props;
 const { Content, headings } = await post.render();
 const SITE = 'https://www.agent-best.net';
 const articleURL = `${SITE}/media/${post.slug}/`;
+const cover = mediaCover(post.slug, post.data.image);
 
 const hub = post.data.hub ?? '';
 const hubName = hubLabel(hub);
@@ -168,7 +170,7 @@ const sideCats = isCompany
     }));
 ---
 
-<Layout title={post.data.title} description={post.data.description} image={post.data.image}>
+<Layout title={post.data.title} description={post.data.description} image={cover}>
   <Header />
   <!-- 2026-11-14 ポータル風：PC（1024px以上）は本文＋右サイドバーの2カラム。スマホはサイドバーが本文の後ろに回る -->
   <div class="article-layout">
@@ -179,7 +181,7 @@ const sideCats = isCompany
       <a href={`/media/#${catAnchor}`}>{catLabel}</a>
       {hub && <><span aria-hidden="true">/</span><a href={hubUrl}>{hubName}</a></>}
     </nav>
-    {post.data.image && <img class="eyecatch" src={post.data.image} alt="" width="1200" height="630" />}
+    {cover && <img class="eyecatch" src={cover} alt="" width="1200" height="630" decoding="async" fetchpriority="high" />}
     <h1>{post.data.title}</h1>
     <p class="meta">
       <a class="meta-hub" href={hubUrl}>{isCompany ? post.data.companyName : hubName}</a>
@@ -605,7 +607,7 @@ const sideCats = isCompany
   datePublished: shownDate,
   dateModified: modifiedDate,
   inLanguage: 'ja',
-  ...(post.data.image ? { image: new URL(post.data.image, SITE).href } : {}),
+  ...(cover ? { image: new URL(cover, SITE).href } : {}),
   author: {
     '@type': 'Person',
     name: '松岡 良次',
