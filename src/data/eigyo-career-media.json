@@ -85,11 +85,13 @@
    },
    {
     "slug": "saas-sales-inexperienced",
-    "title": "未経験からSaaS・ITの営業になるには｜採用側が見るところと準備"
+    "title": "未経験からSaaS・ITの営業になるには｜入口の選び方と製品の触り方",
+    "featured": true
    },
    {
     "slug": "saas-sales-interview",
-    "title": "SaaS・ITの営業の面接で聞かれること｜質問の意図と答え方"
+    "title": "SaaS・ITの営業の面接で聞かれること｜模擬デモと質問の答え方",
+    "featured": true
    },
    {
     "slug": "saas-sales-job-posting",
@@ -145,7 +147,8 @@
    },
    {
     "slug": "saas-sales-resume",
-    "title": "SaaS・ITの営業の職務経歴書｜数字と工夫が伝わる書き方の例"
+    "title": "SaaS・ITの営業の職務経歴書｜契約額の書き方と記入例の全体",
+    "featured": true
    },
    {
     "slug": "saas-sales-reverse-question",
@@ -153,7 +156,8 @@
    },
    {
     "slug": "saas-sales-salary",
-    "title": "SaaS・ITの営業の年収｜求人の提示額から相場と上がり方を読む"
+    "title": "SaaS・ITの営業の年収｜目標達成時の年収と変動給の計算例",
+    "featured": true
    },
    {
     "slug": "saas-sales-salary-negotiation",
@@ -205,7 +209,8 @@
    },
    {
     "slug": "saas-sales-work",
-    "title": "SaaS・ITの営業の仕事内容｜売るもの・売る相手・商談の流れ"
+    "title": "SaaS・ITの営業の仕事内容｜デモ・試用・契約更新までの実務",
+    "featured": true
    },
    {
     "slug": "saas-sales-workstyle",
@@ -259,11 +264,13 @@
    },
    {
     "slug": "inside-sales-inexperienced",
-    "title": "未経験からインサイドセールスになるには｜採用で見られる経験と準備"
+    "title": "未経験からインサイドセールスになるには｜使える経験と電話の練習",
+    "featured": true
    },
    {
     "slug": "inside-sales-interview",
-    "title": "インサイドセールスの面接でよく聞かれる質問｜意図と答え方"
+    "title": "インサイドセールスの面接で聞かれること｜電話の実演と答え方",
+    "featured": true
    },
    {
     "slug": "inside-sales-job-posting",
@@ -287,11 +294,13 @@
    },
    {
     "slug": "inside-sales-resume",
-    "title": "インサイドセールスの職務経歴書｜実績の書き方と見本"
+    "title": "インサイドセールスの職務経歴書｜数字の表と記入例の全体",
+    "featured": true
    },
    {
     "slug": "inside-sales-salary",
-    "title": "インサイドセールスの年収｜求人の提示額と、年収が上がる人の動き方"
+    "title": "インサイドセールスの年収｜提示額と商談単価型の給与の読み方",
+    "featured": true
    },
    {
     "slug": "inside-sales-self-pr",
@@ -315,7 +324,8 @@
    },
    {
     "slug": "inside-sales-work",
-    "title": "インサイドセールスの仕事内容｜ほかの営業スタイルとの違い"
+    "title": "インサイドセールスの仕事内容｜1日の動きと商談の渡し方",
+    "featured": true
    }
   ]
  },
@@ -422,6 +432,31 @@
    {
     "slug": "enterprise-work",
     "title": "エンタープライズ営業の仕事内容｜ほかの営業スタイルとの違い"
+   },
+   {
+    "slug": "b2b-work",
+    "title": "法人営業の仕事内容｜見積もりから検収・入金までの実務と1週間",
+    "featured": true
+   },
+   {
+    "slug": "b2b-inexperienced",
+    "title": "未経験から法人営業になるには｜経験別に使える力と準備の順番",
+    "featured": true
+   },
+   {
+    "slug": "b2b-salary",
+    "title": "法人営業の年収｜求人の提示額と賞与・固定残業代の計算例",
+    "featured": true
+   },
+   {
+    "slug": "b2b-resume",
+    "title": "法人営業の職務経歴書｜記入例の全体と案件の書き方",
+    "featured": true
+   },
+   {
+    "slug": "b2b-interview",
+    "title": "法人営業の面接でよく聞かれる質問｜1つの案件で答える準備",
+    "featured": true
    }
   ]
  },
@@ -528,6 +563,31 @@
    {
     "slug": "partner-sales-work",
     "title": "代理店営業・アライアンスの仕事内容｜ほかの営業スタイルとの違い"
+   },
+   {
+    "slug": "b2b-work",
+    "title": "法人営業の仕事内容｜見積もりから検収・入金までの実務と1週間",
+    "featured": true
+   },
+   {
+    "slug": "b2b-inexperienced",
+    "title": "未経験から法人営業になるには｜経験別に使える力と準備の順番",
+    "featured": true
+   },
+   {
+    "slug": "b2b-salary",
+    "title": "法人営業の年収｜求人の提示額と賞与・固定残業代の計算例",
+    "featured": true
+   },
+   {
+    "slug": "b2b-resume",
+    "title": "法人営業の職務経歴書｜記入例の全体と案件の書き方",
+    "featured": true
+   },
+   {
+    "slug": "b2b-interview",
+    "title": "法人営業の面接でよく聞かれる質問｜1つの案件で答える準備",
+    "featured": true
    }
   ]
  },
@@ -683,11 +743,13 @@
    },
    {
     "slug": "customer-success-inexperienced",
-    "title": "未経験からカスタマーサクセスになるには｜採用で見られる経験と準備"
+    "title": "未経験からカスタマーサクセスになるには｜経験別の対応表と練習問題",
+    "featured": true
    },
    {
     "slug": "customer-success-interview",
-    "title": "カスタマーサクセスの面接でよく聞かれる質問｜意図と答え方"
+    "title": "カスタマーサクセスの面接で聞かれること｜解約相談の実演と答え方",
+    "featured": true
    },
    {
     "slug": "customer-success-job-posting",
@@ -711,11 +773,13 @@
    },
    {
     "slug": "customer-success-resume",
-    "title": "カスタマーサクセスの職務経歴書｜実績の書き方と見本"
+    "title": "カスタマーサクセスの職務経歴書｜担当契約の表と記入例の全体",
+    "featured": true
    },
    {
     "slug": "customer-success-salary",
-    "title": "カスタマーサクセスの年収｜求人の提示額と、年収が上がる人の動き方"
+    "title": "カスタマーサクセスの年収｜提示額と継続率で決まる賞与の例",
+    "featured": true
    },
    {
     "slug": "customer-success-self-pr",
@@ -739,7 +803,8 @@
    },
    {
     "slug": "customer-success-work",
-    "title": "カスタマーサクセスの仕事内容｜ほかの営業スタイルとの違い"
+    "title": "カスタマーサクセスの仕事内容｜契約後12か月の動きと1日の例",
+    "featured": true
    }
   ]
  }

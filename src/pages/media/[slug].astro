@@ -124,7 +124,7 @@ const shareUrl = new URL(`/media/${post.slug}/`, Astro.site).href;
 
 // 職種・業界ハブの記事 → 各特化サイトの「〇〇転職 Career」の同じ職種の記事3本（記事ごとにずらして、向こうの記事にまんべんなくリンクが付くようにする）
 // 営業は eigyo-career-media.json（12/5）、コンサル・PM・組み込み・M&A は career-media-links.json（12/8・tools/career-media-links/build.mjs で作る）
-type CmLink = { site: string; base: string; label: string; hub: string; articles: { slug: string; title: string }[] };
+type CmLink = { site: string; base: string; label: string; hub: string; articles: { slug: string; title: string; featured?: boolean }[] };
 const hubKey = post.data.hub ?? '';
 const eigyoRaw = (eigyoCareerMedia as Record<string, Omit<CmLink, 'site' | 'base'>>)[hubKey];
 const eigyo: CmLink | undefined = eigyoRaw
@@ -135,8 +135,12 @@ const eigyoPicks = (() => {
   if (!eigyo || eigyo.articles.length === 0) return [];
   let h = 0;
   for (const ch of post.slug) h = (h * 31 + ch.charCodeAt(0)) >>> 0;
-  const n = eigyo.articles.length, k = Math.min(3, n);
-  return Array.from({ length: k }, (_, i) => eigyo.articles[(h + i * Math.max(1, Math.floor(n / k))) % n]);
+  // 1本目は中心記事（featured）、残りはほかの記事にまんべんなく
+  const top = eigyo.articles.filter((a) => a.featured);
+  const rest = eigyo.articles.filter((a) => !a.featured);
+  const picks = top.length > 0 ? [top[h % top.length]] : [];
+  const n = rest.length, k = Math.min(3 - picks.length, n);
+  return [...picks, ...Array.from({ length: k }, (_, i) => rest[(h + i * Math.max(1, Math.floor(n / k))) % n])];
 })();
 const relatedSlugs = new Set([post.slug, ...related.map((r) => r.slug)]);
 const myIndex = Math.max(0, hubMates.findIndex((p) => p.slug === post.slug));

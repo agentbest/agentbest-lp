@@ -96,11 +96,42 @@ for (const id of Object.keys(SITES)) {
   bySite[id] = hubs;
 }
 
+// 中心記事（2026-12-25 に厚くした各サイト20本＝職種4つ×5テーマ）。featured を付けると、記事ページの3本のうち1本目に必ず出る。
+// 自分のハブに中心記事が無い www のハブには、近い職種の中心記事を足す。
+const TOPICS = ['work', 'inexperienced', 'salary', 'resume', 'interview'];
+const FEATURED = {
+  eigyo: ['b2b', 'inside-sales', 'saas-sales', 'customer-success'],
+  consul: ['strategy', 'it', 'general-firm', 'from-engineer'],
+  ma: ['advisory-broker', 'fas', 'corp-ma', 'pmi'],
+  pm: ['pmo', 'pdm', 'pl', 'dx-pm'],
+};
+const EXTRA = {
+  'consulting-industry': ['from-engineer'], 'boutique-consulting-industry': ['from-engineer', 'it'], consul: ['from-engineer', 'it'],
+  'project-manager': ['pl', 'dx-pm'], 'scrum-master': ['pl', 'dx-pm'], 'sier-industry': ['pl', 'dx-pm'],
+  'corporate-planning': ['corp-ma', 'pmi'], ma: ['corp-ma', 'pmi'],
+  'enterprise-sales': ['b2b'], 'partner-sales': ['b2b'],
+};
+const titleOf = (id, slug) => JSON.parse(fs.readFileSync(path.join(root, '_career-media', id, 'articles', slug + '.html'), 'utf8').split('\n', 1)[0].match(/^<!--cm (\{.*\})\s*-->/)[1]).title;
+function withFeatured(id, wwwHub, list) {
+  const slugs = new Set((FEATURED[id] || []).flatMap((b) => TOPICS.map((t) => `${b}-${t}`)));
+  const extra = (EXTRA[wwwHub] || []).flatMap((b) => TOPICS.map((t) => `${b}-${t}`));
+  const all = [...list.filter((a) => !extra.includes(a.slug)), ...extra.map((slug) => ({ slug, title: titleOf(id, slug) }))];
+  return all.map(({ slug, title }) => (slugs.has(slug) ? { slug, title, featured: true } : { slug, title }));
+}
+
 const out = {};
 for (const [wwwHub, [id, hub, label]] of Object.entries(MAP)) {
-  const articles = bySite[id][hub] || [];
+  const articles = withFeatured(id, wwwHub, bySite[id][hub] || []);
   if (articles.length === 0) throw new Error(`${wwwHub} → ${id}:${hub} の記事が0本`);
   out[wwwHub] = { ...SITES[id], label, hub: hub ? `${hub}/` : '', articles };
 }
 fs.writeFileSync('src/data/career-media-links.json', JSON.stringify(out, null, 1) + '\n');
+
+// 営業（eigyo-career-media.json）は記事の選び方が別なので、題名の更新と中心記事の印だけ付ける
+const eigyoFile = 'src/data/eigyo-career-media.json';
+const eigyo = JSON.parse(fs.readFileSync(eigyoFile, 'utf8'));
+for (const [wwwHub, v] of Object.entries(eigyo)) {
+  v.articles = withFeatured('eigyo', wwwHub, v.articles.map((a) => ({ slug: a.slug, title: titleOf('eigyo', a.slug) })));
+}
+fs.writeFileSync(eigyoFile, JSON.stringify(eigyo, null, 1) + '\n');
 console.log(Object.entries(out).map(([k, v]) => `${k} → ${v.base}${v.hub} (${v.articles.length})`).join('\n'));
