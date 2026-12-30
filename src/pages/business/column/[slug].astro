@@ -19,7 +19,9 @@ const SITE = 'https://www.agent-best.net';
 const url = `${SITE}/business/column/${post.slug}/`;
 const NOW = new Date();
 const shown = post.data.pubDate > NOW ? NOW : post.data.pubDate;
-const upd = post.data.updated && post.data.updated > shown && post.data.updated <= NOW ? post.data.updated : null;
+// 日付は日本時間の0時として比べる（世界標準時のままだと、朝9時より前の公開で更新日が消える）
+const JST = 9 * 60 * 60 * 1000;
+const upd = post.data.updated && post.data.updated > post.data.pubDate && post.data.updated.getTime() - JST <= NOW.getTime() ? post.data.updated : null;
 const faq = faqOf(post.body);
 const toc = headings.filter((h) => h.depth === 2);
 
@@ -37,7 +39,7 @@ const jsonLd = {
   headline: post.data.title,
   description: post.data.description,
   datePublished: shown.toISOString(),
-  dateModified: (upd ?? shown).toISOString(),
+  dateModified: (upd && upd > NOW ? NOW : upd ?? shown).toISOString(),
   image: `${SITE}${coverOf(post.slug)}`,
   mainEntityOfPage: url,
   author: { '@type': 'Organization', name: '株式会社エージェントベスト', url: SITE },
