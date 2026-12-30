@@ -4,7 +4,7 @@ description: "人材紹介は候補者との出会いに、採用代行（RPO）
 category: "採用手法の比較"
 tags: ["採用代行", "RPO", "人材紹介"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "RPOとの違い"
 related: ["cmp-agency-vs-scout", "cmp-cost-time", "cmp-mix", "cmp-when-agency"]
 sources:

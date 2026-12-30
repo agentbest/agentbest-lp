@@ -4,7 +4,7 @@ description: "中途採用の予算は、ポジションごとの年収の幅と
 category: "手数料・契約"
 tags: ["採用予算", "採用計画", "人材紹介"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "採用予算の組み方"
 related: ["fee-cost-compare", "fee-theoretical-salary", "fee-structure", "fee-invoice", "fee-negotiation"]
 sources:

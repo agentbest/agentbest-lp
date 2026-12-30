@@ -4,7 +4,7 @@ description: "フロントエンドの面接では、完成した画面の感想
 category: "職種別の採用"
 tags: ["フロントエンド採用", "面接", "ポートフォリオ"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "前後の画面"
 related: ["role-frontend-hiring", "role-frontend-jd", "role-frontend-salary", "role-frontend-onboarding"]
 sources:

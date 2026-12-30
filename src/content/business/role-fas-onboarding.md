@@ -4,7 +4,7 @@ description: "FASの経験者にも、最初の3か月は1つの章を閉じる�
 category: "職種別の採用"
 tags: ["FAS", "オンボーディング", "財務アドバイザリー", "受け入れ"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "最初の1章"
 related: ["role-fas-hiring", "role-fas-interview", "role-fas-salary", "role-fas-jd"]
 sources:

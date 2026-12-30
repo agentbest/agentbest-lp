@@ -4,7 +4,7 @@ description: "シェア型の求人データベースは、1回の掲載で多�
 category: "エージェントの選び方"
 tags: ["人材紹介", "求人データベース", "エージェント管理"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "シェア型求人DB"
 related: ["relation-many-agencies", "relation-ats", "choose-agency", "relation-information"]
 sources:

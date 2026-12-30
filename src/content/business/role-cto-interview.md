@@ -4,7 +4,7 @@ description: "CTO・VPoEの面接では、選んだ理由に加えて、捨て�
 category: "職種別の採用"
 tags: ["CTO採用", "VPoE", "面接"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "捨てた案"
 related: ["role-cto-hiring", "role-cto-jd", "role-cto-market", "role-cto-salary", "role-cto-onboarding"]
 sources:

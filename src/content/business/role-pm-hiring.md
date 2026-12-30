@@ -4,7 +4,7 @@ description: "PMの求人を出す前に、誰向けのどの案件で、範囲�
 category: "職種別の採用"
 tags: ["PM採用", "プロジェクトマネージャー", "人材紹介"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "約束を1文で"
 related: ["role-pm-jd", "role-pm-interview", "role-pm-market", "role-pm-salary", "role-pm-onboarding"]
 sources:

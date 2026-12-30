@@ -4,7 +4,7 @@ description: "プリセールスの求人票は「橋渡し」という言葉で
 category: "職種別の採用"
 tags: ["プリセールス採用", "セールスエンジニア", "求人票"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "成果物で書く"
 related: ["role-pre-sales-hiring", "role-pre-sales-salary", "role-pre-sales-interview", "role-pre-sales-market"]
 sources:

@@ -4,7 +4,7 @@ description: "DX推進担当の採用では、変えてよい範囲を社内で�
 category: "職種別の採用"
 tags: ["DX推進担当", "採用市場", "人材紹介"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "説明をそろえる"
 related: ["role-dx-promotion-hiring", "role-dx-promotion-jd", "role-dx-promotion-interview", "role-dx-promotion-salary", "role-dx-promotion-onboarding"]
 sources:

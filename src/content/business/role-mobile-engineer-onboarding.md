@@ -4,7 +4,7 @@ description: "入社前に、ストアのアカウントの名義、署名の鍵
 category: "職種別の採用"
 tags: ["モバイルアプリエンジニア採用", "オンボーディング", "受け入れ"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "鍵と名義"
 related: ["role-mobile-engineer-hiring", "role-mobile-engineer-interview", "role-mobile-engineer-jd", "role-mobile-engineer-salary"]
 sources:

@@ -4,7 +4,7 @@ description: "SREやインフラの求人票には、仕事の時間の比率、
 category: "職種別の採用"
 tags: ["インフラエンジニア採用", "SRE", "求人票"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "比率と当番"
 related: ["role-infra-engineer-hiring", "role-infra-engineer-interview", "role-infra-engineer-market", "role-infra-engineer-onboarding"]
 sources:

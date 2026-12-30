@@ -4,7 +4,7 @@ description: "SAPコンサルタントの採用では、稼働の日までの計
 category: "職種別の採用"
 tags: ["SAPコンサルタント採用", "採用市場", "候補者の志向"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "稼働のあと"
 related: ["role-sap-consultant-hiring", "role-sap-consultant-jd", "role-sap-consultant-salary", "role-sap-consultant-interview"]
 sources:

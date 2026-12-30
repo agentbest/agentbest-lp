@@ -4,7 +4,7 @@ description: "PMI担当の候補者は、統合が終わった後の仕事と、
 category: "職種別の採用"
 tags: ["PMI", "採用市場", "M&A"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "統合の次の席"
 related: ["role-pmi-hiring", "role-pmi-jd", "role-pmi-salary", "role-pmi-interview"]
 sources:

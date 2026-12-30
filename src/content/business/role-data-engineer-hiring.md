@@ -4,7 +4,7 @@ description: "データエンジニアの採用は「データが使えない」
 category: "職種別の採用"
 tags: ["データエンジニア採用", "人材紹介", "データ基盤"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "困りごと4分類"
 related: ["role-data-engineer-jd", "role-data-engineer-interview", "role-data-engineer-market", "role-data-engineer-salary", "role-data-engineer-onboarding"]
 sources:

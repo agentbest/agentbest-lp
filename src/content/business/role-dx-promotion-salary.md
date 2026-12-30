@@ -4,7 +4,7 @@ description: "DX推進担当の提示額は、企画職かIT職かの区分よ�
 category: "職種別の採用"
 tags: ["DX推進担当", "年収", "提示額"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "企画かITか"
 related: ["role-dx-promotion-hiring", "role-dx-promotion-market", "role-dx-promotion-interview", "role-dx-promotion-jd", "role-dx-promotion-onboarding"]
 sources:

@@ -4,7 +4,7 @@ description: "求人広告と人材紹介の併用で気をつけるのは、書
 category: "採用手法の比較"
 tags: ["求人広告", "人材紹介", "併用"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "併用の注意点"
 related: ["cmp-switch-to-agency", "cmp-scout-plus-agency", "cmp-portfolio", "cmp-job-fair"]
 sources:

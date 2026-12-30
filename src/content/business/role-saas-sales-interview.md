@@ -4,7 +4,7 @@ description: "「目標達成率120%」だけではSaaS営業の力は分かり�
 category: "職種別の採用"
 tags: ["SaaS営業", "面接", "職務経歴書"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "120%の分母"
 related: ["role-saas-sales-hiring", "role-saas-sales-jd", "role-saas-sales-onboarding", "role-saas-sales-market"]
 sources:

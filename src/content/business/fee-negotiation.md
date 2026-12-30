@@ -4,7 +4,7 @@ description: "人材紹介の手数料は、契約前や更新の時期なら相
 category: "手数料・契約"
 tags: ["手数料", "交渉", "人材紹介", "契約"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "手数料の交渉"
 related: ["fee-structure", "fee-fixed-vs-rate", "fee-refund", "fee-cost-compare", "contract-term"]
 sources:

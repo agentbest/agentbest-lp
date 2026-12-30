@@ -4,7 +4,7 @@ description: "評価基準は、求人を依頼する前に、観点・合格の
 category: "求人の依頼"
 tags: ["評価基準", "面接", "採用要件"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "評価基準の統一"
 related: ["order-selection-flow", "order-must-want", "order-persona", "order-hearing"]
 sources:

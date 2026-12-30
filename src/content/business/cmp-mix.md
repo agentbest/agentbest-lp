@@ -4,7 +4,7 @@ description: "中途採用の手法は数を増やすより、求人ごとに主
 category: "採用手法の比較"
 tags: ["採用手法", "採用計画", "人材紹介"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "手法の組み合わせ"
 related: ["cmp-cost-time", "cmp-when-agency", "cmp-agency-vs-ad", "cmp-agency-vs-scout"]
 sources:

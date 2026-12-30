@@ -4,7 +4,7 @@ description: "社内SEの面接では、頼まれたことを見直した経験�
 category: "職種別の採用"
 tags: ["社内SE採用", "情報システム", "面接"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "言われたまま？"
 related: ["role-information-systems-hiring", "role-information-systems-jd", "role-information-systems-market", "role-information-systems-onboarding"]
 sources:

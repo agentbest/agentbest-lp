@@ -4,7 +4,7 @@ description: "経歴書の「要件定義に参画」は、同席から合意の
 category: "職種別の採用"
 tags: ["ITコンサルタント採用", "面接", "職務経歴書"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "要件定義の中身"
 related: ["role-it-consultant-hiring", "role-it-consultant-jd", "role-it-consultant-salary", "role-it-consultant-onboarding"]
 sources:

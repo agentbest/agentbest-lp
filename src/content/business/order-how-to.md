@@ -4,7 +4,7 @@ description: "人材紹介会社への求人の依頼は、連絡、打ち合わ
 category: "求人の依頼"
 tags: ["人材紹介", "求人の依頼", "採用準備"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "求人の出し方"
 related: ["order-job-description", "order-hearing", "order-must-want", "order-urgent", "order-multiple-roles"]
 sources:

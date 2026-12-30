@@ -4,7 +4,7 @@ description: "フィールドセールスの受け入れは、顧客の名簿で
 category: "職種別の採用"
 tags: ["フィールドセールス", "オンボーディング", "引き継ぎ"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "口約束の台帳"
 related: ["role-field-sales-interview", "role-field-sales-hiring", "role-field-sales-jd", "role-field-sales-salary"]
 sources:

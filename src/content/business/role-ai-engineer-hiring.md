@@ -4,7 +4,7 @@ description: "1人目のAIエンジニアに任せる業務は、効果の大き
 category: "職種別の採用"
 tags: ["AIエンジニア採用", "人材紹介", "生成AI"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "最初の業務選び"
 related: ["role-ai-engineer-jd", "role-ai-engineer-interview", "role-ai-engineer-market", "role-ai-engineer-salary", "role-ai-engineer-onboarding"]
 sources:

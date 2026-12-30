@@ -4,7 +4,7 @@ description: "総務の提示額は前任者の給与ではなく、動かす金
 category: "職種別の採用"
 tags: ["総務採用", "年収", "給与設計"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "前任者より責任"
 related: ["role-general-affairs-hiring", "role-general-affairs-market", "role-general-affairs-interview", "role-general-affairs-jd"]
 sources:

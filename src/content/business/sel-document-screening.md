@@ -4,7 +4,7 @@ description: "人材紹介の書類選考は、読む時間より待ち時間で
 category: "選考・内定"
 tags: ["書類選考", "人材紹介", "選考スピード"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "書類選考の運用"
 related: ["sel-document-points", "sel-interview-design", "sel-feedback-speed", "sel-rejection-manners"]
 sources:

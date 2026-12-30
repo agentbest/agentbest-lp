@@ -4,7 +4,7 @@ description: "セキュリティの面接で返ってくる「話せません」
 category: "職種別の採用"
 tags: ["セキュリティエンジニア採用", "情報セキュリティ", "面接の質問"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "話せない答え"
 related: ["role-security-hiring", "role-security-jd", "role-security-market", "role-security-onboarding"]
 sources:

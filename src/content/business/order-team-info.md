@@ -4,7 +4,7 @@ description: "配属チームの情報は、求人票、紹介会社への共有
 category: "求人の依頼"
 tags: ["求人票", "配属チーム", "人材紹介"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "チーム情報の線引き"
 related: ["order-job-description", "order-hearing", "order-why-hiring", "order-weak-points"]
 sources:

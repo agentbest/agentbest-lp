@@ -4,7 +4,7 @@ description: "人材紹介会社が優先して紹介するのは、決まりそ
 category: "エージェントの選び方"
 tags: ["人材紹介", "エージェント", "採用競争力"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "優先される条件"
 related: ["relation-get-referrals", "relation-speed", "relation-ng-behaviors", "relation-trust", "relation-exclusive-deal"]
 sources:

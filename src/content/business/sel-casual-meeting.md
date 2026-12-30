@@ -4,7 +4,7 @@ description: "カジュアル面談は合否を付けず、候補者が応募を
 category: "選考・内定"
 tags: ["カジュアル面談", "中途採用", "候補者対応"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "カジュアル面談"
 related: ["sel-attract", "sel-interview-design", "sel-interviewer", "sel-online-interview", "sel-rehire-pool"]
 sources:

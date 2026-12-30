@@ -4,7 +4,7 @@ description: "採用の再開は1件から始め、止める前の求人票や�
 category: "状況別の採用"
 tags: ["採用再開", "採用計画", "人材紹介"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "再開は1件から"
 related: ["order-close", "sel-rehire-pool", "order-why-hiring", "relation-onboarding-agency", "order-update"]
 sources:

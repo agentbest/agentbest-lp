@@ -5,7 +5,7 @@ category: "状況別の採用"
 tags: ["異業種採用", "未経験採用", "中途採用"]
 pubDate: 2026-12-12
 related: ["sit-young-potential", "sit-second-new-grad", "sit-low-salary", "sit-executive"]
-updated: 2026-12-30
+updated: 2026-12-31
 short: "異業種からの採用"
 sources:
   - name: "募集や採用では年齢制限はできません（厚生労働省リーフレット）"

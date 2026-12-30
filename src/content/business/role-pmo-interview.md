@@ -4,7 +4,7 @@ description: "PMOの面接は、つじつまを少し外した架空の週報を
 category: "職種別の採用"
 tags: ["PMO採用", "面接", "経歴書"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "週報の違和感"
 related: ["role-pmo-hiring", "role-pmo-jd", "role-pmo-salary", "role-pmo-onboarding"]
 sources:

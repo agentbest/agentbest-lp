@@ -4,7 +4,7 @@ description: "退職者の後任を紹介会社に頼む前に、前任者の仕
 category: "求人の依頼"
 tags: ["欠員補充", "求人票", "人材紹介"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "後任の求人依頼"
 related: ["order-urgent", "order-why-hiring", "order-must-want", "order-new-position"]
 sources:

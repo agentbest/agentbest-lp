@@ -4,7 +4,7 @@ description: "FDEと客先常駐の違いは、誰の指示で動くか、作っ
 category: "職種別の採用"
 tags: ["FDE採用", "採用市場", "フォワードデプロイドエンジニア"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "常駐との違い"
 related: ["role-fde-hiring", "role-fde-jd", "role-fde-salary", "role-fde-interview"]
 sources:

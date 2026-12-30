@@ -4,7 +4,7 @@ description: "経理の受け入れは、月次決算を3回使い、横で見�
 category: "職種別の採用"
 tags: ["経理採用", "オンボーディング", "引き継ぎ"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "月次3回で任せる"
 related: ["role-accounting-hiring", "role-accounting-interview", "role-accounting-jd", "role-accounting-salary"]
 sources:

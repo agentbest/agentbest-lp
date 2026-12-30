@@ -4,7 +4,7 @@ description: "FASの面接は、経歴書の件数より、残した論点と落
 category: "職種別の採用"
 tags: ["FAS", "面接", "財務デューデリジェンス", "バリュエーション"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "落とした論点"
 related: ["role-fas-hiring", "role-fas-jd", "role-fas-salary", "role-fas-onboarding"]
 sources:

@@ -4,7 +4,7 @@ description: "人材紹介の推薦が来ないときは、探されていない
 category: "エージェントの選び方"
 tags: ["人材紹介", "推薦", "求人票"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "推薦が来ない原因"
 related: ["relation-get-referrals", "relation-bad-candidate", "relation-priority", "relation-agency-count-trend", "relation-review"]
 sources:

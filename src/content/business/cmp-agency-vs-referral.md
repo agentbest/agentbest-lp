@@ -4,7 +4,7 @@ description: "使い分けの目安は、紹介された人を見送るとき、
 category: "採用手法の比較"
 tags: ["リファラル採用", "社員紹介", "人材紹介"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "社員紹介と紹介"
 related: ["cmp-agency-vs-ad", "cmp-agency-vs-sns", "cmp-mix", "cmp-when-agency"]
 sources:

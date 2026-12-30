@@ -4,7 +4,7 @@ description: "PMOの採用は、現場のPM、経営層、会社全体のうち�
 category: "職種別の採用"
 tags: ["PMO採用", "人材紹介", "プロジェクト管理"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "誰を助ける席か"
 related: ["role-pmo-jd", "role-pmo-interview", "role-pmo-market", "role-pmo-salary", "role-pmo-onboarding"]
 sources:

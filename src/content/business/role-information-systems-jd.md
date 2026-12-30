@@ -4,7 +4,7 @@ description: "社内SEの求人票は「IT全般」をやめ、仕事の時間�
 category: "職種別の採用"
 tags: ["社内SE採用", "情報システム", "求人票"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "IT全般をやめる"
 related: ["role-information-systems-hiring", "role-information-systems-market", "role-information-systems-interview", "role-information-systems-salary"]
 sources:

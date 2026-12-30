@@ -4,7 +4,7 @@ description: "求人に添える経営者のメッセージは、会社紹介で
 category: "求人の依頼"
 tags: ["求人票", "経営者", "採用広報"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "社長の言葉の添え方"
 related: ["order-why-hiring", "order-attractiveness", "order-career-path", "order-weak-points"]
 sources:

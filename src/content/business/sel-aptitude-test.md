@@ -4,7 +4,7 @@ description: "中途採用の適性検査は、結果を見て面接の質問や
 category: "選考・内定"
 tags: ["適性検査", "選考", "面接"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "適性検査の要否"
 related: ["sel-interview-questions", "sel-structured-interview", "sel-unconscious-bias", "sel-hiring-decision"]
 sources:

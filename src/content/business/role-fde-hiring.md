@@ -4,7 +4,7 @@ description: "1人目のFDEは、大口顧客で製品を深く育てる時期�
 category: "職種別の採用"
 tags: ["FDE採用", "フォワードデプロイドエンジニア", "人材紹介"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "深くか並行か"
 related: ["role-fde-jd", "role-fde-interview", "role-fde-market", "role-fde-salary", "role-fde-onboarding"]
 sources:

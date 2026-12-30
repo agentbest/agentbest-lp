@@ -4,7 +4,7 @@ description: "募集の途中で条件を変えるときは、選考中の候補
 category: "求人の依頼"
 tags: ["求人票", "条件変更", "人材紹介"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "条件変更の伝え方"
 related: ["order-must-want", "order-salary-range", "order-multiple-roles", "order-job-description"]
 sources:

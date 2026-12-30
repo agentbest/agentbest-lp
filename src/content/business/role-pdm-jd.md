@@ -4,7 +4,7 @@ description: "PdMの求人票は、冒頭で誰のどんな困りごとに向き
 category: "職種別の採用"
 tags: ["PdM採用", "求人票", "プロダクトマネージャー"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "誰の困りごと"
 related: ["role-pdm-hiring", "role-pdm-market", "role-pdm-interview", "role-pdm-onboarding"]
 sources:

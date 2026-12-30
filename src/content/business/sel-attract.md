@@ -4,7 +4,7 @@ description: "面接の動機づけは、経験と希望を詳しく聞き、重
 category: "選考・内定"
 tags: ["面接", "動機づけ", "候補者対応"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "面接の口説き方"
 related: ["sel-interview-design", "sel-offer-meeting", "sel-casual-meeting", "sel-decline-reasons", "sel-final-interview"]
 sources:

@@ -4,7 +4,7 @@ description: "プロダクトマーケターの面接では、後回しにする
 category: "職種別の採用"
 tags: ["プロダクトマーケター採用", "面接", "PMM"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "売らない相手"
 related: ["role-product-marketing-hiring", "role-product-marketing-jd", "role-product-marketing-salary", "role-product-marketing-onboarding"]
 sources:

@@ -4,7 +4,7 @@ description: "IRの提示額は、経営陣の代わりに投資家へどこま�
 category: "職種別の採用"
 tags: ["IR採用", "年収", "提示額"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "株価に連動させず"
 related: ["role-ir-hiring", "role-ir-market", "role-ir-interview", "role-ir-jd", "role-ir-onboarding"]
 sources:

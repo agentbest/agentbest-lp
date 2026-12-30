@@ -4,7 +4,7 @@ description: "M&A担当を迎えたら、進行中の案件より先に過去の
 category: "職種別の採用"
 tags: ["コーポレートデベロップメント", "オンボーディング", "受け入れ"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "見送りから読む"
 related: ["role-corp-dev-hiring", "role-corp-dev-interview", "role-corp-dev-jd", "role-corp-dev-salary"]
 sources:

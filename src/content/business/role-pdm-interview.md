@@ -4,7 +4,7 @@ description: "PdMの面接では、作った機能の一覧ではなく、何を
 category: "職種別の採用"
 tags: ["PdM採用", "面接", "プロダクトマネージャー"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "作らない決定"
 related: ["role-pdm-hiring", "role-pdm-jd", "role-pdm-salary", "role-pdm-onboarding"]
 sources:

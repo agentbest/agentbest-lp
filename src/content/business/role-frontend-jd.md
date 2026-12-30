@@ -4,7 +4,7 @@ description: "フロントエンドの求人票は、誰がどの端末で開く
 category: "職種別の採用"
 tags: ["フロントエンド採用", "求人票", "デザインシステム"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "受け渡しの欄"
 related: ["role-frontend-hiring", "role-frontend-interview", "role-frontend-market", "role-frontend-onboarding"]
 sources:

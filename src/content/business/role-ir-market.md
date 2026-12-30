@@ -4,7 +4,7 @@ description: "IRの候補者は応募先の開示資料を読んで会社を評�
 category: "職種別の採用"
 tags: ["IR採用", "採用市場", "投資家対応"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "開示を読まれる"
 related: ["role-ir-hiring", "role-ir-jd", "role-ir-salary", "role-ir-interview"]
 sources:

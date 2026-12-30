@@ -4,7 +4,7 @@ description: "カスタマーサクセスの求人票は、理念の言葉より
 category: "職種別の採用"
 tags: ["カスタマーサクセス採用", "求人票", "SaaS"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "時間配分で示す"
 related: ["role-cs-hiring", "role-cs-interview", "role-cs-salary", "role-cs-market"]
 sources:

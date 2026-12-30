@@ -4,7 +4,7 @@ description: "M&Aアドバイザーの求人票は、冒頭で仲介かFAか、�
 category: "職種別の採用"
 tags: ["M&Aアドバイザー", "求人票", "人材紹介"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "冒頭の3行"
 related: ["role-ma-advisor-hiring", "role-ma-advisor-salary", "role-ma-advisor-market", "role-ma-advisor-interview"]
 sources:

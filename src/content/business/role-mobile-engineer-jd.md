@@ -4,7 +4,7 @@ description: "モバイルアプリの求人票は、主に担当するOS、OS�
 category: "職種別の採用"
 tags: ["モバイルアプリエンジニア採用", "求人票", "iOS", "Android"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "OSを言い切る"
 related: ["role-mobile-engineer-hiring", "role-mobile-engineer-interview", "role-mobile-engineer-market", "role-mobile-engineer-onboarding"]
 sources:

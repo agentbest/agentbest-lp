@@ -4,7 +4,7 @@ description: "紹介された人を紹介会社を通さず採用すると手数
 category: "手数料・契約"
 tags: ["人材紹介", "契約書", "直接採用"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "紹介後の直接採用"
 related: ["contract-basics", "contract-duplicate", "contract-term", "contract-template-points"]
 sources:

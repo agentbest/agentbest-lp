@@ -4,7 +4,7 @@ description: "入社したBtoBマーケターには、施策より先に商談�
 category: "職種別の採用"
 tags: ["BtoBマーケター採用", "オンボーディング", "マーケティング"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "顧客の言葉"
 related: ["role-marketing-hiring", "role-marketing-interview", "role-marketing-jd", "role-marketing-salary"]
 sources:

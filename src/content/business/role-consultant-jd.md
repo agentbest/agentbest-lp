@@ -4,7 +4,7 @@ description: "コンサルタントの求人票は「経営課題」などの抽
 category: "職種別の採用"
 tags: ["コンサルタント採用", "求人票", "必須条件"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "持ち場を書く"
 related: ["role-consultant-hiring", "role-consultant-interview", "role-consultant-market", "role-consultant-salary"]
 sources:

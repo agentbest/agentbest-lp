@@ -4,7 +4,7 @@ description: "QAエンジニアの受け入れは、入社1か月を公開の人
 category: "職種別の採用"
 tags: ["QAエンジニア採用", "オンボーディング", "受け入れ"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "人手に数えない"
 related: ["role-qa-hiring", "role-qa-interview", "role-qa-jd", "role-qa-salary"]
 sources:

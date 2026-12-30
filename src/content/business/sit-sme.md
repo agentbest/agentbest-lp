@@ -4,7 +4,7 @@ description: "大手と併願する候補者には、規模で決める人を追
 category: "状況別の採用"
 tags: ["中小企業", "中途採用", "候補者対応"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "大手との併願"
 related: ["sit-low-salary", "sit-unknown-company", "sit-regional", "sit-career-change"]
 sources:

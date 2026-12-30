@@ -4,7 +4,7 @@ description: "M&Aアドバイザーを採る前に、案件が止まるのは受
 category: "職種別の採用"
 tags: ["M&Aアドバイザー", "人材紹介", "M&A仲介"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "受任か実行か"
 related: ["role-ma-advisor-jd", "role-ma-advisor-interview", "role-ma-advisor-market", "role-ma-advisor-salary", "role-ma-advisor-onboarding"]
 sources:

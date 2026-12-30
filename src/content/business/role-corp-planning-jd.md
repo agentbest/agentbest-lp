@@ -4,7 +4,7 @@ description: "経営企画の求人票は「経営戦略の立案」では伝わ
 category: "職種別の採用"
 tags: ["経営企画", "求人票", "必須条件"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "戦略を会議名に"
 related: ["role-corp-planning-hiring", "role-corp-planning-interview", "role-corp-planning-market", "role-corp-planning-salary", "role-corp-planning-onboarding"]
 sources:

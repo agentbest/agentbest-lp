@@ -4,7 +4,7 @@ description: "フロントエンドの候補者は、応募の前に自社の画
 category: "職種別の採用"
 tags: ["フロントエンド採用", "採用市場", "有効求人倍率"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "画面が会社紹介"
 related: ["role-frontend-hiring", "role-frontend-jd", "role-frontend-interview", "role-frontend-salary"]
 sources:

@@ -4,7 +4,7 @@ description: "PdMの採用が進まないときは、応募・面談・内定の
 category: "職種別の採用"
 tags: ["PdM採用", "採用市場", "プロダクトマネージャー"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "どこで止まるか"
 related: ["role-pdm-hiring", "role-pdm-jd", "role-pdm-interview", "role-pdm-salary"]
 sources:

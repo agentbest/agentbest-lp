@@ -4,7 +4,7 @@ description: "採否の会議は、決める人を1人に定め、評価が割�
 category: "選考・内定"
 tags: ["採否の判断", "採用会議", "中途採用"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "採否会議の進め方"
 related: ["sel-final-interview", "sel-interviewer", "sel-unconscious-bias", "sel-structured-interview", "sel-feedback-speed"]
 sources:

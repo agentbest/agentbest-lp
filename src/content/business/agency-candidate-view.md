@@ -4,7 +4,7 @@ description: "国の調査では、紹介会社を使った求職者が挙げた
 category: "人材紹介の基本"
 tags: ["人材紹介", "候補者体験", "辞退防止"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "候補者が使う理由"
 related: ["agency-candidate-source", "agency-ca-ra", "agency-young-highclass", "agency-success-factors"]
 sources:

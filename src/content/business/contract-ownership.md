@@ -4,7 +4,7 @@ description: "紹介会社から受け取った履歴書は、候補者本人の
 category: "手数料・契約"
 tags: ["個人情報", "守秘義務", "契約書", "候補者対応"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "候補者情報の扱い"
 related: ["contract-basics", "contract-direct-hire", "contract-duplicate", "contract-template-points", "contract-e-sign"]
 sources:

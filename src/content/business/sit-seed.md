@@ -4,7 +4,7 @@ description: "シード・アーリー期の人材紹介は、次の一歩を止
 category: "状況別の採用"
 tags: ["シード期", "人材紹介", "スタートアップ採用"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "シード期の紹介利用"
 related: ["sit-first-midcareer", "sit-first-engineer", "sit-first-sales", "sit-series-ab"]
 sources:

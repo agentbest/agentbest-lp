@@ -4,7 +4,7 @@ description: "労務の候補者には、締めから支給までの日数、確
 category: "職種別の採用"
 tags: ["労務採用", "採用市場", "候補者の志向"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "即答できるか"
 related: ["role-labor-hiring", "role-labor-interview", "role-labor-jd", "role-labor-salary", "role-labor-onboarding"]
 sources:

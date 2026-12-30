@@ -4,7 +4,7 @@ description: "コンサルタントの面接は、説明のうまさより、提
 category: "職種別の採用"
 tags: ["コンサルタント採用", "面接質問", "職務経歴書"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "相手の決定"
 related: ["role-consultant-hiring", "role-consultant-jd", "role-consultant-onboarding", "role-consultant-market"]
 sources:

@@ -4,7 +4,7 @@ description: "インサイドセールスの面接では、約束の数より、
 category: "職種別の採用"
 tags: ["インサイドセールス", "面接", "職務経歴書"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "取らない判断"
 related: ["role-inside-sales-hiring", "role-inside-sales-jd", "role-inside-sales-onboarding", "role-inside-sales-market"]
 sources:

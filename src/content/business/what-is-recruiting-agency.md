@@ -4,7 +4,7 @@ description: "人材紹介は、候補者を探して引き合わせる仕事を
 category: "人材紹介の基本"
 tags: ["人材紹介", "求人広告", "スカウト"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "人材紹介とは"
 related: ["how-agency-works", "agency-merit-demerit", "agency-fit-cases", "agency-first-time"]
 sources:

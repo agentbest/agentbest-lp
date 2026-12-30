@@ -4,7 +4,7 @@ description: "紹介会社のヒアリングでは、仕事の実情、評価の
 category: "求人の依頼"
 tags: ["人材紹介", "ヒアリング", "求人票"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "ヒアリング対策"
 related: ["order-how-to", "order-job-description", "order-persona", "order-must-want"]
 sources:

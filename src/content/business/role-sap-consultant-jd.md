@@ -4,7 +4,7 @@ description: "「SAP経験5年以上」は、伝票入力の利用者も開発�
 category: "職種別の採用"
 tags: ["SAPコンサルタント採用", "求人票", "必須条件"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "経験5年の中身"
 related: ["role-sap-consultant-hiring", "role-sap-consultant-market", "role-sap-consultant-interview", "role-sap-consultant-salary"]
 sources:

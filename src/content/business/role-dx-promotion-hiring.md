@@ -4,7 +4,7 @@ description: "DX推進担当の募集は、最初に変える業務を1つに決
 category: "職種別の採用"
 tags: ["DX推進担当", "中途採用", "人材紹介"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "最初の業務"
 related: ["role-dx-promotion-jd", "role-dx-promotion-interview", "role-dx-promotion-market", "role-dx-promotion-salary", "role-dx-promotion-onboarding"]
 sources:

@@ -4,7 +4,7 @@ description: "QAエンジニアの面接では、テスト項目の数より、�
 category: "職種別の採用"
 tags: ["QAエンジニア採用", "面接", "経歴書"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "確かめない判断"
 related: ["role-qa-hiring", "role-qa-jd", "role-qa-salary", "role-qa-onboarding"]
 sources:

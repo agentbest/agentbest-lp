@@ -4,7 +4,7 @@ description: "ITコンサルタントの求人票は「上流」「一気通貫�
 category: "職種別の採用"
 tags: ["ITコンサルタント採用", "求人票", "必須条件"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "上流と書かない"
 related: ["role-it-consultant-hiring", "role-it-consultant-market", "role-it-consultant-interview", "role-it-consultant-salary"]
 sources:

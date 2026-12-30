@@ -4,7 +4,7 @@ description: "経営企画の年収は、判断の材料を作る人か、判断
 category: "職種別の採用"
 tags: ["経営企画", "年収", "提示額"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "判断への関わり"
 related: ["role-corp-planning-hiring", "role-corp-planning-market", "role-corp-planning-interview", "role-corp-planning-jd", "role-corp-planning-onboarding"]
 sources:

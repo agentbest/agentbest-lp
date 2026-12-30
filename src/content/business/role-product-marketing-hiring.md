@@ -4,7 +4,7 @@ description: "PMMは、製品を誰に何の価値として売り出すかを決
 category: "職種別の採用"
 tags: ["プロダクトマーケター採用", "PMM", "人材紹介"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "売り出しの分担"
 related: ["role-product-marketing-jd", "role-product-marketing-interview", "role-product-marketing-market", "role-product-marketing-salary", "role-product-marketing-onboarding"]
 sources:

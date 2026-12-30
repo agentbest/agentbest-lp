@@ -4,7 +4,7 @@ description: "新しいカスタマーサクセスには、更新が近い顧客
 category: "職種別の採用"
 tags: ["カスタマーサクセス採用", "オンボーディング", "顧客の引き継ぎ"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "最初の顧客選び"
 related: ["role-cs-hiring", "role-cs-interview", "role-cs-jd", "role-cs-salary"]
 sources:

@@ -4,7 +4,7 @@ description: "人材紹介の基本契約書は、手数料の発生条件、返
 category: "手数料・契約"
 tags: ["人材紹介", "契約書", "チェックリスト"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "基本契約の読み方"
 related: ["fee-structure", "fee-refund-reasons", "contract-direct-hire", "contract-term", "contract-template-points"]
 sources:

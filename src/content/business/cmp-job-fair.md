@@ -4,7 +4,7 @@ description: "転職フェアは、幅のある条件で複数名を採る募集
 category: "採用手法の比較"
 tags: ["転職フェア", "採用イベント", "人材紹介"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "転職フェアの使い方"
 related: ["cmp-portfolio", "cmp-ad-plus-agency", "cmp-in-house-recruiter", "cmp-midcareer-vs-newgrad"]
 sources:

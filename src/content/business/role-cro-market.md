@@ -4,7 +4,7 @@ description: "CRO・営業責任者の候補者には、条件より任せ方を
 category: "職種別の採用"
 tags: ["CRO", "営業責任者", "採用市場"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "任せ方を見せる"
 related: ["role-cro-hiring", "role-cro-jd", "role-cro-interview", "role-cro-salary", "role-cro-onboarding"]
 sources:

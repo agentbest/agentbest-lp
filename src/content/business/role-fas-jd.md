@@ -4,7 +4,7 @@ description: "FASの求人票は、サービス名の羅列に業務の割合、
 category: "職種別の採用"
 tags: ["FAS", "求人票", "財務アドバイザリー", "公認会計士"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "割合と持ち場"
 related: ["role-fas-hiring", "role-fas-interview", "role-fas-market", "role-fas-salary"]
 sources:

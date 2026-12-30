@@ -4,7 +4,7 @@ description: "人材紹介契約は、始まりの日、満了の日、通知の
 category: "手数料・契約"
 tags: ["人材紹介", "契約期間", "解約"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "期間と解約"
 related: ["contract-basics", "contract-direct-hire", "fee-refund", "contract-template-points"]
 sources:

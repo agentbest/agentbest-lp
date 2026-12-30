@@ -4,7 +4,7 @@ description: "採用担当の力量は採用人数では測れません。面接
 category: "職種別の採用"
 tags: ["採用担当の採用", "面接", "職務経歴書"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "80名か6名か"
 related: ["role-recruiter-hiring", "role-recruiter-jd", "role-recruiter-market", "role-recruiter-onboarding"]
 sources:

@@ -4,7 +4,7 @@ description: "現職で評価される20代・30代には、求人が届きに�
 category: "人材紹介の基本"
 tags: ["人材紹介", "ハイクラス採用", "20代・30代"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "若手の上位層採用"
 related: ["agency-candidate-view", "agency-vs-headhunter", "agency-types", "agency-startup"]
 sources:

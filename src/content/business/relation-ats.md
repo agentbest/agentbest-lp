@@ -4,7 +4,7 @@ description: "ATSで紹介会社とやり取りするときは、何を画面で
 category: "エージェントの選び方"
 tags: ["人材紹介", "ATS", "採用管理システム"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "ATS連携の注意"
 related: ["relation-many-agencies", "relation-speed", "relation-feedback", "relation-remote", "relation-onboarding-agency"]
 sources:

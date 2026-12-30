@@ -4,7 +4,7 @@ description: "上場準備の管理部門は、数字を締める人、決まり
 category: "状況別の採用"
 tags: ["上場準備", "管理部門の採用", "採用計画"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "上場準備の管理部門"
 related: ["sit-first-cfo", "sit-series-ab", "sit-post-ipo", "sit-first-hr"]
 sources:

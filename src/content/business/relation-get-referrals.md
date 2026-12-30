@@ -5,7 +5,7 @@ category: "エージェントの選び方"
 tags: ["人材紹介", "推薦", "採用担当"]
 pubDate: 2026-12-12
 related: ["relation-no-referrals", "relation-priority", "relation-briefing", "relation-feedback", "relation-trust"]
-updated: 2026-12-30
+updated: 2026-12-31
 short: "推薦が集まる会社"
 sources:
   - name: "厚生労働省「令和7年転職者実態調査の概況」"

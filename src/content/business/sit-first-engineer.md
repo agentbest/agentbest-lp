@@ -4,7 +4,7 @@ description: "技術の分かる人が社内にいない会社は、1人目の�
 category: "状況別の採用"
 tags: ["1人目エンジニア", "エンジニア採用", "スタートアップ採用"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "最初の技術者"
 related: ["sit-first-midcareer", "sit-seed", "sit-first-sales", "sit-series-ab"]
 sources:

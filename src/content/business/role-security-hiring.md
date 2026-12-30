@@ -4,7 +4,7 @@ description: "最初のセキュリティ担当は、この1年に社内へ届�
 category: "職種別の採用"
 tags: ["セキュリティエンジニア採用", "情報セキュリティ", "人材紹介"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "届いた宿題"
 related: ["role-security-market", "role-security-interview", "role-security-jd", "role-security-salary", "role-security-onboarding"]
 sources:

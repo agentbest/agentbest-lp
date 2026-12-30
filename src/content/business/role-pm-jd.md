@@ -4,7 +4,7 @@ description: "PMの求人票の「進捗管理」は、誰と何を合意し、�
 category: "職種別の採用"
 tags: ["PM採用", "求人票", "プロジェクトマネージャー"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "管理を動詞に"
 related: ["role-pm-hiring", "role-pm-market", "role-pm-interview", "role-pm-salary"]
 sources:

@@ -4,7 +4,7 @@ description: "両OSを書けることは、入社後の仕事で使う場合に�
 category: "職種別の採用"
 tags: ["モバイルアプリエンジニア採用", "年収", "等級"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "両OSは上乗せ？"
 related: ["role-mobile-engineer-hiring", "role-mobile-engineer-interview", "role-mobile-engineer-market", "role-mobile-engineer-onboarding"]
 sources:

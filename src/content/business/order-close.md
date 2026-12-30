@@ -4,7 +4,7 @@ description: "募集を止めると決めた日に、依頼中の全社へ、新
 category: "求人の依頼"
 tags: ["人材紹介", "求人管理", "候補者対応"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "求人を閉じる連絡"
 related: ["order-update", "order-how-to", "order-multiple-roles", "order-checklist"]
 sources:

@@ -4,7 +4,7 @@ description: "会社を買った後は、まず両社の募集を続ける・相
 category: "状況別の採用"
 tags: ["M&A", "組織づくり", "統合", "中途採用"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "募集を三つに分ける"
 related: ["sit-turnover-replacement", "sit-consulting-alumni", "sit-new-business", "sit-boomerang"]
 sources:

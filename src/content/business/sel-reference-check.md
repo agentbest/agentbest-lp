@@ -4,7 +4,7 @@ description: "リファレンスチェックは、本人の同意を得て、本
 category: "選考・内定"
 tags: ["リファレンスチェック", "選考", "個人情報", "同意"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "同意を取る照会の手順"
 related: ["sel-background-check", "sel-ng-questions", "sel-interview-questions", "sel-offer-design", "sel-document-screening"]
 sources:

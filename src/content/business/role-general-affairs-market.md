@@ -4,7 +4,7 @@ description: "一般事務の有効求人倍率0.29倍は総務だけの数字�
 category: "職種別の採用"
 tags: ["総務採用", "採用市場", "管理部門の採用"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "0.29倍の裏側"
 related: ["role-general-affairs-hiring", "role-general-affairs-jd", "role-general-affairs-salary", "role-general-affairs-interview"]
 sources:

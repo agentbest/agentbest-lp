@@ -4,7 +4,7 @@ description: "無料のハローワークは地域で働く人や経験を問わ
 category: "採用手法の比較"
 tags: ["ハローワーク", "人材紹介", "求人票"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "無料窓口と紹介"
 related: ["cmp-when-ad", "cmp-temp-staff", "cmp-shokai-yotei", "cmp-when-scout"]
 sources:

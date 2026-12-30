@@ -4,7 +4,7 @@ description: "総務の採用は、日々の運営・場所と物・会議体と
 category: "職種別の採用"
 tags: ["総務採用", "人材紹介", "管理部門の採用"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "主の型を1つ"
 related: ["role-general-affairs-market", "role-general-affairs-interview", "role-general-affairs-jd", "role-general-affairs-salary", "role-general-affairs-onboarding"]
 sources:

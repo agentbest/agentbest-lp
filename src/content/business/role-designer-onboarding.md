@@ -4,7 +4,7 @@ description: "プロダクトデザイナーが依頼を描くだけの係にな
 category: "職種別の採用"
 tags: ["プロダクトデザイナー", "オンボーディング", "受け入れ"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "依頼の窓口"
 related: ["role-designer-hiring", "role-designer-interview", "role-designer-jd", "role-designer-salary"]
 sources:

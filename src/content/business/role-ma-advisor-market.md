@@ -4,7 +4,7 @@ description: "M&Aアドバイザーは、進行中の案件と賞与の支払日
 category: "職種別の採用"
 tags: ["M&Aアドバイザー", "採用市場", "中途採用"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "動ける時期"
 related: ["role-ma-advisor-hiring", "role-ma-advisor-salary", "role-ma-advisor-jd", "role-ma-advisor-interview"]
 sources:

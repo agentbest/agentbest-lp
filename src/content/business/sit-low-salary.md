@@ -4,7 +4,7 @@ description: "提示できる年収が低い会社は、相手・仕事・条件
 category: "状況別の採用"
 tags: ["年収", "中途採用", "条件提示"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "差を分けて考える"
 related: ["sit-sme", "sit-unknown-company", "sit-career-change", "sit-young-potential"]
 sources:

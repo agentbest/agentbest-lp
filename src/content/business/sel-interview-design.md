@@ -4,7 +4,7 @@ description: "中途採用の面接の回数は、採否を決める材料がど
 category: "選考・内定"
 tags: ["面接", "選考設計", "中途採用"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "面接の回数と役割"
 related: ["sel-interviewer", "sel-interview-questions", "sel-structured-interview", "sel-final-interview", "sel-hiring-decision"]
 sources:

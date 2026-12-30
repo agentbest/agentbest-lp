@@ -4,7 +4,7 @@ description: "IR担当の採用は、決算資料を作る人か、投資家の�
 category: "職種別の採用"
 tags: ["IR採用", "投資家対応", "人材紹介"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "作る人かつなぐ人"
 related: ["role-ir-jd", "role-ir-interview", "role-ir-market", "role-ir-salary", "role-ir-onboarding"]
 sources:

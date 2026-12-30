@@ -4,7 +4,7 @@ description: "新規事業の立ち上げメンバーは人数からではなく
 category: "状況別の採用"
 tags: ["新規事業", "立ち上げメンバー", "チームづくり"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "次に確かめること"
 related: ["sit-consulting-alumni", "sit-big-company-talent", "sit-ai-talent", "sit-ma-pmi"]
 sources:

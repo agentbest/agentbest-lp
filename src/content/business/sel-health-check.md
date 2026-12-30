@@ -4,7 +4,7 @@ description: "健康診断は採否を決める材料にせず、内定後に雇
 category: "選考・内定"
 tags: ["健康診断", "入社書類", "内定", "個人情報"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "入社前の健診と書類"
 related: ["sel-labor-conditions", "sel-ng-questions", "sel-pre-onboarding", "sel-join-date", "sel-background-check"]
 sources:

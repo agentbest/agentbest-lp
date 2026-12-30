@@ -4,7 +4,7 @@ description: "CTOとVPoEは任せる仕事が違います。募集の前に、�
 category: "職種別の採用"
 tags: ["CTO採用", "VPoE", "人材紹介"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "技術か組織か"
 related: ["role-cto-jd", "role-cto-interview", "role-cto-market", "role-cto-salary", "role-cto-onboarding"]
 sources:

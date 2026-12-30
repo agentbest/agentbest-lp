@@ -4,7 +4,7 @@ description: "性別、国籍、障害などの属性は、原則として求人
 category: "求人の依頼"
 tags: ["求人票", "性別", "国籍", "間接差別"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "書けない条件"
 related: ["order-age", "order-job-description", "order-must-want", "order-examples-bad", "order-checklist"]
 sources:

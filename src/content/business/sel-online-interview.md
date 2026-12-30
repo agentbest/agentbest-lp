@@ -4,7 +4,7 @@ description: "オンライン面接では、通信や映像の具合を人の評
 category: "選考・内定"
 tags: ["オンライン面接", "面接", "候補者対応"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "画面越し面接の注意"
 related: ["sel-interview-design", "sel-interviewer", "sel-unconscious-bias", "sel-feedback-speed", "sel-casual-meeting"]
 sources:

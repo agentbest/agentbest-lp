@@ -4,7 +4,7 @@ description: "戦略コンサルタントの採用では、求人の「戦略」
 category: "職種別の採用"
 tags: ["戦略コンサルタント採用", "採用市場", "中途採用"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "戦略の中身"
 related: ["role-strategy-consultant-hiring", "role-strategy-consultant-jd", "role-strategy-consultant-salary", "role-strategy-consultant-interview"]
 sources:

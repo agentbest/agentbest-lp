@@ -4,7 +4,7 @@ description: "内部監査の面接は、指摘した件数の多さではなく
 category: "職種別の採用"
 tags: ["内部監査", "面接", "職務経歴書"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "件数より改善"
 related: ["role-internal-audit-hiring", "role-internal-audit-jd", "role-internal-audit-market", "role-internal-audit-onboarding"]
 sources:

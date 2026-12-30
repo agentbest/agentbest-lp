@@ -5,7 +5,7 @@ category: "状況別の採用"
 tags: ["AI人材", "生成AI", "中途採用"]
 pubDate: 2026-12-12
 related: ["sit-dx", "sit-new-business", "sit-remote-hiring", "sit-foreign-talent"]
-updated: 2026-12-30
+updated: 2026-12-31
 short: "AI人材の採用"
 sources:
   - name: "DX動向2026（情報処理推進機構）"

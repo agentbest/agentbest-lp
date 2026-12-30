@@ -4,7 +4,7 @@ description: "IRの求人票は、説明会で話す人と支える人を冒頭�
 category: "職種別の採用"
 tags: ["IR採用", "求人票", "決算説明会"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "話す人と支える人"
 related: ["role-ir-hiring", "role-ir-interview", "role-ir-market", "role-ir-salary"]
 sources:

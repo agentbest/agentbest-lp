@@ -4,7 +4,7 @@ description: "クラウドアーキテクトに会社を選んでもらうには
 category: "職種別の採用"
 tags: ["クラウドアーキテクト採用", "採用市場", "候補者の動機"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "案が形になるか"
 related: ["role-cloud-architect-hiring", "role-cloud-architect-jd", "role-cloud-architect-interview", "role-cloud-architect-salary"]
 sources:

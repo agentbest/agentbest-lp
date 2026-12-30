@@ -4,7 +4,7 @@ description: "QAエンジニアの求人票には、いまの確認の状態と�
 category: "職種別の採用"
 tags: ["QAエンジニア採用", "求人票", "業務内容"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "今の確認方法"
 related: ["role-qa-hiring", "role-qa-market", "role-qa-interview", "role-qa-salary"]
 sources:

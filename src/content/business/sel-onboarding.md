@@ -4,7 +4,7 @@ description: "中途入社者には、期待、人、経緯、言葉という社
 category: "選考・内定"
 tags: ["オンボーディング", "中途採用", "受け入れ"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "入社後90日の計画"
 related: ["sel-pre-onboarding", "sel-early-turnover", "sel-join-date", "sel-interview-design"]
 sources:

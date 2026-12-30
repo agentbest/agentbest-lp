@@ -4,7 +4,7 @@ description: "令和7年度の実績では、手数料率の平均はソフト�
 category: "手数料・契約"
 tags: ["手数料", "相場", "理論年収", "採用費"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "手数料率の見方"
 related: ["fee-structure", "fee-theoretical-salary", "fee-negotiation", "fee-budget", "fee-fixed-vs-rate"]
 sources:

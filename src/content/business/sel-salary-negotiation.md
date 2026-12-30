@@ -4,7 +4,7 @@ description: "年収の上乗せに応じてよいのは、同じ等級の社員
 category: "選考・内定"
 tags: ["年収交渉", "内定", "条件提示"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "年収交渉の返し方"
 related: ["sel-offer-design", "sel-offer-meeting", "sel-competing-offers", "order-salary-range"]
 sources:

@@ -4,7 +4,7 @@ description: "データエンジニアの面接では「同じ処理を2回動�
 category: "職種別の採用"
 tags: ["データエンジニア採用", "面接", "職務経歴書"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "2回動かすと"
 related: ["role-data-engineer-hiring", "role-data-engineer-jd", "role-data-engineer-salary", "role-data-engineer-onboarding"]
 sources:

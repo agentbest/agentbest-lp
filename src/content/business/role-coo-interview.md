@@ -4,7 +4,7 @@ description: "COO・事業責任者の面接では、実績の大きさより、
 category: "職種別の採用"
 tags: ["COO", "事業責任者", "面接"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "何を諦めたか"
 related: ["role-coo-hiring", "role-coo-jd", "role-coo-market", "role-coo-onboarding", "sel-hiring-decision"]
 sources:

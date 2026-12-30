@@ -4,7 +4,7 @@ description: "会計事務の有効求人倍率0.53倍は、入力から決算�
 category: "職種別の採用"
 tags: ["経理採用", "採用市場", "有効求人倍率"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "決算から逆算"
 related: ["role-accounting-hiring", "role-accounting-jd", "role-accounting-salary", "role-accounting-interview"]
 sources:

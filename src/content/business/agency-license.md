@@ -4,7 +4,7 @@ description: "有料の人材紹介には厚生労働大臣の許可が必要で
 category: "人材紹介の基本"
 tags: ["有料職業紹介", "許可", "人材紹介会社の選び方"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "紹介の許可を確認"
 related: ["agency-check-before-contract", "what-is-recruiting-agency", "agency-first-time", "agency-glossary", "agency-types"]
 sources:

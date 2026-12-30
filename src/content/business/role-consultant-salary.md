@@ -4,7 +4,7 @@ description: "コンサルタントの年収は、ファームなら顧客に出
 category: "職種別の採用"
 tags: ["コンサルタント採用", "年収", "オファー"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "役割か等級か"
 related: ["role-consultant-hiring", "role-consultant-market", "role-consultant-jd", "role-consultant-onboarding"]
 sources:

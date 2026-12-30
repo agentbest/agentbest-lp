@@ -4,7 +4,7 @@ description: "法務の求人票は「法務全般」をやめ、契約審査の
 category: "職種別の採用"
 tags: ["法務採用", "求人票", "企業法務"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "割合と立場"
 related: ["role-legal-hiring", "role-legal-interview", "role-legal-salary", "role-legal-market"]
 sources:

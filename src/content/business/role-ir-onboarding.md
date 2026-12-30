@@ -4,7 +4,7 @@ description: "IR担当の受け入れは、入社した月が決算のどこに�
 category: "職種別の採用"
 tags: ["IR採用", "オンボーディング", "決算説明会"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "決算と入社月"
 related: ["role-ir-interview", "role-ir-hiring", "role-ir-jd", "role-ir-salary"]
 sources:

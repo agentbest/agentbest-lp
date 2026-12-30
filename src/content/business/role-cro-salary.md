@@ -4,7 +4,7 @@ description: "営業責任者の年収は、エースより少し高い額では
 category: "職種別の採用"
 tags: ["CRO", "営業責任者", "年収"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "エースとの逆転"
 related: ["role-cro-hiring", "role-cro-jd", "role-cro-market", "role-cro-onboarding", "fee-theoretical-salary"]
 sources:

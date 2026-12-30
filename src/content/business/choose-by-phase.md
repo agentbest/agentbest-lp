@@ -4,7 +4,7 @@ description: "紹介会社の依頼先は、社員数より、いま補っても
 category: "エージェントの選び方"
 tags: ["人材紹介", "採用戦略", "成長企業"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "段階別の依頼先"
 related: ["choose-agency", "choose-specialist", "choose-big-vs-small", "relation-review", "relation-onboarding-agency"]
 sources:

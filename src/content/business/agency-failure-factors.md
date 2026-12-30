@@ -4,7 +4,7 @@ description: "人材紹介で採用が決まらないときは、推薦・書類
 category: "人材紹介の基本"
 tags: ["人材紹介", "採用課題", "選考辞退"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "決まらない原因"
 related: ["agency-success-factors", "agency-internal-setup", "agency-fit-cases", "agency-timeline", "agency-how-many"]
 sources:

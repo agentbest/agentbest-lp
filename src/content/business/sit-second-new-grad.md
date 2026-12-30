@@ -4,7 +4,7 @@ description: "第二新卒の採用は、在籍の短さだけで判断せず、
 category: "状況別の採用"
 tags: ["第二新卒", "中途採用", "早期離職"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "第二新卒の採り方"
 related: ["sit-young-potential", "sit-career-change", "sit-mass", "sit-unknown-company"]
 sources:

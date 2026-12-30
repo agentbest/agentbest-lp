@@ -4,7 +4,7 @@ description: "会えば関心を持ってもらえるのに会えていない会
 category: "採用手法の比較"
 tags: ["スカウト", "採用手法", "人材紹介"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "スカウト向き"
 related: ["cmp-when-ad", "cmp-headhunting", "cmp-alumni-network", "cmp-hellowork"]
 sources:

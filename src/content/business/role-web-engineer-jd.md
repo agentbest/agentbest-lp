@@ -4,7 +4,7 @@ description: "Webエンジニアの求人票は、技術名を増やすより「
 category: "職種別の採用"
 tags: ["Webエンジニア採用", "求人票", "技術環境"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "技術名の先"
 related: ["role-web-engineer-hiring", "role-web-engineer-interview", "role-web-engineer-market", "role-web-engineer-salary"]
 sources:

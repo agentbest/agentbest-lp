@@ -4,7 +4,7 @@ description: "年収がそろう複数名の採用は定額制、年収の幅が
 category: "手数料・契約"
 tags: ["人材紹介", "手数料", "定額制", "料率制"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "定額制と料率制"
 related: ["fee-structure", "fee-theoretical-salary", "fee-retainer", "fee-cost-compare", "fee-negotiation"]
 sources:

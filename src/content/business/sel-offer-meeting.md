@@ -4,7 +4,7 @@ description: "オファー面談で話すのは、最初に任せる仕事、条
 category: "選考・内定"
 tags: ["オファー面談", "内定", "条件提示"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "オファー面談の中身"
 related: ["sel-offer-design", "sel-salary-negotiation", "sel-attract", "sel-offer-decline"]
 sources:

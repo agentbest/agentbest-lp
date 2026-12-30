@@ -4,7 +4,7 @@ description: "初めて人材紹介を使う企業は、任せる仕事、年収
 category: "人材紹介の基本"
 tags: ["人材紹介", "採用準備", "求人票"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "最初に決めること"
 related: ["agency-internal-setup", "agency-check-before-contract", "how-agency-works", "agency-how-many"]
 sources:

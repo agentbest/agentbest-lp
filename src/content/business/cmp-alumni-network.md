@@ -4,7 +4,7 @@ description: "元社員や知人の紹介は仕事ぶりがわかる反面、届
 category: "採用手法の比較"
 tags: ["知人紹介", "アルムナイ", "人材紹介"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "知人紹介との併用"
 related: ["cmp-headhunting", "cmp-when-scout", "cmp-hellowork", "cmp-when-ad"]
 sources:

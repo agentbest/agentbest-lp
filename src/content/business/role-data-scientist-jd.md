@@ -4,7 +4,7 @@ description: "データサイエンティストの求人票は、手法や言語
 category: "職種別の採用"
 tags: ["データサイエンティスト採用", "求人票", "必須条件"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "問いとデータ"
 related: ["role-data-scientist-hiring", "role-data-scientist-market", "role-data-scientist-interview", "role-data-scientist-onboarding"]
 sources:

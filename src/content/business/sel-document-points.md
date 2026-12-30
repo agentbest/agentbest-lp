@@ -4,7 +4,7 @@ description: "職務経歴書は、社名や年数ではなく、任されてい
 category: "選考・内定"
 tags: ["職務経歴書", "書類選考", "中途採用"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "経歴書の見方"
 related: ["sel-document-screening", "sel-interview-questions", "sel-unconscious-bias", "sel-interview-design"]
 sources:

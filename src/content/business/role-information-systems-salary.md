@@ -4,7 +4,7 @@ description: "社内SEの賃金表は、所属ではなく任せる決定の重�
 category: "職種別の採用"
 tags: ["社内SE採用", "情報システム", "年収"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "どの賃金表か"
 related: ["role-information-systems-hiring", "role-information-systems-market", "role-information-systems-interview", "role-information-systems-jd"]
 sources:

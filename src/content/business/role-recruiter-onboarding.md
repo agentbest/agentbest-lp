@@ -4,7 +4,7 @@ description: "新任の採用担当には、会社を話すための材料を先
 category: "職種別の採用"
 tags: ["採用担当の採用", "オンボーディング", "引き継ぎ"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "1件目の求人"
 related: ["role-recruiter-hiring", "role-recruiter-interview", "role-recruiter-jd", "role-recruiter-market"]
 sources:

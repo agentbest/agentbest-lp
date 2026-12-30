@@ -4,7 +4,7 @@ description: "AIエンジニアの面接では、見事なデモより誤った�
 category: "職種別の採用"
 tags: ["AIエンジニア採用", "面接", "職務経歴書"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "誤答を仕分ける"
 related: ["role-ai-engineer-hiring", "role-ai-engineer-jd", "role-ai-engineer-salary", "role-ai-engineer-onboarding"]
 sources:

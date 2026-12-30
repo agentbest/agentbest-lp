@@ -4,7 +4,7 @@ description: "推薦が集まらない求人票は、写し、要望の足し算
 category: "求人の依頼"
 tags: ["求人票", "人材紹介", "採用要件"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "集まらない求人票"
 related: ["order-revise", "order-must-want", "order-persona", "order-examples-good", "order-weak-points"]
 sources:

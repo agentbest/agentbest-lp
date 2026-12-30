@@ -4,7 +4,7 @@ description: "役員や部長を外から迎えるとき、求人票より先に
 category: "状況別の採用"
 tags: ["役員採用", "管理職採用", "経営幹部"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "幹部を迎える"
 related: ["sit-sme", "sit-regional", "sit-urgent", "sit-career-change"]
 sources:

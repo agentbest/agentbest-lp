@@ -4,7 +4,7 @@ description: "社長が採用を担う会社は、社長が語ることと決め
 category: "人材紹介の基本"
 tags: ["人材紹介", "社長採用", "スタートアップ"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "社長採用の回し方"
 related: ["agency-startup", "agency-small-company", "agency-hr-alone", "agency-first-time"]
 sources:

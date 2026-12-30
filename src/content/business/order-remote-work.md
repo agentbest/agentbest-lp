@@ -4,7 +4,7 @@ description: "求人票の「リモート可」は、週1日にも毎日にも�
 category: "求人の依頼"
 tags: ["求人票", "リモートワーク", "働き方"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "出社条件の書き方"
 related: ["order-job-description", "order-weak-points", "order-benefits", "order-team-info"]
 sources:

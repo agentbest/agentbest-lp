@@ -4,7 +4,7 @@ description: "人材紹介の期間は一律の日数では決まりません。
 category: "人材紹介の基本"
 tags: ["人材紹介", "採用期間", "選考スピード"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "紹介の期間と短縮"
 related: ["how-agency-works", "agency-internal-setup", "agency-first-time", "agency-how-many"]
 sources:

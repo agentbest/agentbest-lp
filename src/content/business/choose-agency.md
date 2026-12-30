@@ -4,7 +4,7 @@ description: "人材紹介会社は、得意な領域、候補者との接点、
 category: "エージェントの選び方"
 tags: ["人材紹介会社", "選び方", "採用担当"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "会社選び7点"
 related: ["choose-questions", "choose-specialist", "choose-big-vs-small", "choose-red-flags", "choose-by-role"]
 sources:

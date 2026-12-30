@@ -5,7 +5,7 @@ category: "状況別の採用"
 tags: ["アルムナイ採用", "再入社", "中途採用"]
 pubDate: 2026-12-12
 related: ["sit-turnover-replacement", "sit-big-company-talent", "sit-remote-hiring", "sit-new-business"]
-updated: 2026-12-30
+updated: 2026-12-31
 short: "出戻りの採用"
 sources:
   - name: "労働基準法（e-Gov法令検索）"

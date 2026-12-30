@@ -4,7 +4,7 @@ description: "職業安定法は紹介会社だけでなく採用する企業に
 category: "人材紹介の基本"
 tags: ["職業安定法", "労働条件の明示", "個人情報", "人材紹介"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "企業に関わる職安法"
 related: ["what-is-recruiting-agency", "how-agency-works", "agency-check-before-contract", "agency-myths", "agency-glossary"]
 sources:

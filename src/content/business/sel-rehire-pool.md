@@ -4,7 +4,7 @@ description: "見送りや辞退で終わった候補者は、理由が変われ
 category: "選考・内定"
 tags: ["タレントプール", "候補者管理", "中途採用"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "見送り後のつながり"
 related: ["sel-rejection-manners", "sel-casual-meeting", "sel-hiring-decision", "sel-offer-decline"]
 sources:

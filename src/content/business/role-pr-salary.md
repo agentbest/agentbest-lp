@@ -4,7 +4,7 @@ description: "広報の年収は掲載記事の広告費換算ではなく、会
 category: "職種別の採用"
 tags: ["広報採用", "年収", "PR"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "広告換算しない"
 related: ["role-pr-hiring", "role-pr-jd", "role-pr-interview", "role-pr-market", "role-pr-onboarding"]
 sources:

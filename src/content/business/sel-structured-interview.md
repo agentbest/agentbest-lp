@@ -4,7 +4,7 @@ description: "構造化面接は、質問・掘り下げ方・採点の目安を
 category: "選考・内定"
 tags: ["構造化面接", "面接", "評価基準"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "構造化面接の始め方"
 related: ["sel-interview-questions", "sel-interview-design", "sel-unconscious-bias", "sel-interview-training"]
 sources:

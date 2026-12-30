@@ -4,7 +4,7 @@ description: "特化型エージェントが向くのは、同じ職種名でも
 category: "エージェントの選び方"
 tags: ["特化型エージェント", "専門職採用", "選び方"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "特化型を選ぶ基準"
 related: ["choose-agency", "choose-by-role", "choose-big-vs-small", "choose-questions"]
 sources:

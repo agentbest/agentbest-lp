@@ -4,7 +4,7 @@ description: "事業開発の候補者は、事業が社長の何番目の関心
 category: "職種別の採用"
 tags: ["事業開発採用", "BizDev", "採用市場"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "社長の本気度"
 related: ["role-bizdev-hiring", "role-bizdev-jd", "role-bizdev-interview", "role-bizdev-salary"]
 sources:

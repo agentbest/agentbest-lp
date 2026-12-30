@@ -4,7 +4,7 @@ description: "成功報酬は、いつ発生し、何に掛けて、いくらに
 category: "手数料・契約"
 tags: ["人材紹介", "手数料", "成功報酬"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "成功報酬の仕組み"
 related: ["fee-theoretical-salary", "fee-fixed-vs-rate", "fee-refund", "fee-invoice", "contract-basics"]
 sources:

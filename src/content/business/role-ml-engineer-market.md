@@ -4,7 +4,7 @@ description: "機械学習エンジニアの採用では、AIへの投資が続�
 category: "職種別の採用"
 tags: ["機械学習エンジニア採用", "採用市場", "中途採用"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "世に出るのか"
 related: ["role-ml-engineer-hiring", "role-ml-engineer-jd", "role-ml-engineer-salary", "role-ml-engineer-interview"]
 sources:

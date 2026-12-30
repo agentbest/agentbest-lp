@@ -4,7 +4,7 @@ description: "代理店が12社あっても売るのが2社なら、採用の前
 category: "職種別の採用"
 tags: ["パートナーセールス", "代理店営業", "人材紹介"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "売るのは何社"
 related: ["role-partner-sales-jd", "role-partner-sales-interview", "role-partner-sales-market", "role-partner-sales-salary", "role-partner-sales-onboarding"]
 sources:

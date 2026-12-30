@@ -4,7 +4,7 @@ description: "急ぎの中途採用は「至急」ではなく、期限の理由
 category: "求人の依頼"
 tags: ["人材紹介", "選考スピード", "採用計画"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "急ぎの依頼の型"
 related: ["order-replacement", "order-how-to", "order-must-want", "order-multiple-roles"]
 sources:

@@ -4,7 +4,7 @@ description: "中途採用の内定は、最終面接の前に決裁の幅と条
 category: "選考・内定"
 tags: ["内定", "条件提示", "オファー面談"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "内定の出し方"
 related: ["sel-offer-meeting", "sel-salary-negotiation", "sel-acceptance-deadline", "sel-final-interview"]
 sources:

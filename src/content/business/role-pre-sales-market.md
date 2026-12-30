@@ -4,7 +4,7 @@ description: "候補者に製品を触らせてと言われたら、選考の途
 category: "職種別の採用"
 tags: ["プリセールス採用", "セールスエンジニア", "採用市場"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "先に触らせる"
 related: ["role-pre-sales-hiring", "role-pre-sales-jd", "role-pre-sales-salary", "role-pre-sales-interview"]
 sources:

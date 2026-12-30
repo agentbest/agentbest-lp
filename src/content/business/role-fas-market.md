@@ -4,7 +4,7 @@ description: "FASの候補者には、幅の広さより「入社後に担当す
 category: "職種別の採用"
 tags: ["FAS", "財務アドバイザリー", "採用市場", "公認会計士"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "次の1件"
 related: ["role-fas-hiring", "role-fas-salary", "role-fas-jd", "role-fas-interview"]
 sources:

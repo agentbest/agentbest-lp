@@ -4,7 +4,7 @@ description: "フロントエンドエンジニアの採用は、画面への不
 category: "職種別の採用"
 tags: ["フロントエンド採用", "UI開発", "人材紹介"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "画面の不満"
 related: ["role-frontend-jd", "role-frontend-interview", "role-frontend-market", "role-frontend-salary", "role-frontend-onboarding"]
 sources:

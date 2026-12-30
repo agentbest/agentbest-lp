@@ -4,7 +4,7 @@ description: "データサイエンティストは、分析で誰のどの判断
 category: "職種別の採用"
 tags: ["データサイエンティスト採用", "人材紹介", "データ分析"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "変えたい判断"
 related: ["role-data-scientist-jd", "role-data-scientist-interview", "role-data-scientist-market", "role-data-scientist-salary", "role-data-scientist-onboarding"]
 sources:

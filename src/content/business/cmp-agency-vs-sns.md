@@ -4,7 +4,7 @@ description: "期限のある募集は人材紹介に任せ、SNSは募集の前
 category: "採用手法の比較"
 tags: ["SNS採用", "採用広報", "人材紹介"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "SNSと紹介"
 related: ["cmp-agency-vs-own-site", "cmp-agency-vs-referral", "cmp-mix", "cmp-cost-time"]
 sources:

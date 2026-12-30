@@ -4,7 +4,7 @@ description: "EMの採用は、開発責任者が抱える仕事のどれを手�
 category: "職種別の採用"
 tags: ["EM採用", "エンジニアリングマネージャー", "人材紹介"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "手放す仕事"
 related: ["role-em-jd", "role-em-interview", "role-em-market", "role-em-salary", "role-em-onboarding"]
 sources:

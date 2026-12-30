@@ -4,7 +4,7 @@ description: "外国籍の方の採用は、国籍ではなく任せる仕事の
 category: "状況別の採用"
 tags: ["外国籍採用", "日本語力", "在留資格", "受け入れ"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "場面で決める日本語"
 related: ["sit-remote-hiring", "sit-dx", "sit-ai-talent", "sit-big-company-talent"]
 sources:

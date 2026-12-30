@@ -4,7 +4,7 @@ description: "プロダクトマーケターの求人票には、製品の言葉
 category: "職種別の採用"
 tags: ["プロダクトマーケター採用", "求人票", "PMM"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "権限を3つに"
 related: ["role-product-marketing-hiring", "role-product-marketing-market", "role-product-marketing-interview", "role-product-marketing-onboarding"]
 sources:

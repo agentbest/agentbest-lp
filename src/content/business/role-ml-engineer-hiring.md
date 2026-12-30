@@ -4,7 +4,7 @@ description: "機械学習エンジニアは、予測や生成AIの機能を製�
 category: "職種別の採用"
 tags: ["機械学習エンジニア採用", "人材紹介", "生成AI"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "受け渡しの線"
 related: ["role-ml-engineer-jd", "role-ml-engineer-interview", "role-ml-engineer-market", "role-ml-engineer-salary", "role-ml-engineer-onboarding"]
 sources:

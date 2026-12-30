@@ -4,7 +4,7 @@ description: "プロダクトマーケターを迎えたら、資料作りの前
 category: "職種別の採用"
 tags: ["プロダクトマーケター採用", "オンボーディング", "PMM"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "まず聞く仕事"
 related: ["role-product-marketing-hiring", "role-product-marketing-jd", "role-product-marketing-interview", "role-product-marketing-salary"]
 sources:

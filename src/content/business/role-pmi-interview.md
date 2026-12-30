@@ -4,7 +4,7 @@ description: "PMI担当の面接では、何をそろえ、何を残し、何を
 category: "職種別の採用"
 tags: ["PMI", "面接", "見極め"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "残したもの"
 related: ["role-pmi-hiring", "role-pmi-jd", "role-pmi-onboarding", "role-pmi-market"]
 sources:

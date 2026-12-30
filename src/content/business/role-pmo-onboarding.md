@@ -4,7 +4,7 @@ description: "PMOの受け入れは、最初に会議か報告を1つ減らし�
 category: "職種別の採用"
 tags: ["PMO採用", "オンボーディング", "受け入れ"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "増やす前に減らす"
 related: ["role-pmo-hiring", "role-pmo-jd", "role-pmo-interview", "role-pmo-salary"]
 sources:

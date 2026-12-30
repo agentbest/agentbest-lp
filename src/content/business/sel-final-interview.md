@@ -4,7 +4,7 @@ description: "最終面接で社長・役員が見るのは、会社の方向と
 category: "選考・内定"
 tags: ["最終面接", "役員面接", "中途採用"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "社長面接で見る点"
 related: ["sel-interview-design", "sel-hiring-decision", "sel-attract", "sel-offer-design"]
 sources:

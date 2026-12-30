@@ -4,7 +4,7 @@ description: "外から来たEMには初日から部下がいます。入社日�
 category: "職種別の採用"
 tags: ["EM採用", "オンボーディング", "エンジニアリングマネージャー"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "評価者の交代日"
 related: ["role-em-hiring", "role-em-interview", "role-em-jd", "role-em-market", "role-em-salary"]
 sources:

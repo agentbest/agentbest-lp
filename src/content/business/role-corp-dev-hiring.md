@@ -4,7 +4,7 @@ description: "M&A担当を採る前に、直近の案件がどこで止まった
 category: "職種別の採用"
 tags: ["コーポレートデベロップメント", "M&A", "人材紹介"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "探すか進めるか"
 related: ["role-corp-dev-jd", "role-corp-dev-interview", "role-corp-dev-market", "role-corp-dev-salary", "role-corp-dev-onboarding"]
 sources:

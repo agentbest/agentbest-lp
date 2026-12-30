@@ -4,7 +4,7 @@ description: "データサイエンティストの面接では、手法の知識
 category: "職種別の採用"
 tags: ["データサイエンティスト採用", "面接", "職務経歴書"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "誤りに気づく力"
 related: ["role-data-scientist-hiring", "role-data-scientist-jd", "role-data-scientist-salary", "role-data-scientist-onboarding"]
 sources:

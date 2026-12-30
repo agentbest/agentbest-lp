@@ -4,7 +4,7 @@ description: "人材紹介の手数料は、支払った日ではなく、支払
 category: "手数料・契約"
 tags: ["手数料", "会計処理", "消費税", "インボイス"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "会計処理と時期"
 related: ["fee-invoice", "fee-refund", "fee-structure", "fee-budget", "contract-basics"]
 sources:

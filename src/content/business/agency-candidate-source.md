@@ -4,7 +4,7 @@ description: "人材紹介会社の候補者は、登録、スカウト、知人
 category: "人材紹介の基本"
 tags: ["人材紹介", "候補者", "母集団"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "候補者の集め方"
 related: ["agency-candidate-view", "agency-types", "agency-vs-headhunter", "agency-ca-ra"]
 sources:

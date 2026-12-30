@@ -4,7 +4,7 @@ description: "紹介会社への依頼と自社スカウトは、契約で制限
 category: "エージェントの選び方"
 tags: ["人材紹介", "スカウト", "ダイレクトリクルーティング"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "スカウトとの併用"
 related: ["relation-many-agencies", "relation-ng-behaviors", "relation-information", "relation-exclusive-deal"]
 sources:

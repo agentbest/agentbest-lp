@@ -4,7 +4,7 @@ description: "機械学習エンジニアの求人票は、予測が呼ばれる
 category: "職種別の採用"
 tags: ["機械学習エンジニア採用", "求人票", "必須条件"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "予測の出番表"
 related: ["role-ml-engineer-hiring", "role-ml-engineer-market", "role-ml-engineer-interview", "role-ml-engineer-onboarding"]
 sources:

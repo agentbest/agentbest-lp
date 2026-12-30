@@ -4,7 +4,7 @@ description: "入社時のSAPの権限は、本番は照会を中心にし、登
 category: "職種別の採用"
 tags: ["SAPコンサルタント採用", "オンボーディング", "受け入れ"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "権限の申請"
 related: ["role-sap-consultant-hiring", "role-sap-consultant-interview", "role-sap-consultant-jd", "role-sap-consultant-salary", "sel-onboarding"]
 sources:

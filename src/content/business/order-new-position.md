@@ -4,7 +4,7 @@ description: "前例のないポジションは、職種名より先に、その
 category: "求人の依頼"
 tags: ["新規ポジション", "求人票", "採用計画"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "新ポジの採用"
 related: ["order-persona", "order-hearing", "order-salary-range", "order-replacement"]
 sources:

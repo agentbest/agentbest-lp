@@ -4,7 +4,7 @@ description: "経営企画の受け入れは、新しい戦略を急がせず、
 category: "職種別の採用"
 tags: ["経営企画", "オンボーディング", "入社後フォロー"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "月次報告から"
 related: ["role-corp-planning-hiring", "role-corp-planning-interview", "role-corp-planning-jd", "role-corp-planning-market", "role-corp-planning-salary"]
 sources:

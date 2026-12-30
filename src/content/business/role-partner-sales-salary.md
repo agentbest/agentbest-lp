@@ -4,7 +4,7 @@ description: "代理店経由の契約は、きっかけと本人の働きを分
 category: "職種別の採用"
 tags: ["パートナーセールス", "年収", "インセンティブ"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "誰の成果か"
 related: ["role-partner-sales-hiring", "role-partner-sales-jd", "role-partner-sales-market", "role-partner-sales-onboarding"]
 sources:

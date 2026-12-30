@@ -4,7 +4,7 @@ description: "依頼する社数に相場の正解はなく、自社が書類の
 category: "人材紹介の基本"
 tags: ["人材紹介", "依頼社数", "エージェント管理"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "依頼は何社が適切か"
 related: ["agency-exclusive", "agency-types", "agency-hr-alone", "agency-timeline"]
 sources:

@@ -4,7 +4,7 @@ description: "中途採用の不採用は、段階が進んだ人ほど早く、
 category: "選考・内定"
 tags: ["不採用通知", "候補者対応", "選考"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "不採用の伝え方"
 related: ["sel-rehire-pool", "sel-feedback-speed", "sel-hiring-decision", "sel-document-screening"]
 sources:

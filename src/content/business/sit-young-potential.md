@@ -4,7 +4,7 @@ description: "20代のポテンシャル採用は、年齢を条件にせず、3
 category: "状況別の採用"
 tags: ["ポテンシャル採用", "若手採用", "育成"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "若手の伸び採用"
 related: ["sit-second-new-grad", "sit-career-change", "sit-mass", "sit-low-salary"]
 sources:

@@ -4,7 +4,7 @@ description: "PMの面接は、予定が崩れた案件を1件選び、気づき
 category: "職種別の採用"
 tags: ["PM採用", "面接", "プロジェクトマネージャー"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "崩れた1件"
 related: ["role-pm-hiring", "role-pm-jd", "role-pm-salary", "role-pm-onboarding"]
 sources:

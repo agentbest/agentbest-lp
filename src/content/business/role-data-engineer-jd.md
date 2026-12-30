@@ -4,7 +4,7 @@ description: "データ基盤の「構築・運用」は、どこから、どこ
 category: "職種別の採用"
 tags: ["データエンジニア採用", "求人票", "必須条件"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "どこからどこへ"
 related: ["role-data-engineer-hiring", "role-data-engineer-market", "role-data-engineer-interview", "role-data-engineer-onboarding"]
 sources:

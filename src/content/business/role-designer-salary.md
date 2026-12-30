@@ -4,7 +4,7 @@ description: "プロダクトデザイナーの年収は職種名でなく、直
 category: "職種別の採用"
 tags: ["プロダクトデザイナー採用", "年収", "等級"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "直しの指示役"
 related: ["role-designer-hiring", "role-designer-market", "role-designer-interview", "role-designer-jd"]
 sources:

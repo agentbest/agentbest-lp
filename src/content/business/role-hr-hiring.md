@@ -4,7 +4,7 @@ description: "人事の増員は「人事が足りない」を滞っている仕
 category: "職種別の採用"
 tags: ["人事採用", "人材紹介", "管理部門の採用"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "滞る仕事は何"
 related: ["role-hr-market", "role-hr-interview", "role-hr-jd", "role-hr-salary", "role-hr-onboarding"]
 sources:

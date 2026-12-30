@@ -4,7 +4,7 @@ description: "営業責任者の「売上2倍」は、着任した日と離れ�
 category: "職種別の採用"
 tags: ["CRO", "営業責任者", "面接"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "着任日と離任日"
 related: ["role-cro-hiring", "role-cro-jd", "role-cro-market", "role-cro-onboarding", "sel-final-interview"]
 sources:

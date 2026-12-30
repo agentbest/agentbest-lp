@@ -4,7 +4,7 @@ description: "広報に絞った公的な求人倍率は見当たりません。
 category: "職種別の採用"
 tags: ["広報採用", "採用市場", "PR"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "悪い知らせ"
 related: ["role-pr-hiring", "role-pr-jd", "role-pr-interview", "role-pr-salary", "role-pr-onboarding"]
 sources:

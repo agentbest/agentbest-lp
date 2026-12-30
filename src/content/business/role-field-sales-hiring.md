@@ -4,7 +4,7 @@ description: "フィールドセールスの後任は、人物像より先に担
 category: "職種別の採用"
 tags: ["フィールドセールス", "法人営業", "人材紹介"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "担当表を1枚"
 related: ["role-field-sales-jd", "role-field-sales-interview", "role-field-sales-market", "role-field-sales-salary", "role-field-sales-onboarding"]
 sources:

@@ -4,7 +4,7 @@ description: "SaaS営業の採用では、歩合の上限を上げる前に、�
 category: "職種別の採用"
 tags: ["SaaS営業", "採用市場", "法人営業"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "届く根拠を見せる"
 related: ["role-saas-sales-hiring", "role-saas-sales-salary", "role-saas-sales-jd", "role-saas-sales-interview"]
 sources:

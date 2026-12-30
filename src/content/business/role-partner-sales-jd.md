@@ -4,7 +4,7 @@ description: "パートナーセールスの求人票は、売ってくれる会
 category: "職種別の採用"
 tags: ["パートナーセールス", "求人票", "代理店営業"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "誰を訪ねるか"
 related: ["role-partner-sales-hiring", "role-partner-sales-market", "role-partner-sales-interview", "role-partner-sales-salary"]
 sources:

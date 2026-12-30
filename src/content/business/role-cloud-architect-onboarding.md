@@ -4,7 +4,7 @@ description: "クラウドアーキテクトの受け入れは、分厚い標準
 category: "職種別の採用"
 tags: ["クラウドアーキテクト採用", "オンボーディング", "設計の標準化"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "標準より1件"
 related: ["role-cloud-architect-hiring", "role-cloud-architect-interview", "role-cloud-architect-jd", "role-cloud-architect-salary"]
 sources:

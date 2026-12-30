@@ -4,7 +4,7 @@ description: "手数料の計算式は契約書にあり、金額と日付は内
 category: "手数料・契約"
 tags: ["人材紹介", "労働条件通知書", "内定", "手数料"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "内定書類と手数料"
 related: ["fee-theoretical-salary", "fee-invoice", "fee-structure", "contract-basics"]
 sources:

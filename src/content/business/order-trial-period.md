@@ -4,7 +4,7 @@ description: "求人票の試用期間は、期間、期間中と後の条件の
 category: "求人の依頼"
 tags: ["試用期間", "求人票", "労働条件"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "試用期間の書き方"
 related: ["order-job-description", "order-salary-range", "order-benefits", "order-career-path"]
 sources:

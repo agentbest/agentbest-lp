@@ -4,7 +4,7 @@ description: "民間の有料職業紹介は、長く原則禁止で、1990年�
 category: "人材紹介の基本"
 tags: ["人材紹介", "歴史", "職業安定法"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "紹介の歴史"
 related: ["what-is-recruiting-agency", "how-agency-works", "agency-future-ai", "agency-myths"]
 sources:

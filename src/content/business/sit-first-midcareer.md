@@ -4,7 +4,7 @@ description: "社員を雇ったことのないスタートアップは、仕事
 category: "状況別の採用"
 tags: ["スタートアップ採用", "初めての採用", "中途採用"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "初めての1人"
 related: ["sit-seed", "sit-first-engineer", "sit-first-sales", "sit-first-hr"]
 sources:

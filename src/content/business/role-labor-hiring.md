@@ -4,7 +4,7 @@ description: "給与担当の退職が決まったら、次の支給を守る分
 category: "職種別の採用"
 tags: ["労務採用", "給与計算", "欠員補充"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "次の支給日"
 related: ["role-labor-market", "role-labor-interview", "role-labor-jd", "role-labor-salary", "role-labor-onboarding"]
 sources:

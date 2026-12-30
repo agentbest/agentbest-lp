@@ -4,7 +4,7 @@ description: "人材派遣は派遣会社が雇い主のまま自社が指示を
 category: "採用手法の比較"
 tags: ["人材派遣", "人材紹介", "採用手法"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "派遣と紹介"
 related: ["cmp-shokai-yotei", "cmp-freelance", "cmp-when-ad", "cmp-hellowork"]
 sources:

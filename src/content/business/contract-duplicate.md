@@ -4,7 +4,7 @@ description: "同じ人が2社から推薦されたら、契約の定め、本�
 category: "手数料・契約"
 tags: ["人材紹介", "重複推薦", "選考管理"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "重複推薦の対応"
 related: ["contract-direct-hire", "contract-basics", "contract-term", "fee-structure"]
 sources:

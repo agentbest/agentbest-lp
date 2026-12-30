@@ -4,7 +4,7 @@ description: "インフラ・SRE採用では、当番の人数や呼び出しの
 category: "職種別の採用"
 tags: ["インフラエンジニア採用", "SRE", "採用市場"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "夜間の実際"
 related: ["role-infra-engineer-hiring", "role-infra-engineer-jd", "role-infra-engineer-salary", "role-infra-engineer-interview"]
 sources:

@@ -4,7 +4,7 @@ description: "家族、出身地、愛読書などの質問は、合否に使わ
 category: "選考・内定"
 tags: ["面接", "公正な採用選考", "質問例", "面接官"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "面接の言い換え表"
 related: ["sel-interview-questions", "sel-interviewer", "sel-background-check", "sel-health-check", "sel-online-interview"]
 sources:

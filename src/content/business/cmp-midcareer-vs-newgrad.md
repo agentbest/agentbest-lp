@@ -4,7 +4,7 @@ description: "中途か新卒かは、その仕事をいつ任せたいかで決
 category: "採用手法の比較"
 tags: ["中途採用", "新卒採用", "採用計画"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "中途か新卒か"
 related: ["cmp-job-fair", "cmp-in-house-recruiter", "cmp-portfolio", "cmp-switch-to-agency"]
 sources:

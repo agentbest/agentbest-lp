@@ -4,7 +4,7 @@ description: "事業開発の求人票は、冒頭に事業の現在地を3行�
 category: "職種別の採用"
 tags: ["事業開発採用", "BizDev", "求人票"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "事業の現在地"
 related: ["role-bizdev-hiring", "role-bizdev-interview", "role-bizdev-market", "order-must-want", "order-examples-bad"]
 sources:

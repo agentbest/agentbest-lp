@@ -4,7 +4,7 @@ description: "採用チャネルの成果は、入社した人数、かかった
 category: "採用手法の比較"
 tags: ["採用チャネル", "効果測定", "採用管理"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "チャネルの成果測定"
 related: ["cmp-in-house-recruiter", "cmp-ad-plus-agency", "cmp-scout-plus-agency", "cmp-job-fair"]
 sources:

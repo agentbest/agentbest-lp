@@ -4,7 +4,7 @@ description: "プロダクトデザイナーの面接は、完成画面の美し
 category: "職種別の採用"
 tags: ["プロダクトデザイナー採用", "面接", "ポートフォリオ"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "捨てた画面"
 related: ["role-designer-hiring", "role-designer-jd", "role-designer-market", "role-designer-onboarding"]
 sources:

@@ -4,7 +4,7 @@ description: "データエンジニアの候補者から「元データの修正
 category: "職種別の採用"
 tags: ["データエンジニア採用", "採用市場", "データ基盤"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "後始末にしない"
 related: ["role-data-engineer-hiring", "role-data-engineer-jd", "role-data-engineer-salary", "role-data-engineer-interview"]
 sources:

@@ -4,7 +4,7 @@ description: "入社したプリセールスには、商談の数より「1人�
 category: "職種別の採用"
 tags: ["プリセールス採用", "セールスエンジニア", "オンボーディング"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "答えてよい範囲"
 related: ["role-pre-sales-hiring", "role-pre-sales-interview", "role-pre-sales-jd", "role-pre-sales-salary"]
 sources:

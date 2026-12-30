@@ -4,7 +4,7 @@ description: "避ける理由になるのは、候補者の意思、情報、お
 category: "エージェントの選び方"
 tags: ["人材紹介会社", "見極め", "依頼先の見直し"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "避けたいサイン"
 related: ["choose-agency", "choose-questions", "choose-big-vs-small", "choose-specialist"]
 sources:

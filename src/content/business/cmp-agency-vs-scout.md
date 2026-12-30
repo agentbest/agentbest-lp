@@ -4,7 +4,7 @@ description: "人材紹介とスカウトの違いは、費用を払う時点、
 category: "採用手法の比較"
 tags: ["ダイレクトリクルーティング", "スカウト", "人材紹介"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "紹介とスカウト"
 related: ["cmp-agency-vs-ad", "cmp-agency-vs-rpo", "cmp-cost-time", "cmp-mix"]
 sources:

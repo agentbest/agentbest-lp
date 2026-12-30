@@ -4,7 +4,7 @@ description: "FASの年収の段は、誰の見直しがあれば報告書を出
 category: "職種別の採用"
 tags: ["FAS", "年収", "公認会計士", "等級"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "見直しの要否"
 related: ["role-fas-hiring", "role-fas-market", "role-fas-interview", "role-fas-jd"]
 sources:

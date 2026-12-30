@@ -4,7 +4,7 @@ description: "紹介会社の担当者を困らせるのは、候補者に説明
 category: "エージェントの選び方"
 tags: ["人材紹介", "エージェント対応", "採用マナー"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "嫌がられる対応"
 related: ["relation-trust", "relation-feedback", "relation-speed", "relation-priority"]
 sources:

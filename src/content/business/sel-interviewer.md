@@ -4,7 +4,7 @@ description: "面接官は役職や社歴ではなく、仕事を説明できる
 category: "選考・内定"
 tags: ["面接官", "すり合わせ", "中途採用"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "面接官の選び方"
 related: ["sel-interview-design", "sel-interview-training", "sel-interview-questions", "sel-hiring-decision", "sel-attract"]
 sources:

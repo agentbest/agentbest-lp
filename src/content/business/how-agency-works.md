@@ -4,7 +4,7 @@ description: "人材紹介会社に任せられるのは候補者探しと本人
 category: "人材紹介の基本"
 tags: ["人材紹介", "役割分担", "採用の進め方"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "紹介会社の役割"
 related: ["what-is-recruiting-agency", "agency-ca-ra", "agency-internal-setup", "agency-timeline"]
 sources:

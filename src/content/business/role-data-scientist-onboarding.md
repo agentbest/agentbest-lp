@@ -4,7 +4,7 @@ description: "データサイエンティストの受け入れ初週は、分析
 category: "職種別の採用"
 tags: ["データサイエンティスト採用", "オンボーディング", "データ分析"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "指標の定義から"
 related: ["role-data-scientist-hiring", "role-data-scientist-jd", "role-data-scientist-interview", "role-data-scientist-salary"]
 sources:

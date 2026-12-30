@@ -4,7 +4,7 @@ description: "人手が足りないとき、正社員を採るか業務委託に
 category: "採用手法の比較"
 tags: ["業務委託", "フリーランス", "正社員採用"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "雇用か委託か"
 related: ["cmp-temp-staff", "cmp-shokai-yotei", "cmp-headhunting", "cmp-when-scout"]
 sources:

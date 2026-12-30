@@ -4,7 +4,7 @@ description: "人事の提示額は、入社した本人が全社の賃金を見
 category: "職種別の採用"
 tags: ["人事採用", "年収", "等級"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "見られる前提"
 related: ["role-hr-hiring", "role-hr-market", "role-hr-jd", "role-hr-interview"]
 sources:

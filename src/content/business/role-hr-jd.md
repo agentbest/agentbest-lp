@@ -4,7 +4,7 @@ description: "人事の求人票は、社員数・人事の人数・担当の割
 category: "職種別の採用"
 tags: ["人事採用", "求人票", "必須条件"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "人事は何人"
 related: ["role-hr-hiring", "role-hr-market", "role-hr-interview", "role-hr-salary"]
 sources:

@@ -4,7 +4,7 @@ description: "PMOの求人が事務の仕事に読まれると、求める経験
 category: "職種別の採用"
 tags: ["PMO採用", "採用市場", "人材紹介"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "事務に見せない"
 related: ["role-pmo-hiring", "role-pmo-jd", "role-pmo-salary", "role-pmo-interview"]
 sources:

@@ -4,7 +4,7 @@ description: "両面型は、1人の担当者が企業の話も求職者の話�
 category: "人材紹介の基本"
 tags: ["両面型", "分業型", "人材紹介会社"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "両面型とは何か"
 related: ["agency-ca-ra", "agency-types", "agency-exclusive", "agency-success-factors"]
 sources:

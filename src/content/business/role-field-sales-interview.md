@@ -4,7 +4,7 @@ description: "フィールドセールスの面接では、訪問前の取捨、
 category: "職種別の採用"
 tags: ["フィールドセールス", "面接", "見極め"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "行かない先"
 related: ["role-field-sales-hiring", "role-field-sales-jd", "role-field-sales-onboarding", "role-field-sales-market"]
 sources:

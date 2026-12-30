@@ -4,7 +4,7 @@ description: "M&Aアドバイザーの成約件数は、立場・役割・入口
 category: "職種別の採用"
 tags: ["M&Aアドバイザー", "面接", "質問例"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "成約件数の中身"
 related: ["role-ma-advisor-hiring", "role-ma-advisor-jd", "role-ma-advisor-onboarding", "role-ma-advisor-market"]
 sources:

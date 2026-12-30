@@ -4,7 +4,7 @@ description: "AIで検索や文章の下書きが手軽になるほど、人材�
 category: "人材紹介の基本"
 tags: ["人材紹介", "AI", "採用の進め方"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "AIと紹介会社"
 related: ["agency-history", "how-agency-works", "agency-candidate-view", "agency-candidate-source", "agency-fit-cases"]
 sources:

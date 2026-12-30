@@ -4,7 +4,7 @@ description: "社内SEの受け入れでは、入社前に依頼の窓口を知�
 category: "職種別の採用"
 tags: ["社内SE採用", "情報システム", "オンボーディング"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "鍵と契約"
 related: ["role-information-systems-hiring", "role-information-systems-interview", "role-information-systems-jd", "role-information-systems-market"]
 sources:

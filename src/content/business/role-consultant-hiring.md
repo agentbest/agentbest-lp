@@ -4,7 +4,7 @@ description: "コンサルタント採用は、ファームが顧客に出す人
 category: "職種別の採用"
 tags: ["コンサルタント採用", "人材紹介", "ファーム出身者"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "2つの募集"
 related: ["role-consultant-market", "role-consultant-interview", "role-consultant-jd", "role-consultant-salary", "role-consultant-onboarding"]
 sources:

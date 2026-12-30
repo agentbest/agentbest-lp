@@ -4,7 +4,7 @@ description: "社内SEの求人を出す前に、受ける・入れ替える・�
 category: "職種別の採用"
 tags: ["社内SE採用", "情報システム", "人材紹介"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "主の仕事は何"
 related: ["role-information-systems-market", "role-information-systems-interview", "role-information-systems-jd", "role-information-systems-salary", "role-information-systems-onboarding"]
 sources:

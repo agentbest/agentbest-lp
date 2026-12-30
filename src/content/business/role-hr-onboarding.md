@@ -4,7 +4,7 @@ description: "受け入れる側の部署ほど、自分たちの新任者は後
 category: "職種別の採用"
 tags: ["人事採用", "オンボーディング", "受け入れ"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "外にも担当"
 related: ["role-hr-hiring", "role-hr-interview", "role-hr-jd", "role-hr-salary"]
 sources:

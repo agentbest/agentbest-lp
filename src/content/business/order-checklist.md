@@ -4,7 +4,7 @@ description: "紹介会社への依頼前は、採用の許可、任せる仕事
 category: "求人の依頼"
 tags: ["人材紹介", "求人依頼", "チェックリスト"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "依頼前の点検表"
 related: ["order-how-to", "order-must-want", "order-selection-flow", "order-evaluation-criteria", "order-hearing"]
 sources:

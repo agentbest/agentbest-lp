@@ -4,7 +4,7 @@ description: "プリセールスの歩合は、つけるかどうかより先に
 category: "職種別の採用"
 tags: ["プリセールス採用", "セールスエンジニア", "提示年収"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "歩合はつける？"
 related: ["role-pre-sales-hiring", "role-pre-sales-market", "role-pre-sales-jd", "role-pre-sales-onboarding"]
 sources:

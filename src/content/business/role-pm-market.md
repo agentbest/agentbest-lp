@@ -4,7 +4,7 @@ description: "PMだけの公的な求人倍率はありません。近い区分�
 category: "職種別の採用"
 tags: ["PM採用", "採用市場", "プロジェクトマネージャー"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "入社時期の段取り"
 related: ["role-pm-hiring", "role-pm-jd", "role-pm-salary", "role-pm-interview"]
 sources:

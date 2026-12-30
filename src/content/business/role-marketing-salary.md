@@ -4,7 +4,7 @@ description: "BtoBマーケターの年収は、前職の広告費の大きさ�
 category: "職種別の採用"
 tags: ["BtoBマーケター採用", "年収", "マーケティング"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "予算額より判断"
 related: ["role-marketing-hiring", "role-marketing-jd", "role-marketing-interview", "role-marketing-market"]
 sources:

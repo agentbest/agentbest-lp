@@ -4,7 +4,7 @@ description: "インフラエンジニアの年収は、任せる変更の影響
 category: "職種別の採用"
 tags: ["インフラエンジニア採用", "SRE", "年収"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "当番は別建て"
 related: ["role-infra-engineer-hiring", "role-infra-engineer-interview", "role-infra-engineer-market", "role-infra-engineer-jd"]
 sources:

@@ -4,7 +4,7 @@ description: "人材紹介への相談は社外から採ると決めた日に、
 category: "採用手法の比較"
 tags: ["人材紹介", "採用計画", "依頼のタイミング"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "紹介を使う時期"
 related: ["cmp-mix", "cmp-agency-vs-ad", "cmp-cost-time", "cmp-agency-vs-own-site"]
 sources:

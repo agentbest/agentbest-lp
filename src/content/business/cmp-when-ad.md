@@ -4,7 +4,7 @@ description: "求人広告が合うのは、採りたい人が自分から仕事
 category: "採用手法の比較"
 tags: ["求人広告", "採用手法", "人材紹介"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "広告が合う場面"
 related: ["cmp-when-scout", "cmp-hellowork", "cmp-temp-staff", "cmp-alumni-network"]
 sources:

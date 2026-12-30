@@ -4,7 +4,7 @@ description: "労務の前職年収は、基本給、残業代、賞与、条件
 category: "職種別の採用"
 tags: ["労務採用", "年収", "残業代"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "残業代を分ける"
 related: ["role-labor-hiring", "role-labor-jd", "role-labor-market", "role-labor-interview"]
 sources:

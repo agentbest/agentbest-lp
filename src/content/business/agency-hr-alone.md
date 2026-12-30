@@ -4,7 +4,7 @@ description: "一人人事が人材紹介を回すコツは、依頼先を絞り
 category: "人材紹介の基本"
 tags: ["人材紹介", "一人人事", "業務効率化"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "一人人事の回し方"
 related: ["agency-internal-setup", "agency-how-many", "agency-exclusive", "agency-ceo-hiring", "agency-small-company"]
 sources:

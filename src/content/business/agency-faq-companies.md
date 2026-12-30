@@ -4,7 +4,7 @@ description: "成功報酬型の人材紹介は、入社が決まるまで手数
 category: "人材紹介の基本"
 tags: ["人材紹介", "よくある質問", "契約前の確認"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "企業の疑問"
 related: ["how-agency-works", "agency-check-before-contract", "agency-glossary", "agency-myths", "agency-first-time"]
 sources:

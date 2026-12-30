@@ -4,7 +4,7 @@ description: "人材紹介のトラブルは、手数料や対象の範囲につ
 category: "手数料・契約"
 tags: ["人材紹介", "トラブル", "契約書"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "トラブルの防ぎ方"
 related: ["contract-basics", "contract-duplicate", "contract-direct-hire", "fee-refund-reasons", "contract-term"]
 sources:

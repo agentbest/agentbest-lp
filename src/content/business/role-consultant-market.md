@@ -4,7 +4,7 @@ description: "コンサルタント採用で競う相手は、別のファーム
 category: "職種別の採用"
 tags: ["コンサルタント採用", "採用市場", "ファーム出身者"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "競合は5方向"
 related: ["role-consultant-hiring", "role-consultant-salary", "role-consultant-jd", "role-consultant-interview"]
 sources:

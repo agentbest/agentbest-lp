@@ -4,7 +4,7 @@ description: "第二新卒の紹介は中途の契約をほぼそのまま使え
 category: "手数料・契約"
 tags: ["新卒紹介", "第二新卒", "契約書"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "新卒と第二新卒"
 related: ["fee-fixed-vs-rate", "fee-refund", "contract-basics", "contract-term"]
 sources:

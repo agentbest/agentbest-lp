@@ -4,7 +4,7 @@ description: "人材紹介会社との定例では、その場で決めること
 category: "エージェントの選び方"
 tags: ["人材紹介", "定例ミーティング", "採用の進め方"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "定例で話すこと"
 related: ["relation-feedback", "relation-information", "relation-trust", "relation-kpi"]
 sources:

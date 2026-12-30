@@ -4,7 +4,7 @@ description: "組込みエンジニア採用の競合は同業メーカーだけ
 category: "職種別の採用"
 tags: ["組込みエンジニア採用", "採用市場", "有効求人倍率"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "2つの市場"
 related: ["role-embedded-hiring", "role-embedded-jd", "role-embedded-salary", "role-embedded-interview"]
 sources:

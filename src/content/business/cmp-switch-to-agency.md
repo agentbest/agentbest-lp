@@ -4,7 +4,7 @@ description: "求人広告で採れないとき、人材紹介への切り替え
 category: "採用手法の比較"
 tags: ["求人広告", "人材紹介", "切り替え"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "紹介への切替"
 related: ["cmp-ad-plus-agency", "cmp-switch-to-scout", "cmp-portfolio", "cmp-in-house-recruiter"]
 sources:

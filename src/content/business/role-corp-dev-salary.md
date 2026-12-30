@@ -4,7 +4,7 @@ description: "買う側のM&A担当に成立で賞与を払うと、止める判
 category: "職種別の採用"
 tags: ["コーポレートデベロップメント", "年収", "評価制度"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "成立に払わない"
 related: ["role-corp-dev-hiring", "role-corp-dev-jd", "role-corp-dev-market", "role-corp-dev-onboarding"]
 sources:

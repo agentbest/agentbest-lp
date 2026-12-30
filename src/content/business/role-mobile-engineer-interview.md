@@ -4,7 +4,7 @@ description: "アプリ名の知名度ではなく、公開した後まで本人
 category: "職種別の採用"
 tags: ["モバイルアプリエンジニア採用", "面接", "技術面接"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "アプリ名を隠す"
 related: ["role-mobile-engineer-hiring", "role-mobile-engineer-jd", "role-mobile-engineer-salary", "role-mobile-engineer-onboarding"]
 sources:

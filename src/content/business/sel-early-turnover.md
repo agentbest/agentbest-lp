@@ -4,7 +4,7 @@ description: "早期退職を防ぐ備えは、選考を厳しくする前に、
 category: "選考・内定"
 tags: ["早期退職", "ミスマッチ", "選考"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "早期退職の予防"
 related: ["sel-onboarding", "sel-offer-meeting", "sel-casual-meeting", "sel-interview-questions"]
 sources:

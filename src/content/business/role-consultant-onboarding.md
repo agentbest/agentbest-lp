@@ -4,7 +4,7 @@ description: "コンサルタントが入社した後の最初の目標は、フ
 category: "職種別の採用"
 tags: ["コンサルタント採用", "オンボーディング", "受け入れ"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "最初の1論点"
 related: ["role-consultant-hiring", "role-consultant-interview", "role-consultant-jd", "role-consultant-salary"]
 sources:

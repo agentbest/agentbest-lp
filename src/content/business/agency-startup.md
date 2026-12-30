@@ -4,7 +4,7 @@ description: "スタートアップの人材紹介は、知人のつながりで
 category: "人材紹介の基本"
 tags: ["人材紹介", "スタートアップ", "採用戦略"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "起業期の紹介活用"
 related: ["agency-ceo-hiring", "agency-fit-cases", "agency-small-company", "agency-exclusive"]
 sources:

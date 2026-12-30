@@ -4,7 +4,7 @@ description: "経歴書の「解約率を改善」は、何を何で割った数
 category: "職種別の採用"
 tags: ["カスタマーサクセス採用", "面接", "職務経歴書"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "解約率の分母"
 related: ["role-cs-hiring", "role-cs-jd", "role-cs-onboarding", "role-cs-market"]
 sources:

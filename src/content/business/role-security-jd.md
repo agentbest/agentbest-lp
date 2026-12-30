@@ -4,7 +4,7 @@ description: "セキュリティの求人票は、何を止められるか、誰
 category: "職種別の採用"
 tags: ["セキュリティエンジニア採用", "情報セキュリティ", "求人票"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "止める権限を書く"
 related: ["role-security-hiring", "role-security-interview", "role-security-market", "role-security-salary"]
 sources:

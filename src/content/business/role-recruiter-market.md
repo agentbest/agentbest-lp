@@ -4,7 +4,7 @@ description: "採用担当の候補者には、募集が減ったり止まった
 category: "職種別の採用"
 tags: ["採用担当の採用", "採用市場", "候補者の志向"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "止まった後は"
 related: ["role-recruiter-hiring", "role-recruiter-interview", "role-recruiter-jd", "role-recruiter-salary"]
 sources:

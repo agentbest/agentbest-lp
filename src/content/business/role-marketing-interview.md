@@ -4,7 +4,7 @@ description: "BtoBマーケターの実績は、数字の定義と営業のそ�
 category: "職種別の採用"
 tags: ["BtoBマーケター採用", "面接", "マーケティング"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "2倍のその先"
 related: ["role-marketing-hiring", "role-marketing-jd", "role-marketing-salary", "role-marketing-onboarding"]
 sources:

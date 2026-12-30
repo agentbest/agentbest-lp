@@ -4,7 +4,7 @@ description: "依頼先の見直しは、採用計画を立て直す定期の日
 category: "エージェントの選び方"
 tags: ["人材紹介", "エージェント管理", "見直し"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "見直しの時期"
 related: ["relation-kpi", "relation-bad-candidate", "relation-no-referrals", "contract-term", "relation-agency-count-trend"]
 sources:

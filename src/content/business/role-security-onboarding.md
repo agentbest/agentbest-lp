@@ -4,7 +4,7 @@ description: "入社後は指摘を並べる前に、1件を決めて直して�
 category: "職種別の採用"
 tags: ["セキュリティエンジニア採用", "情報セキュリティ", "オンボーディング"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "まず1つ決着"
 related: ["role-security-hiring", "role-security-interview", "role-security-jd", "role-security-salary"]
 sources:

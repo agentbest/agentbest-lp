@@ -4,7 +4,7 @@ description: "知名度の低い会社は、社名を広める前に、社名を
 category: "状況別の採用"
 tags: ["知名度", "中途採用", "採用広報"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "無名企業の採用"
 related: ["sit-sme", "sit-low-salary", "sit-regional", "sit-young-potential"]
 sources:

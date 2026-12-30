@@ -4,7 +4,7 @@ description: "iOSとAndroidを何人で持つかは、1回の公開に要る作�
 category: "職種別の採用"
 tags: ["モバイルアプリエンジニア採用", "iOS", "Android", "人材紹介"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "2つのOS"
 related: ["role-mobile-engineer-jd", "role-mobile-engineer-interview", "role-mobile-engineer-market", "role-mobile-engineer-salary", "role-mobile-engineer-onboarding"]
 sources:

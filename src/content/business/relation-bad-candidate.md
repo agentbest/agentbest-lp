@@ -4,7 +4,7 @@ description: "合わない推薦が続くときは、見送った推薦を並べ
 category: "エージェントの選び方"
 tags: ["人材紹介", "推薦", "採用要件"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "推薦がずれる時"
 related: ["relation-feedback", "relation-review", "relation-no-referrals", "relation-briefing"]
 sources:

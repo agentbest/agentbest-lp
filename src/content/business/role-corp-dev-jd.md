@@ -4,7 +4,7 @@ description: "M&A担当の求人票は、冒頭に買う目的と決裁の流れ
 category: "職種別の採用"
 tags: ["コーポレートデベロップメント", "求人票", "業務内容"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "なぜ誰が買う"
 related: ["role-corp-dev-hiring", "role-corp-dev-market", "role-corp-dev-interview", "role-corp-dev-salary"]
 sources:

@@ -4,7 +4,7 @@ description: "クラウドアーキテクトの面接では、描いた構成図
 category: "職種別の採用"
 tags: ["クラウドアーキテクト採用", "面接の質問", "設計力"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "消した案を聞く"
 related: ["role-cloud-architect-hiring", "role-cloud-architect-jd", "role-cloud-architect-salary", "role-cloud-architect-onboarding"]
 sources:

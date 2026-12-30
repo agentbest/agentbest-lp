@@ -4,7 +4,7 @@ description: "広報の面接では、記事にならなかった話と発表を
 category: "職種別の採用"
 tags: ["広報採用", "面接", "PR"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "止めた話"
 related: ["role-pr-hiring", "role-pr-jd", "role-pr-market", "role-pr-salary", "role-pr-onboarding"]
 sources:

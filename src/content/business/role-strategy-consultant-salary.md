@@ -4,7 +4,7 @@ description: "戦略コンサルタントの賞与を提言の採用数や買収
 category: "職種別の採用"
 tags: ["戦略コンサルタント採用", "年収", "賞与設計"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "賞与の基準"
 related: ["role-strategy-consultant-hiring", "role-strategy-consultant-market", "role-strategy-consultant-jd", "role-strategy-consultant-onboarding"]
 sources:

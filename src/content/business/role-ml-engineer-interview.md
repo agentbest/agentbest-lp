@@ -4,7 +4,7 @@ description: "機械学習エンジニアの面接では、モデルの知識に
 category: "職種別の採用"
 tags: ["機械学習エンジニア採用", "面接", "職務経歴書"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "予測1件の旅"
 related: ["role-ml-engineer-hiring", "role-ml-engineer-jd", "role-ml-engineer-salary", "role-ml-engineer-onboarding"]
 sources:

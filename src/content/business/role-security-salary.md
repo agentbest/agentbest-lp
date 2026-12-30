@@ -4,7 +4,7 @@ description: "セキュリティ職の提示額は、どの危険を本人の判
 category: "職種別の採用"
 tags: ["セキュリティエンジニア採用", "情報セキュリティ", "年収"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "危険の引き受け"
 related: ["role-security-hiring", "role-security-market", "role-security-interview", "role-security-onboarding"]
 sources:

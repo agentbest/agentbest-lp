@@ -4,7 +4,7 @@ description: "紹介会社を増やしても採用が増えないのは、探す
 category: "エージェントの選び方"
 tags: ["人材紹介", "依頼社数", "採用の見直し"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "社数を増やす前に"
 related: ["relation-many-agencies", "relation-kpi", "relation-exclusive-deal", "relation-no-referrals"]
 sources:

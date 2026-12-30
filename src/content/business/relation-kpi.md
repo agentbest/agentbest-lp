@@ -5,7 +5,7 @@ category: "エージェントの選び方"
 tags: ["人材紹介", "KPI", "採用管理"]
 pubDate: 2026-12-12
 related: ["relation-review", "relation-agency-count-trend", "relation-many-agencies", "relation-speed"]
-updated: 2026-12-30
+updated: 2026-12-31
 short: "紹介採用の数字"
 sources:
   - name: "厚生労働省委託「採用における人材サービスの利用に関するアンケート調査 報告書」"

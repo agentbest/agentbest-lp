@@ -4,7 +4,7 @@ description: "採用目標の人数には、職種・担当の分け方・前年
 category: "職種別の採用"
 tags: ["採用担当の採用", "求人票", "必須条件"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "30名の内訳"
 related: ["role-recruiter-hiring", "role-recruiter-interview", "role-recruiter-market", "role-recruiter-salary"]
 sources:

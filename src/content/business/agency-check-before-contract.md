@@ -4,7 +4,7 @@ description: "人材紹介を依頼する前に、採用の目的、求人の中
 category: "人材紹介の基本"
 tags: ["人材紹介", "チェックリスト", "契約前の確認"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "依頼前の確認表"
 related: ["agency-first-time", "agency-internal-setup", "agency-faq-companies", "agency-types", "agency-glossary"]
 sources:

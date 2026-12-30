@@ -4,7 +4,7 @@ description: "採用担当を増やすか迷ったら、直近の求人の日付
 category: "職種別の採用"
 tags: ["採用担当の採用", "リクルーター", "人材紹介"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "どこで詰まる"
 related: ["role-recruiter-market", "role-recruiter-interview", "role-recruiter-jd", "role-recruiter-salary", "role-recruiter-onboarding"]
 sources:

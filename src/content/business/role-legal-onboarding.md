@@ -4,7 +4,7 @@ description: "法務の受け入れは、この会社が何を許してきたか
 category: "職種別の採用"
 tags: ["法務採用", "オンボーディング", "企業法務"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "過去の判断"
 related: ["role-legal-hiring", "role-legal-interview", "role-legal-jd", "role-legal-market"]
 sources:

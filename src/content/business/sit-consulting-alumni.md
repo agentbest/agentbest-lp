@@ -5,7 +5,7 @@ category: "状況別の採用"
 tags: ["コンサル出身者", "事業会社", "中途採用"]
 pubDate: 2026-12-12
 related: ["sit-big-company-talent", "sit-new-business", "sit-ma-pmi", "sit-dx"]
-updated: 2026-12-30
+updated: 2026-12-31
 short: "コンサル出身者の席"
 sources:
   - name: "労働基準法における管理監督者の範囲の適正化のために（厚生労働省）"

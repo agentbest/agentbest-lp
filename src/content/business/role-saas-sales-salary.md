@@ -4,7 +4,7 @@ description: "SaaS営業の年収は、固定給を任せる役割に、変動�
 category: "職種別の採用"
 tags: ["SaaS営業", "年収", "インセンティブ"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "固定と変動"
 related: ["role-saas-sales-hiring", "role-saas-sales-jd", "role-saas-sales-market", "role-saas-sales-onboarding"]
 sources:

@@ -4,7 +4,7 @@ description: "フィールドセールスの求人票は、拠点・受け持つ
 category: "職種別の採用"
 tags: ["フィールドセールス", "求人票", "営業採用"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "営業エリア"
 related: ["role-field-sales-hiring", "role-field-sales-market", "role-field-sales-interview", "role-field-sales-salary"]
 sources:

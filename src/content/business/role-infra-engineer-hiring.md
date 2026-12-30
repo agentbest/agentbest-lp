@@ -4,7 +4,7 @@ description: "SRE採用は、最初の半年に一番時間を使う仕事を移
 category: "職種別の採用"
 tags: ["インフラエンジニア採用", "SRE", "人材紹介"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "4つから選ぶ"
 related: ["role-infra-engineer-market", "role-infra-engineer-interview", "role-infra-engineer-jd", "role-infra-engineer-salary", "role-infra-engineer-onboarding"]
 sources:

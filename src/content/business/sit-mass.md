@@ -4,7 +4,7 @@ description: "同じ職種で複数名を採るときは、募集人数より先
 category: "状況別の採用"
 tags: ["複数名採用", "採用計画", "面接官"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "教える人数が上限"
 related: ["sit-urgent", "sit-young-potential", "sit-second-new-grad", "sit-sme"]
 sources:

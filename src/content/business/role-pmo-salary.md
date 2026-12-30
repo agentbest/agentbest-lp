@@ -4,7 +4,7 @@ description: "PMOの年収は肩書きでなく、補佐の仕事か、横断の
 category: "職種別の採用"
 tags: ["PMO採用", "年収", "等級"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "補佐か判断支援"
 related: ["role-pmo-hiring", "role-pmo-market", "role-pmo-interview", "role-pmo-jd"]
 sources:

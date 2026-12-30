@@ -4,7 +4,7 @@ description: "ITコンサルタントの候補者は、同業だけでなく販�
 category: "職種別の採用"
 tags: ["ITコンサルタント採用", "採用市場", "候補者の志向"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "入口の時点"
 related: ["role-it-consultant-hiring", "role-it-consultant-jd", "role-it-consultant-salary", "role-it-consultant-interview"]
 sources:

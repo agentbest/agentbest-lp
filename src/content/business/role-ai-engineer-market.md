@@ -4,7 +4,7 @@ description: "AIエンジニアの候補者は、道具が変わっても経験�
 category: "職種別の採用"
 tags: ["AIエンジニア採用", "採用市場", "生成AI"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "道具が変わる後"
 related: ["role-ai-engineer-hiring", "role-ai-engineer-jd", "role-ai-engineer-salary", "role-ai-engineer-onboarding"]
 sources:

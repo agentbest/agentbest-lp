@@ -4,7 +4,7 @@ description: "CTO・VPoEの候補者には、技術の現状と決裁できる�
 category: "職種別の採用"
 tags: ["CTO採用", "VPoE", "採用市場"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "実情と予算"
 related: ["role-cto-hiring", "role-cto-jd", "role-cto-interview", "role-cto-salary", "role-cto-onboarding"]
 sources:

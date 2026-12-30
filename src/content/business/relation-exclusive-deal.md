@@ -5,7 +5,7 @@ category: "エージェントの選び方"
 tags: ["人材紹介", "依頼方法", "エージェント"]
 pubDate: 2026-12-12
 related: ["relation-trust", "relation-many-agencies", "relation-agency-count-trend", "relation-review", "choose-specialist"]
-updated: 2026-12-30
+updated: 2026-12-31
 short: "1社集中の得"
 sources:
   - name: "厚生労働省「職業紹介サービスを利用する際のチェックポイント」"

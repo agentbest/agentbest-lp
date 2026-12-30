@@ -4,7 +4,7 @@ description: "SaaS営業の求人票は、誰に、いくらの契約を、何�
 category: "職種別の採用"
 tags: ["SaaS営業", "求人票", "必須条件"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "誰にいくら何日"
 related: ["role-saas-sales-hiring", "role-saas-sales-market", "role-saas-sales-interview", "role-saas-sales-salary"]
 sources:

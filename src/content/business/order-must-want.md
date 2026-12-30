@@ -4,7 +4,7 @@ description: "必須条件は、入社日にないと仕事が始められず、
 category: "求人の依頼"
 tags: ["必須条件", "歓迎条件", "求人票"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "必須と歓迎"
 related: ["order-persona", "order-job-description", "order-salary-range", "order-hearing", "order-replacement"]
 sources:

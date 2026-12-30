@@ -4,7 +4,7 @@ description: "総務の求人票は「総務全般」を1年の行事と期日�
 category: "職種別の採用"
 tags: ["総務採用", "求人票", "業務内容"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "1年の暦で書く"
 related: ["role-general-affairs-hiring", "role-general-affairs-interview", "role-general-affairs-market", "role-general-affairs-onboarding"]
 sources:

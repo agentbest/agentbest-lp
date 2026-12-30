@@ -5,7 +5,7 @@ category: "エージェントの選び方"
 tags: ["人材紹介", "見送り理由", "書類選考", "面接"]
 pubDate: 2026-12-12
 related: ["relation-bad-candidate", "relation-get-referrals", "relation-ng-behaviors", "relation-trust"]
-updated: 2026-12-30
+updated: 2026-12-31
 short: "見送り理由の型"
 sources:
   - name: "厚生労働省「公正な採用選考の基本」"

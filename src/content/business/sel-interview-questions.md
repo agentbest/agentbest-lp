@@ -4,7 +4,7 @@ description: "中途採用の面接で聞くべきなのは、過去に実際に
 category: "選考・内定"
 tags: ["面接", "質問例", "中途採用"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "面接の質問5つ"
 related: ["sel-structured-interview", "sel-interview-design", "sel-document-points", "sel-assignment", "sel-attract"]
 sources:

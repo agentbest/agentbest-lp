@@ -4,7 +4,7 @@ description: "説明に時間がかかり合う人が少ない求人は専任、
 category: "人材紹介の基本"
 tags: ["人材紹介", "専任", "依頼方法"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "専任か複数社か"
 related: ["agency-how-many", "agency-types", "agency-vs-headhunter", "agency-first-time"]
 sources:

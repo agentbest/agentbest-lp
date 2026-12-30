@@ -4,7 +4,7 @@ description: "面接に慣れた人事の候補者は、受け答えのうまさ
 category: "職種別の採用"
 tags: ["人事採用", "面接", "職務経歴書"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "揉めた案件"
 related: ["role-hr-hiring", "role-hr-jd", "role-hr-onboarding", "role-hr-market"]
 sources:

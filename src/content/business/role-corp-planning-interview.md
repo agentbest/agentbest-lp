@@ -4,7 +4,7 @@ description: "経営企画の面接では、計画の名前より、数字の前
 category: "職種別の採用"
 tags: ["経営企画", "面接", "質問例"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "数字の前提"
 related: ["role-corp-planning-hiring", "role-corp-planning-jd", "role-corp-planning-market", "role-corp-planning-salary", "role-corp-planning-onboarding"]
 sources:

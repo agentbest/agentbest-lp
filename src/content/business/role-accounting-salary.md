@@ -4,7 +4,7 @@ description: "経理の提示額は、入力の担当と決算の責任者を同
 category: "職種別の採用"
 tags: ["経理採用", "年収", "財務採用"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "締めで4つの席"
 related: ["role-accounting-hiring", "role-accounting-jd", "role-accounting-market", "role-accounting-interview"]
 sources:

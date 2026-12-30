@@ -4,7 +4,7 @@ description: "人材紹介の推薦、書類通過、内定承諾、決定、理
 category: "人材紹介の基本"
 tags: ["人材紹介", "用語", "採用の進め方"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "用語集"
 related: ["how-agency-works", "agency-ca-ra", "agency-timeline", "agency-first-time"]
 sources:

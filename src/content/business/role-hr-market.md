@@ -4,7 +4,7 @@ description: "事務の求人倍率が低いことは、人事が採りやすい
 category: "職種別の採用"
 tags: ["人事採用", "採用市場", "候補者の志向"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "事務とは違う"
 related: ["role-hr-hiring", "role-hr-jd", "role-hr-salary", "role-hr-interview"]
 sources:

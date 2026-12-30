@@ -4,7 +4,7 @@ description: "内定承諾の期限は、候補者の他社選考、決める前
 category: "選考・内定"
 tags: ["内定承諾", "承諾期限", "内定"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "承諾期限の決め方"
 related: ["sel-offer-design", "sel-competing-offers", "sel-offer-decline", "sel-join-date"]
 sources:

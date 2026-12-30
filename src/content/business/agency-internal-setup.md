@@ -4,7 +4,7 @@ description: "人材紹介を依頼する前に、窓口、書類を見る人、
 category: "人材紹介の基本"
 tags: ["人材紹介", "採用体制", "面接官", "決裁"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "依頼前の社内体制"
 related: ["agency-first-time", "agency-hr-alone", "agency-success-factors", "agency-check-before-contract"]
 sources:

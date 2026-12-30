@@ -4,7 +4,7 @@ description: "PdMの受け入れでは、早く成果を求める前に、利用
 category: "職種別の採用"
 tags: ["PdM採用", "オンボーディング", "プロダクトマネージャー"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "急がせない初日"
 related: ["role-pdm-hiring", "role-pdm-jd", "role-pdm-interview", "role-pdm-salary"]
 sources:

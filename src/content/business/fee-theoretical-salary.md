@@ -4,7 +4,7 @@ description: "理論年収は、入社した人が1年間勤めた場合に支�
 category: "手数料・契約"
 tags: ["理論年収", "手数料", "契約書"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "理論年収の範囲"
 related: ["fee-structure", "fee-fixed-vs-rate", "fee-negotiation", "contract-basics"]
 sources:

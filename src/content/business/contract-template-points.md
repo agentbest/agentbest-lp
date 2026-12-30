@@ -4,7 +4,7 @@ description: "人材紹介専用の自社ひな型がなければ、紹介会社
 category: "手数料・契約"
 tags: ["人材紹介", "契約書", "ひな型"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "ひな型の選び方"
 related: ["contract-basics", "contract-direct-hire", "contract-term", "contract-e-sign", "fee-refund-reasons"]
 sources:

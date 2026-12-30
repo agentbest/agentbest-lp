@@ -4,7 +4,7 @@ description: "PMI担当の年収は、統合の後も続く等級の給与と、
 category: "職種別の採用"
 tags: ["PMI", "年収", "賞与"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "期間限定の上乗せ"
 related: ["role-pmi-hiring", "role-pmi-jd", "role-pmi-market", "role-pmi-onboarding"]
 sources:

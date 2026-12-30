@@ -4,7 +4,7 @@ description: "QAエンジニアの年収は、不具合の件数ではなく、�
 category: "職種別の採用"
 tags: ["QAエンジニア採用", "年収", "等級"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "件数で払わない"
 related: ["role-qa-hiring", "role-qa-interview", "role-qa-market", "role-qa-onboarding"]
 sources:

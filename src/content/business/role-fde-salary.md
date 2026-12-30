@@ -4,7 +4,7 @@ description: "FDEの年収は、開発職か上流の技術職かを肩書きで
 category: "職種別の採用"
 tags: ["FDE採用", "年収", "フォワードデプロイドエンジニア"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "2区分の間"
 related: ["role-fde-hiring", "role-fde-market", "role-fde-interview", "role-fde-jd"]
 sources:

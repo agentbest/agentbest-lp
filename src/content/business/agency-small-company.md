@@ -4,7 +4,7 @@ description: "従業員数が少ない会社でも人材紹介は使えます。
 category: "人材紹介の基本"
 tags: ["人材紹介", "中小企業", "求人票"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "少人数の会社の紹介"
 related: ["agency-fit-cases", "agency-ceo-hiring", "agency-hr-alone", "agency-startup"]
 sources:

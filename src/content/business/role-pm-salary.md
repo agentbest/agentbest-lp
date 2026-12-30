@@ -4,7 +4,7 @@ description: "PMの提示額は、任せる案件の責任を等級に当ては�
 category: "職種別の採用"
 tags: ["PM採用", "年収", "プロジェクトマネージャー"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "案件の責任"
 related: ["role-pm-hiring", "role-pm-market", "role-pm-interview", "role-pm-jd"]
 sources:

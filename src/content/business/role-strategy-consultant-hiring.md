@@ -4,7 +4,7 @@ description: "戦略コンサルタントを社員にするかは、今後2年�
 category: "職種別の採用"
 tags: ["戦略コンサルタント採用", "経営戦略", "人材紹介"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "採用か外注か"
 related: ["role-strategy-consultant-market", "role-strategy-consultant-interview", "role-strategy-consultant-jd", "role-strategy-consultant-salary", "role-strategy-consultant-onboarding"]
 sources:

@@ -4,7 +4,7 @@ description: "PMI担当の求人票は、買収のどの時点から入り、ど
 category: "職種別の採用"
 tags: ["PMI", "求人票", "M&A"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "シナジーの中身"
 related: ["role-pmi-hiring", "role-pmi-market", "role-pmi-salary", "role-pmi-interview"]
 sources:

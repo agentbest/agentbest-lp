@@ -4,7 +4,7 @@ description: "CTO・VPoEの報酬は、契約の形、責任の重さ、現金�
 category: "職種別の採用"
 tags: ["CTO採用", "VPoE", "年収"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "現金と株式"
 related: ["role-cto-hiring", "role-cto-jd", "role-cto-market", "role-cto-interview", "fee-theoretical-salary"]
 sources:

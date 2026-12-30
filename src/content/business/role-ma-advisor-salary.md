@@ -4,7 +4,7 @@ description: "M&Aアドバイザーの年収は、固定給・成果連動の賞
 category: "職種別の採用"
 tags: ["M&Aアドバイザー", "年収", "インセンティブ"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "賞与の分け方"
 related: ["role-ma-advisor-jd", "role-ma-advisor-market", "role-ma-advisor-hiring", "role-ma-advisor-onboarding"]
 sources:

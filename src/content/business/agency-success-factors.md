@@ -4,7 +4,7 @@ description: "人材紹介がうまくいく企業は、事情を具体的に渡
 category: "人材紹介の基本"
 tags: ["人材紹介", "採用の進め方", "見送り理由"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "決まる企業の共通点"
 related: ["agency-failure-factors", "agency-internal-setup", "agency-first-time", "agency-candidate-view"]
 sources:

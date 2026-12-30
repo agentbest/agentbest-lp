@@ -4,7 +4,7 @@ description: "大手と小規模の人材紹介会社の違いは、求人が候
 category: "エージェントの選び方"
 tags: ["人材紹介会社", "大手", "小規模"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "大手と小規模"
 related: ["choose-agency", "choose-specialist", "choose-by-phase", "choose-questions"]
 sources:

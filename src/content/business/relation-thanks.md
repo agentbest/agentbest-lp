@@ -4,7 +4,7 @@ description: "採用が決まったら、承諾直後、入社直後、仕事に
 category: "エージェントの選び方"
 tags: ["人材紹介", "振り返り", "内定承諾"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "決定後の振返り"
 related: ["relation-trust", "relation-kpi", "relation-meeting-regular", "relation-feedback"]
 sources:

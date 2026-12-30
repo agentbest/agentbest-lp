@@ -4,7 +4,7 @@ description: "面接結果を早く返すのは、待つ間に候補者の関心
 category: "選考・内定"
 tags: ["面接", "結果連絡", "選考スピード"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "面接結果の返し方"
 related: ["sel-decline-reasons", "sel-interviewer", "sel-rejection-manners", "sel-hiring-decision"]
 sources:

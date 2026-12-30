@@ -4,7 +4,7 @@ description: "課題・ケース面接・ワークサンプルは、入社後の
 category: "選考・内定"
 tags: ["選考", "ケース面接", "ワークサンプル"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "課題選考の使い方"
 related: ["sel-interview-design", "sel-interview-questions", "sel-structured-interview", "sel-decline-reasons"]
 sources:

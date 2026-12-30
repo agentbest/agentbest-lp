@@ -4,7 +4,7 @@ description: "プロダクトデザイナーの求人票は、1行目に誰が�
 category: "職種別の採用"
 tags: ["プロダクトデザイナー採用", "求人票", "ポートフォリオ"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "誰のどの画面"
 related: ["role-designer-hiring", "role-designer-market", "role-designer-interview", "role-designer-salary"]
 sources:

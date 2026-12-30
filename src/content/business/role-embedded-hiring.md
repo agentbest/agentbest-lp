@@ -4,7 +4,7 @@ description: "組込みエンジニアの採用は、担当する層と製品の
 category: "職種別の採用"
 tags: ["組込みエンジニア採用", "人材紹介", "製造業の採用"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "層と製品段階"
 related: ["role-embedded-market", "role-embedded-interview", "role-embedded-jd", "role-embedded-salary", "role-embedded-onboarding"]
 sources:

@@ -4,7 +4,7 @@ description: "法務の採用は、直近3か月の相談を並べ、社員が�
 category: "職種別の採用"
 tags: ["法務採用", "企業法務", "人材紹介"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "顧問との線引き"
 related: ["role-legal-jd", "role-legal-interview", "role-legal-market", "role-legal-salary", "role-legal-onboarding"]
 sources:

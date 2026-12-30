@@ -4,7 +4,7 @@ description: "M&A担当の候補者は、会社が本当に買うのか、誰が
 category: "職種別の採用"
 tags: ["コーポレートデベロップメント", "採用市場", "中途採用"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "本当に買う会社"
 related: ["role-corp-dev-hiring", "role-corp-dev-jd", "role-corp-dev-salary", "role-corp-dev-interview"]
 sources:

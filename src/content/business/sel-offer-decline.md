@@ -4,7 +4,7 @@ description: "内定辞退は、内定の前に残っている疑問と影響す
 category: "選考・内定"
 tags: ["内定辞退", "内定", "候補者対応"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "内定辞退を防ぐ"
 related: ["sel-offer-meeting", "sel-counter-offer", "sel-competing-offers", "sel-decline-reasons"]
 sources:

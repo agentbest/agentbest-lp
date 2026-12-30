@@ -4,7 +4,7 @@ description: "人材紹介の利点は、採れるまで手数料がかからず
 category: "人材紹介の基本"
 tags: ["人材紹介", "メリット", "採用手法"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "利点と弱点の整理"
 related: ["agency-fit-cases", "agency-myths", "what-is-recruiting-agency", "agency-success-factors"]
 sources:

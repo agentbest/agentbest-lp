@@ -4,7 +4,7 @@ description: "組込みエンジニアの年収は、言語や年齢ではなく
 category: "職種別の採用"
 tags: ["組込みエンジニア採用", "年収", "賃金統計"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "1人で閉じる"
 related: ["role-embedded-hiring", "role-embedded-market", "role-embedded-jd", "role-embedded-interview"]
 sources:

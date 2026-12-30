@@ -4,7 +4,7 @@ description: "EMの求人票は、預けるチーム、EMが決められるこ�
 category: "職種別の採用"
 tags: ["EM採用", "求人票", "エンジニアリングマネージャー"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "権限を表にする"
 related: ["role-em-hiring", "role-em-interview", "role-em-market", "role-em-salary", "role-em-onboarding"]
 sources:

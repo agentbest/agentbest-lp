@@ -4,7 +4,7 @@ description: "フロントエンドの受け入れは、コードを渡す前に
 category: "職種別の採用"
 tags: ["フロントエンド採用", "オンボーディング", "受け入れ"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "部品の地図"
 related: ["role-frontend-hiring", "role-frontend-jd", "role-frontend-interview", "role-frontend-salary"]
 sources:

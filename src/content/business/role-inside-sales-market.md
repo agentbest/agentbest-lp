@@ -4,7 +4,7 @@ description: "インサイドセールスの候補者は、商談に出る営業
 category: "職種別の採用"
 tags: ["インサイドセールス", "採用市場", "営業採用"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "競合は外勤営業"
 related: ["role-inside-sales-hiring", "role-inside-sales-jd", "role-inside-sales-salary", "role-inside-sales-interview"]
 sources:

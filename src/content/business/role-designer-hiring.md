@@ -4,7 +4,7 @@ description: "プロダクトデザイナー採用の最初の判断は、画面
 category: "職種別の採用"
 tags: ["プロダクトデザイナー採用", "人材紹介", "デザイナー"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "どこから任すか"
 related: ["role-designer-market", "role-designer-interview", "role-designer-jd", "role-designer-salary", "role-designer-onboarding"]
 sources:

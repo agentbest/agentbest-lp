@@ -4,7 +4,7 @@ description: "BtoBマーケターの候補者は、自社サイトや資料請�
 category: "職種別の採用"
 tags: ["BtoBマーケター採用", "採用市場", "マーケティング"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "サイトも選考"
 related: ["role-marketing-hiring", "role-marketing-jd", "role-marketing-salary", "role-marketing-interview"]
 sources:

@@ -4,7 +4,7 @@ description: "エージェントとのやり取りはオンラインだけでも
 category: "エージェントの選び方"
 tags: ["人材紹介", "オンライン", "エージェント"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "オンライン依頼"
 related: ["relation-information", "relation-ats", "relation-briefing", "relation-meeting-regular"]
 sources:

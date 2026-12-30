@@ -4,7 +4,7 @@ description: "機械学習エンジニアの受け入れは、新しいモデル
 category: "職種別の採用"
 tags: ["機械学習エンジニア採用", "オンボーディング", "受け入れ"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "まず再公開"
 related: ["role-ml-engineer-hiring", "role-ml-engineer-jd", "role-ml-engineer-interview", "role-ml-engineer-market"]
 sources:

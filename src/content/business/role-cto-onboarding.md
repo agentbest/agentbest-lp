@@ -4,7 +4,7 @@ description: "新任のCTO・VPoEには、直す前に現状を診断し、経�
 category: "職種別の採用"
 tags: ["CTO採用", "VPoE", "オンボーディング"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "まず診断書"
 related: ["role-cto-hiring", "role-cto-jd", "role-cto-interview", "role-cto-market", "role-cto-salary"]
 sources:

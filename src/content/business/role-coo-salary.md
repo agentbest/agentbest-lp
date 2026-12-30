@@ -4,7 +4,7 @@ description: "赤字の事業でも払える年収は、利益を当てにせず
 category: "職種別の採用"
 tags: ["COO", "事業責任者", "年収"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "赤字でも払える"
 related: ["role-coo-hiring", "role-coo-jd", "role-coo-market", "role-coo-onboarding", "fee-theoretical-salary"]
 sources:

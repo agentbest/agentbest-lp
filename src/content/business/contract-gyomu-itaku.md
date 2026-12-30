@@ -4,7 +4,7 @@ description: "業務委託の紹介には年収も入社日もないため、理
 category: "手数料・契約"
 tags: ["業務委託", "フリーランス", "手数料"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "業務委託の手数料"
 related: ["fee-structure", "fee-fixed-vs-rate", "contract-direct-hire", "contract-basics"]
 sources:

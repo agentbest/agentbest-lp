@@ -4,7 +4,7 @@ description: "経理・財務の採用は、日次・月次・年度・資金の
 category: "職種別の採用"
 tags: ["経理採用", "財務採用", "人材紹介"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "どの締めを任すか"
 related: ["role-accounting-jd", "role-accounting-interview", "role-accounting-market", "role-accounting-salary", "role-accounting-onboarding"]
 sources:

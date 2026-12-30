@@ -4,7 +4,7 @@ description: "社長が売ってきた会社の1人目の営業は、社長以�
 category: "状況別の採用"
 tags: ["1人目営業", "営業採用", "スタートアップ採用"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "最初の営業"
 related: ["sit-first-midcareer", "sit-seed", "sit-first-engineer", "sit-series-ab"]
 sources:

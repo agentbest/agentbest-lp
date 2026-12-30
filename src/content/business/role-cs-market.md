@@ -4,7 +4,7 @@ description: "カスタマーサクセスは公的統計に区分がなく、求
 category: "職種別の採用"
 tags: ["カスタマーサクセス採用", "採用市場", "SaaS"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "社数と解約責任"
 related: ["role-cs-hiring", "role-cs-jd", "role-cs-salary", "role-cs-interview"]
 sources:

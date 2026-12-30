@@ -4,7 +4,7 @@ description: "人材紹介（登録型）とサーチ型の違いは、相手が
 category: "人材紹介の基本"
 tags: ["ヘッドハンティング", "サーチ型", "人材紹介"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "紹介とサーチ型"
 related: ["agency-types", "agency-candidate-source", "agency-young-highclass", "agency-timeline"]
 sources:

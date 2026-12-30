@@ -4,7 +4,7 @@ description: "入社直後のPMには、まず判断材料を渡し、本人の�
 category: "職種別の採用"
 tags: ["PM採用", "オンボーディング", "プロジェクトマネージャー"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "渡し方の順番"
 related: ["role-pm-hiring", "role-pm-interview", "role-pm-jd", "role-pm-salary"]
 sources:

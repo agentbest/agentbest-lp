@@ -4,7 +4,7 @@ description: "労務の引き継ぎで漏れやすいのは、手順書にない
 category: "職種別の採用"
 tags: ["労務採用", "オンボーディング", "引き継ぎ"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "例外の一覧"
 related: ["role-labor-hiring", "role-labor-interview", "role-labor-jd", "role-labor-salary"]
 sources:

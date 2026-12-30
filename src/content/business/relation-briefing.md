@@ -4,7 +4,7 @@ description: "求人説明会は、複数名の採用や事業の変化で同じ
 category: "エージェントの選び方"
 tags: ["人材紹介", "説明会", "求人説明"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "求人説明会の開き方"
 related: ["relation-information", "relation-many-agencies", "relation-get-referrals", "relation-onboarding-agency"]
 sources:

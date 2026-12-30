@@ -4,7 +4,7 @@ description: "FDEは顧客に引き合わせる前に、優先順位を決める
 category: "職種別の採用"
 tags: ["FDE採用", "オンボーディング", "フォワードデプロイドエンジニア"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "帰る場所が先"
 related: ["role-fde-hiring", "role-fde-interview", "role-fde-jd", "role-fde-market"]
 sources:

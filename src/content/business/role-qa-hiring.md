@@ -4,7 +4,7 @@ description: "QAエンジニアの採用は、直近の不具合を開発責任�
 category: "職種別の採用"
 tags: ["QAエンジニア採用", "人材紹介", "品質保証"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "手か、やり方か"
 related: ["role-qa-interview", "role-qa-jd", "role-qa-market", "role-qa-salary", "role-qa-onboarding"]
 sources:

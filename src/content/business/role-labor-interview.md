@@ -4,7 +4,7 @@ description: "労務の面接は、できるかどうかではなく、いつも
 category: "職種別の採用"
 tags: ["労務採用", "面接", "職務経歴書"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "違和感に気づく"
 related: ["role-labor-hiring", "role-labor-jd", "role-labor-onboarding", "role-labor-market"]
 sources:

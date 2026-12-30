@@ -4,7 +4,7 @@ description: "選考フローは面接の回数からではなく、入社を決
 category: "求人の依頼"
 tags: ["選考フロー", "面接", "人材紹介"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "選考の流れの決め方"
 related: ["order-evaluation-criteria", "order-how-to", "order-urgent", "order-hearing"]
 sources:

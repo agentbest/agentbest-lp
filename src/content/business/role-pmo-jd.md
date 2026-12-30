@@ -4,7 +4,7 @@ description: "PMOの求人票は、1行目に作業名ではなく、いま決�
 category: "職種別の採用"
 tags: ["PMO採用", "求人票", "業務内容"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "1行目の困り事"
 related: ["role-pmo-hiring", "role-pmo-interview", "role-pmo-market", "role-pmo-onboarding"]
 sources:

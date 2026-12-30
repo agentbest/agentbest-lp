@@ -5,7 +5,7 @@ category: "状況別の採用"
 tags: ["大手出身者", "中途採用", "面接"]
 pubDate: 2026-12-12
 related: ["sit-consulting-alumni", "sit-new-business", "sit-remote-hiring", "sit-boomerang"]
-updated: 2026-12-30
+updated: 2026-12-31
 short: "大手出身者の採用"
 sources:
   - name: "令和7年賃金構造基本統計調査の概況（厚生労働省）"

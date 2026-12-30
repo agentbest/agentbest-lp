@@ -4,7 +4,7 @@ description: "M&Aアドバイザーは最初の成約まで長いため、入社
 category: "職種別の採用"
 tags: ["M&Aアドバイザー", "オンボーディング", "入社後"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "成約より場面"
 related: ["role-ma-advisor-interview", "role-ma-advisor-salary", "role-ma-advisor-hiring", "role-ma-advisor-jd"]
 sources:

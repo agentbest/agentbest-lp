@@ -4,7 +4,7 @@ description: "「代理店50社を担当」の経歴は、本人の売上と代�
 category: "職種別の採用"
 tags: ["パートナーセールス", "面接質問", "代理店営業"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "50社の中身"
 related: ["role-partner-sales-hiring", "role-partner-sales-jd", "role-partner-sales-market", "role-partner-sales-onboarding"]
 sources:

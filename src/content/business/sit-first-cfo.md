@@ -4,7 +4,7 @@ description: "CFOと管理部長のどちらを迎えるかは、社長の困り
 category: "状況別の採用"
 tags: ["CFO採用", "管理部長", "管理部門の採用"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "CFOと管理部長"
 related: ["sit-pre-ipo", "sit-series-ab", "sit-first-hr", "sit-first-midcareer"]
 sources:

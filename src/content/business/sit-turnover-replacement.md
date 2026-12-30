@@ -4,7 +4,7 @@ description: "退職が続いたら、全員分の求人を出す前に、残る
 category: "状況別の採用"
 tags: ["退職", "欠員補充", "中途採用", "組織の立て直し"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "退職が続いた後"
 related: ["sit-boomerang", "sit-ma-pmi", "sit-remote-hiring", "sit-big-company-talent"]
 sources:

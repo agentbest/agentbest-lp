@@ -4,7 +4,7 @@ description: "CRO・営業責任者を募る前に、社長の営業仕事を「
 category: "職種別の採用"
 tags: ["CRO", "営業責任者", "人材紹介"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "社長が手放す"
 related: ["role-cro-jd", "role-cro-interview", "role-cro-market", "role-cro-salary", "role-cro-onboarding"]
 sources:

@@ -4,7 +4,7 @@ description: "スカウトと人材紹介の併用で大切なのは、候補者
 category: "採用手法の比較"
 tags: ["スカウト", "人材紹介", "併用"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "スカウトと紹介の併用"
 related: ["cmp-switch-to-scout", "cmp-ad-plus-agency", "cmp-portfolio", "cmp-in-house-recruiter"]
 sources:

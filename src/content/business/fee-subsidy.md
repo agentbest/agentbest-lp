@@ -4,7 +4,7 @@ description: "人材紹介で採用しても、対象になりうる国の助成
 category: "手数料・契約"
 tags: ["助成金", "中途採用", "採用費", "人材紹介"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "助成金と紹介"
 related: ["fee-budget", "fee-cost-compare", "fee-structure", "agency-small-company"]
 sources:

@@ -4,7 +4,7 @@ description: "組込みエンジニアの受け入れは、入社初日か数日
 category: "職種別の採用"
 tags: ["組込みエンジニア採用", "オンボーディング", "受け入れ準備"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "初日に実機"
 related: ["role-embedded-hiring", "role-embedded-interview", "role-embedded-jd", "role-embedded-salary"]
 sources:

@@ -4,7 +4,7 @@ description: "広報を迎える前に、会社の決定と事故の情報が誰
 category: "職種別の採用"
 tags: ["広報採用", "オンボーディング", "PR"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "情報の通り道"
 related: ["role-pr-hiring", "role-pr-jd", "role-pr-interview", "role-pr-salary", "role-pr-market"]
 sources:

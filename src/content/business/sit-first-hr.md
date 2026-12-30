@@ -4,7 +4,7 @@ description: "社内に人事を分かる人がいない会社は、1人目を�
 category: "状況別の採用"
 tags: ["1人目人事", "人事採用", "スタートアップ採用"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "最初の人事"
 related: ["sit-first-midcareer", "sit-series-ab", "sit-first-cfo", "sit-pre-ipo"]
 sources:

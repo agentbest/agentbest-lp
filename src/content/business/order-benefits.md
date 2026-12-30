@@ -4,7 +4,7 @@ description: "福利厚生の欄は、制度名を並べるより、対象・金
 category: "求人の依頼"
 tags: ["求人票", "福利厚生", "手当"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "手当の書き方"
 related: ["order-salary-range", "order-attractiveness", "order-remote-work", "order-job-description"]
 sources:

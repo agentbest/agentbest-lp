@@ -4,7 +4,7 @@ description: "内部監査の候補者を説得するのは、直近の指摘が
 category: "職種別の採用"
 tags: ["内部監査", "採用市場", "管理部門の採用"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "指摘のその後"
 related: ["role-internal-audit-hiring", "role-internal-audit-jd", "role-internal-audit-salary", "role-internal-audit-interview"]
 sources:

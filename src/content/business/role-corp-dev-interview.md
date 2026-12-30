@@ -4,7 +4,7 @@ description: "M&A担当の面接では、買った件数より、見送りを提
 category: "職種別の採用"
 tags: ["コーポレートデベロップメント", "面接", "職務経歴書"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "見送れる人か"
 related: ["role-corp-dev-hiring", "role-corp-dev-jd", "role-corp-dev-onboarding", "role-corp-dev-market"]
 sources:

@@ -4,7 +4,7 @@ description: "営業責任者の着任前に、社長が権限の移る日を社
 category: "職種別の採用"
 tags: ["CRO", "営業責任者", "オンボーディング"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "決めるのは誰"
 related: ["role-cro-hiring", "role-cro-interview", "role-cro-jd", "role-cro-salary", "sel-onboarding"]
 sources:

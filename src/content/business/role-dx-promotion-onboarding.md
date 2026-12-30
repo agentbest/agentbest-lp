@@ -4,7 +4,7 @@ description: "DX推進担当を相談係にしないために、入社日まで�
 category: "職種別の採用"
 tags: ["DX推進担当", "オンボーディング", "中途入社"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "相談係にしない"
 related: ["role-dx-promotion-hiring", "role-dx-promotion-market", "role-dx-promotion-interview", "role-dx-promotion-jd", "role-dx-promotion-salary"]
 sources:

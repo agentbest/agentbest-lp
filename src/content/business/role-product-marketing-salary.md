@@ -4,7 +4,7 @@ description: "PMMのMはマネージャーの意味ですが、管理職とは�
 category: "職種別の採用"
 tags: ["プロダクトマーケター採用", "年収", "PMM"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "肩書きと等級"
 related: ["role-product-marketing-hiring", "role-product-marketing-jd", "role-product-marketing-interview", "role-product-marketing-market"]
 sources:

@@ -4,7 +4,7 @@ description: "紹介手数料が浮く分は、採用担当の年収の根拠に
 category: "職種別の採用"
 tags: ["採用担当の採用", "年収", "歩合"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "手数料の計算"
 related: ["role-recruiter-hiring", "role-recruiter-jd", "role-recruiter-market", "role-recruiter-interview"]
 sources:

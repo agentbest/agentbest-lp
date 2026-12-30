@@ -4,7 +4,7 @@ description: "入社後の道筋は、役職の階段より、任される仕事
 category: "求人の依頼"
 tags: ["キャリアパス", "求人票", "面接"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "入社後の道の伝え方"
 related: ["order-attractiveness", "order-new-position", "order-team-info", "order-ceo-message"]
 sources:

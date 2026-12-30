@@ -4,7 +4,7 @@ description: "人材紹介向けの求人票は、候補者に見せる面と担
 category: "求人の依頼"
 tags: ["求人票", "人材紹介", "書き方"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "求人票の書き方"
 related: ["order-must-want", "order-why-hiring", "order-salary-range", "order-team-info", "order-attractiveness"]
 sources:

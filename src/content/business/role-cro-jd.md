@@ -4,7 +4,7 @@ description: "営業責任者の求人票には、任せる数字、責任者が
 category: "職種別の採用"
 tags: ["CRO", "営業責任者", "求人票"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "誰が決めるか"
 related: ["role-cro-hiring", "role-cro-market", "role-cro-interview", "role-cro-salary", "order-confidential"]
 sources:

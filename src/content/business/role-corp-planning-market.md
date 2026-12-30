@@ -4,7 +4,7 @@ description: "経営企画の採用は応募の数より、計画が実際に使
 category: "職種別の採用"
 tags: ["経営企画", "採用市場", "中途採用"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "計画は使われるか"
 related: ["role-corp-planning-hiring", "role-corp-planning-interview", "role-corp-planning-jd", "role-corp-planning-salary", "role-corp-planning-onboarding"]
 sources:

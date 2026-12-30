@@ -4,7 +4,7 @@ description: "経験者のITコンサルタントも、入社直後は社内の�
 category: "職種別の採用"
 tags: ["ITコンサルタント採用", "オンボーディング", "受け入れ"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "同席から始める"
 related: ["role-it-consultant-hiring", "role-it-consultant-interview", "role-it-consultant-jd", "sel-onboarding"]
 sources:

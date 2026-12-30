@@ -4,7 +4,7 @@ description: "事業開発の募集は、新規事業・提携・新市場・出
 category: "職種別の採用"
 tags: ["事業開発採用", "BizDev", "人材紹介"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "どの事業開発か"
 related: ["role-bizdev-jd", "role-bizdev-interview", "role-bizdev-market", "role-bizdev-salary", "role-bizdev-onboarding"]
 sources:

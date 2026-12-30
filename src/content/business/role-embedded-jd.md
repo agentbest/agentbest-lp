@@ -4,7 +4,7 @@ description: "製品名を出せない組込みエンジニアの求人票は、
 category: "職種別の採用"
 tags: ["組込みエンジニア採用", "求人票", "必須条件"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "仕様表の5行"
 related: ["role-embedded-hiring", "role-embedded-interview", "role-embedded-market", "role-embedded-salary"]
 sources:

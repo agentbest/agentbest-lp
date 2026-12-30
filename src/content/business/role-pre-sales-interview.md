@@ -4,7 +4,7 @@ description: "プリセールスの面接は、話のうまさより「できま
 category: "職種別の採用"
 tags: ["プリセールス採用", "セールスエンジニア", "面接質問"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "できませんの力"
 related: ["role-pre-sales-hiring", "role-pre-sales-jd", "role-pre-sales-onboarding", "role-pre-sales-market"]
 sources:

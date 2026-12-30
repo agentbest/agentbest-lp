@@ -4,7 +4,7 @@ description: "選考が遅いと、他社の結果に間に合う人しか紹介
 category: "エージェントの選び方"
 tags: ["人材紹介", "選考スピード", "選考プロセス"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "選考の速さ"
 related: ["relation-priority", "relation-ats", "relation-ng-behaviors", "relation-no-referrals"]
 sources:

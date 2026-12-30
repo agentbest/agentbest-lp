@@ -4,7 +4,7 @@ description: "ヘッドハンティング会社に頼むのは、待っても会
 category: "採用手法の比較"
 tags: ["ヘッドハンティング", "サーチ型", "経営人材"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "サーチを頼む判断"
 related: ["cmp-when-scout", "cmp-alumni-network", "cmp-freelance", "cmp-when-ad"]
 sources:

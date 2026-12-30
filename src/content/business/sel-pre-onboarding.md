@@ -4,7 +4,7 @@ description: "承諾から入社まで、連絡の予定を1枚にして渡し�
 category: "選考・内定"
 tags: ["内定者フォロー", "入社準備", "中途採用"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "入社までの連絡予定"
 related: ["sel-join-date", "sel-onboarding", "sel-offer-decline", "sel-counter-offer"]
 sources:

@@ -4,7 +4,7 @@ description: "人材紹介の基本契約は、原則として電子契約で結
 category: "手数料・契約"
 tags: ["人材紹介", "電子契約", "契約書"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "電子契約の可否"
 related: ["contract-basics", "contract-template-points", "contract-term", "fee-invoice"]
 sources:

@@ -4,7 +4,7 @@ description: "中途採用の入社日は、承諾時の希望日と、現職と
 category: "選考・内定"
 tags: ["入社日", "退職交渉", "内定承諾"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "入社日の決め方"
 related: ["sel-pre-onboarding", "sel-counter-offer", "sel-acceptance-deadline", "sel-offer-meeting"]
 sources:

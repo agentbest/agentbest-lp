@@ -4,7 +4,7 @@ description: "インフラ担当の受け入れでは、見る・変える・当
 category: "職種別の採用"
 tags: ["インフラエンジニア採用", "SRE", "オンボーディング"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "権限を渡す順"
 related: ["role-infra-engineer-hiring", "role-infra-engineer-interview", "role-infra-engineer-jd", "role-infra-engineer-salary"]
 sources:

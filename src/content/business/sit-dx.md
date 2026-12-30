@@ -5,7 +5,7 @@ category: "状況別の採用"
 tags: ["DX人材", "業務改革", "中途採用"]
 pubDate: 2026-12-12
 related: ["sit-ai-talent", "sit-consulting-alumni", "sit-new-business", "sit-foreign-talent"]
-updated: 2026-12-30
+updated: 2026-12-31
 short: "DX人材の採り方"
 sources:
   - name: "DX動向2026（情報処理推進機構）"

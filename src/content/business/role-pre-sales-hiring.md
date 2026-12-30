@@ -4,7 +4,7 @@ description: "開発責任者が商談に呼ばれ続けるなら、募集の前
 category: "職種別の採用"
 tags: ["プリセールス採用", "セールスエンジニア", "人材紹介"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "商談の記録"
 related: ["role-pre-sales-jd", "role-pre-sales-interview", "role-pre-sales-market", "role-pre-sales-salary", "role-pre-sales-onboarding"]
 sources:

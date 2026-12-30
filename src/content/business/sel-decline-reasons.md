@@ -4,7 +4,7 @@ description: "選考辞退を減らすには、言われた理由より先に、
 category: "選考・内定"
 tags: ["選考辞退", "面接", "候補者対応"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "選考辞退の防止"
 related: ["sel-feedback-speed", "sel-attract", "sel-interview-design", "sel-offer-decline"]
 sources:

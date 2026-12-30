@@ -4,7 +4,7 @@ description: "人材紹介の統計では、令和6年度の法務の職業は�
 category: "職種別の採用"
 tags: ["法務採用", "採用市場", "企業法務"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "6つの関心事"
 related: ["role-legal-hiring", "role-legal-jd", "role-legal-salary", "role-legal-interview"]
 sources:

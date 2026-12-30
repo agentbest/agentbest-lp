@@ -4,7 +4,7 @@ description: "シリーズA・Bの採用拡大期は、求人を増やす前に�
 category: "状況別の採用"
 tags: ["シリーズA", "採用計画", "スタートアップ採用"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "急拡大期の採用"
 related: ["sit-seed", "sit-first-hr", "sit-first-cfo", "sit-pre-ipo"]
 sources:

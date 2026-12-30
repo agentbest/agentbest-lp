@@ -4,7 +4,7 @@ description: "人材紹介の請求書は、契約書が定める起点の日（
 category: "手数料・契約"
 tags: ["人材紹介", "請求書", "支払期限"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "請求書と支払期限"
 related: ["fee-structure", "fee-theoretical-salary", "fee-budget", "contract-basics", "fee-refund"]
 sources:

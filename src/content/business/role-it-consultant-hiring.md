@@ -4,7 +4,7 @@ description: "ITコンサルタントの採用は、構想・選定、導入・�
 category: "職種別の採用"
 tags: ["ITコンサルタント採用", "人材紹介", "求人の依頼"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "どの決断か"
 related: ["role-it-consultant-market", "role-it-consultant-interview", "role-it-consultant-jd", "role-it-consultant-salary", "role-it-consultant-onboarding"]
 sources:

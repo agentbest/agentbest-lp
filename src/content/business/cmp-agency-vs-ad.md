@@ -4,7 +4,7 @@ description: "人材紹介と求人広告の違いは、候補者が自分で求
 category: "採用手法の比較"
 tags: ["人材紹介", "求人広告", "採用手法"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "広告との使い分け"
 related: ["cmp-agency-vs-scout", "cmp-cost-time", "cmp-mix", "cmp-when-agency"]
 sources:

@@ -4,7 +4,7 @@ description: "BtoBマーケターの求人票は、最初の3行で使う人・�
 category: "職種別の採用"
 tags: ["BtoBマーケター採用", "求人票", "マーケティング"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "最初の3行"
 related: ["role-marketing-hiring", "role-marketing-market", "role-marketing-interview", "role-marketing-salary"]
 sources:

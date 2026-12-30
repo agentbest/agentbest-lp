@@ -4,7 +4,7 @@ description: "パートナーセールスの入社直後は、挨拶回りより
 category: "職種別の採用"
 tags: ["パートナーセールス", "オンボーディング", "代理店営業"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "まず3社"
 related: ["role-partner-sales-hiring", "role-partner-sales-jd", "role-partner-sales-interview", "role-partner-sales-salary"]
 sources:

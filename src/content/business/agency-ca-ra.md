@@ -4,7 +4,7 @@ description: "RAは企業を、CAは求職者を担当する人です。分業�
 category: "人材紹介の基本"
 tags: ["RA", "CA", "人材紹介会社"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "RAとCAの違い"
 related: ["agency-one-person", "how-agency-works", "agency-types", "agency-glossary"]
 sources:

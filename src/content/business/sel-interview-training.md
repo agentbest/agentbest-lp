@@ -4,7 +4,7 @@ description: "初めて面接をする社員の練習は、説明を短くして
 category: "選考・内定"
 tags: ["面接官", "トレーニング", "面接"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "面接官の練習"
 related: ["sel-interviewer", "sel-unconscious-bias", "sel-structured-interview", "sel-interview-questions"]
 sources:

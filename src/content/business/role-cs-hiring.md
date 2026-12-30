@@ -4,7 +4,7 @@ description: "カスタマーサクセスの採用は、直近の解約や減額
 category: "職種別の採用"
 tags: ["カスタマーサクセス採用", "SaaS", "人材紹介"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "解約から決める"
 related: ["role-cs-jd", "role-cs-interview", "role-cs-market", "role-cs-salary", "role-cs-onboarding"]
 sources:

@@ -4,7 +4,7 @@ description: "データエンジニアの受け入れは、動いている処理
 category: "職種別の採用"
 tags: ["データエンジニア採用", "オンボーディング", "データ基盤"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "処理の台帳"
 related: ["role-data-engineer-hiring", "role-data-engineer-jd", "role-data-engineer-interview", "role-data-engineer-salary"]
 sources:

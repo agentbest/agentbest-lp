@@ -4,7 +4,7 @@ description: "地方企業が都市部の人を採るときは、まず移り住
 category: "状況別の採用"
 tags: ["地方採用", "中途採用", "リモートワーク"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "地方企業の採用"
 related: ["sit-sme", "sit-unknown-company", "sit-low-salary", "sit-executive"]
 sources:

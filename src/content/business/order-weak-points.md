@@ -4,7 +4,7 @@ description: "求人の弱みは、事実、理由、会社の対応を組にし
 category: "求人の依頼"
 tags: ["求人票", "候補者対応", "人材紹介"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "弱みの伝え方"
 related: ["order-attractiveness", "order-salary-range", "order-team-info", "order-hearing"]
 sources:

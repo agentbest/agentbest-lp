@@ -4,7 +4,7 @@ description: "募集・採用の年齢制限は原則できず、例外は省令
 category: "求人の依頼"
 tags: ["年齢制限", "求人票", "法律", "採用条件"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "年齢条件の書き方"
 related: ["order-gender", "order-must-want", "order-persona", "order-job-description", "order-hearing"]
 sources:

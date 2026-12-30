@@ -4,7 +4,7 @@ description: "PMI担当は入社初日から2社に慣れる必要がありま�
 category: "職種別の採用"
 tags: ["PMI", "オンボーディング", "M&A"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "2つの会社"
 related: ["role-pmi-hiring", "role-pmi-interview", "role-pmi-salary", "role-pmi-jd"]
 sources:

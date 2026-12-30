@@ -4,7 +4,7 @@ description: "事業開発の年収は、会社を代表して約束できる範
 category: "職種別の採用"
 tags: ["事業開発採用", "BizDev", "年収"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "売上ゼロの賞与"
 related: ["role-bizdev-hiring", "role-bizdev-market", "role-bizdev-jd", "role-bizdev-onboarding"]
 sources:

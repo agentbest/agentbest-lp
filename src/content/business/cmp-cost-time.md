@@ -4,7 +4,7 @@ description: "採用手法の費用は金額の大小だけでなく、いつ払
 category: "採用手法の比較"
 tags: ["採用費用", "採用手法", "採用計画"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "費用と手間の比べ方"
 related: ["cmp-mix", "cmp-when-agency", "cmp-agency-vs-rpo", "cmp-agency-vs-ad"]
 sources:

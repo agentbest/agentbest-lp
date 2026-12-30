@@ -4,7 +4,7 @@ description: "EMの面接は、考え方より、言いにくいことをどう�
 category: "職種別の採用"
 tags: ["EM採用", "面接", "エンジニアリングマネージャー"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "10名の中身"
 related: ["role-em-hiring", "role-em-jd", "role-em-market", "role-em-salary", "role-em-onboarding"]
 sources:

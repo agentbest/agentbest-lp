@@ -4,7 +4,7 @@ description: "事業開発の面接は、分からない状態で何を確かめ
 category: "職種別の採用"
 tags: ["事業開発採用", "BizDev", "面接質問"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "何を確かめたか"
 related: ["role-bizdev-hiring", "role-bizdev-jd", "role-bizdev-onboarding", "role-bizdev-salary"]
 sources:

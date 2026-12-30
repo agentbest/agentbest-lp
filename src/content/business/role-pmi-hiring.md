@@ -4,7 +4,7 @@ description: "PMI担当は、統合の事務局長、領域の担当、買収先
 category: "職種別の採用"
 tags: ["PMI", "人材紹介", "M&A"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "3つの席"
 related: ["role-pmi-jd", "role-pmi-interview", "role-pmi-market", "role-pmi-salary", "role-pmi-onboarding"]
 sources:

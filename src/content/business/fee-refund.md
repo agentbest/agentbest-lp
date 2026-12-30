@@ -4,7 +4,7 @@ description: "返金規定は、紹介で入社した人が一定期間内に退
 category: "手数料・契約"
 tags: ["返金規定", "早期退職", "人材紹介", "契約書"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "返金規定の読み方"
 related: ["fee-refund-reasons", "fee-structure", "fee-invoice", "contract-basics", "contract-term"]
 sources:

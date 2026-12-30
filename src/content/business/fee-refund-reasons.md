@@ -4,7 +4,7 @@ description: "人材紹介の返金規定が使えるかは、退職の理由を
 category: "手数料・契約"
 tags: ["返金規定", "退職理由", "契約書"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "返金と退職理由"
 related: ["fee-refund", "contract-basics", "contract-template-points", "contract-term"]
 sources:

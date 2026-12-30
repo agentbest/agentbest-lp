@@ -4,7 +4,7 @@ description: "COOの求人票は「社長の右腕」「経営全般」を外し
 category: "職種別の採用"
 tags: ["COO", "事業責任者", "求人票"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "右腕の中身"
 related: ["role-coo-hiring", "role-coo-market", "role-coo-interview", "role-coo-salary", "order-ceo-message"]
 sources:

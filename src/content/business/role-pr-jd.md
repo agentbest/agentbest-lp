@@ -4,7 +4,7 @@ description: "広報の求人票は、入社して最初に外へ出すものを
 category: "職種別の採用"
 tags: ["広報採用", "求人票", "PR"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "最初の発信"
 related: ["role-pr-hiring", "role-pr-interview", "role-pr-market", "role-pr-salary", "role-pr-onboarding"]
 sources:

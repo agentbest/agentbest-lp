@@ -4,7 +4,7 @@ description: "外国籍の方を紹介で採る会社は、任せる業務が在
 category: "手数料・契約"
 tags: ["外国籍採用", "在留資格", "契約", "届出"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "外国籍の紹介採用"
 related: ["agency-law-basics", "contract-offer-letter", "contract-template-points", "order-gender", "sel-labor-conditions"]
 sources:

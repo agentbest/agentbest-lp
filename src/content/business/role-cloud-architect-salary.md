@@ -4,7 +4,7 @@ description: "設計が終わった後に払うのは、やり直しにくい選
 category: "職種別の採用"
 tags: ["クラウドアーキテクト採用", "年収", "等級"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "選択の重さ"
 related: ["role-cloud-architect-hiring", "role-cloud-architect-interview", "role-cloud-architect-market", "role-cloud-architect-jd"]
 sources:

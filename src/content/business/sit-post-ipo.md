@@ -4,7 +4,7 @@ description: "上場後の中途採用で変わるのは、会社の見られ方
 category: "状況別の採用"
 tags: ["上場企業の採用", "採用戦略", "中途採用"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "上場後の採用"
 related: ["sit-pre-ipo", "sit-series-ab", "sit-first-cfo", "sit-first-hr"]
 sources:

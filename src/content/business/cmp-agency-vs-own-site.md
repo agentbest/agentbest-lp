@@ -4,7 +4,7 @@ description: "人材紹介は会社を知らない人に仕事を伝える役、
 category: "採用手法の比較"
 tags: ["採用サイト", "人材紹介", "採用広報"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "採用サイトと紹介"
 related: ["cmp-agency-vs-sns", "cmp-agency-vs-ad", "cmp-mix", "cmp-cost-time"]
 sources:

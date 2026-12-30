@@ -4,7 +4,7 @@ description: "約束の数だけに歩合を払うと、営業が使えない約
 category: "職種別の採用"
 tags: ["インサイドセールス", "年収", "インセンティブ"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "何に払うか"
 related: ["role-inside-sales-hiring", "role-inside-sales-market", "role-inside-sales-jd", "role-inside-sales-onboarding"]
 sources:

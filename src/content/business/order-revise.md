@@ -4,7 +4,7 @@ description: "応募や推薦の反応がない求人は、年収を上げる前
 category: "求人の依頼"
 tags: ["求人票", "見直し", "人材紹介"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "求人票の直し方"
 related: ["order-job-description", "order-examples-good", "order-weak-points", "order-update", "order-must-want"]
 sources:

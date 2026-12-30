@@ -4,7 +4,7 @@ description: "SaaS営業の立ち上がりは、受注額より本人が育て�
 category: "職種別の採用"
 tags: ["SaaS営業", "オンボーディング", "入社後"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "受注より先の数字"
 related: ["role-saas-sales-interview", "role-saas-sales-hiring", "role-saas-sales-salary", "role-saas-sales-jd"]
 sources:

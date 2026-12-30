@@ -4,7 +4,7 @@ description: "似た職種の採用が来年も続くなら社内に専任を置
 category: "採用手法の比較"
 tags: ["社内リクルーター", "採用体制", "人材紹介"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "専任か外部か"
 related: ["cmp-switch-to-scout", "cmp-portfolio", "cmp-switch-to-agency", "cmp-scout-plus-agency"]
 sources:

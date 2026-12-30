@@ -4,7 +4,7 @@ description: "募集背景は「なぜ、いま、この人が要るのか」に
 category: "求人の依頼"
 tags: ["募集背景", "求人票", "例文"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "募集背景の書き方"
 related: ["order-replacement", "order-new-position", "order-job-description", "order-confidential", "order-weak-points"]
 sources:

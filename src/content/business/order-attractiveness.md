@@ -4,7 +4,7 @@ description: "求人の魅力は業界一の長所ではなく、特定の人に
 category: "求人の依頼"
 tags: ["求人票", "求人の魅力", "採用広報"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "魅力の掘り出し方"
 related: ["order-weak-points", "order-team-info", "order-why-hiring", "order-job-description"]
 sources:

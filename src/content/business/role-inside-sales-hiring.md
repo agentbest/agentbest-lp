@@ -4,7 +4,7 @@ description: "インサイドセールスを募集する前に、反響・開拓
 category: "職種別の採用"
 tags: ["インサイドセールス", "営業採用", "人材紹介"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "相手は何件"
 related: ["role-inside-sales-jd", "role-inside-sales-interview", "role-inside-sales-market", "role-inside-sales-salary", "role-inside-sales-onboarding"]
 sources:

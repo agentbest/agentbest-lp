@@ -4,7 +4,7 @@ description: "少人数のエージェントは、担当者の得意分野が求
 category: "エージェントの選び方"
 tags: ["人材紹介", "小規模エージェント", "選び方"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "小規模への依頼"
 related: ["choose-big-vs-small", "choose-specialist", "choose-questions", "relation-exclusive-deal", "choose-red-flags"]
 sources:

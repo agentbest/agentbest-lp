@@ -4,7 +4,7 @@ description: "フルリモートの採用は、募集の前に出社の定義と
 category: "状況別の採用"
 tags: ["フルリモート", "中途採用", "オンライン選考"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "フルリモート採用"
 related: ["sit-foreign-talent", "sit-ai-talent", "sit-boomerang", "sit-turnover-replacement"]
 sources:

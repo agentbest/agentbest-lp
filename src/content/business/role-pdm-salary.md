@@ -4,7 +4,7 @@ description: "PdMの年収を決めるときは、企画系と技術系のどち
 category: "職種別の採用"
 tags: ["PdM採用", "年収", "プロダクトマネージャー"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "どの給与表か"
 related: ["role-pdm-hiring", "role-pdm-market", "role-pdm-interview", "role-pdm-jd"]
 sources:

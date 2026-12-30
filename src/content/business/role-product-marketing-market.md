@@ -4,7 +4,7 @@ description: "プロダクトマーケターは会社ごとに呼び名が違う
 category: "職種別の採用"
 tags: ["プロダクトマーケター採用", "採用市場", "PMM"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "呼び名がバラバラ"
 related: ["role-product-marketing-hiring", "role-product-marketing-jd", "role-product-marketing-salary", "role-product-marketing-interview"]
 sources:

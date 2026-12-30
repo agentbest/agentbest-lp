@@ -4,7 +4,7 @@ description: "営業職の新規求人倍率や紹介入社の離職率の読み
 category: "職種別の採用"
 tags: ["フィールドセールス", "採用市場", "営業採用"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "地域の説明"
 related: ["role-field-sales-hiring", "role-field-sales-jd", "role-field-sales-salary", "role-field-sales-onboarding"]
 sources:

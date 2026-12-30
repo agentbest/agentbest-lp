@@ -4,7 +4,7 @@ description: "複数の職種を募集するときは、困り具合ではなく
 category: "求人の依頼"
 tags: ["採用計画", "人材紹介", "優先順位"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "募集の優先順位"
 related: ["order-how-to", "order-urgent", "order-new-position", "order-update"]
 sources:

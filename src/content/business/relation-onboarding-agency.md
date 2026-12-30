@@ -4,7 +4,7 @@ description: "新しいエージェントとの最初の1か月は、推薦の�
 category: "エージェントの選び方"
 tags: ["人材紹介", "エージェント", "依頼の進め方"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "最初の1か月"
 related: ["choose-questions", "relation-feedback", "relation-no-referrals", "relation-review", "relation-meeting-regular"]
 sources:

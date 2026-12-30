@@ -4,7 +4,7 @@ description: "IRの面接で見るのは話のうまさではなく、答えて�
 category: "職種別の採用"
 tags: ["IR採用", "面接", "質問例"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "言えないを言う"
 related: ["role-ir-hiring", "role-ir-jd", "role-ir-market", "role-ir-salary", "role-ir-onboarding"]
 sources:

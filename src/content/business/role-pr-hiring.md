@@ -4,7 +4,7 @@ description: "広報を募集する前に、外に話せる題材を10個、裏�
 category: "職種別の採用"
 tags: ["広報採用", "PR", "人材紹介"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "話せること10個"
 related: ["role-pr-jd", "role-pr-interview", "role-pr-market", "role-pr-salary", "role-pr-onboarding"]
 sources:

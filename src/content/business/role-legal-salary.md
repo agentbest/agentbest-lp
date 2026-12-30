@@ -4,7 +4,7 @@ description: "賃金統計の「法務従事者」は弁護士などの法律専
 category: "職種別の採用"
 tags: ["法務採用", "年収", "企業法務"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "その統計は別物"
 related: ["role-legal-hiring", "role-legal-market", "role-legal-jd", "role-legal-interview"]
 sources:

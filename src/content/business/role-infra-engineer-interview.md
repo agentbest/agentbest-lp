@@ -4,7 +4,7 @@ description: "インフラの面接では、手順を実行した人と設計し
 category: "職種別の採用"
 tags: ["インフラエンジニア採用", "SRE", "面接の質問"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "戻し方を聞く"
 related: ["role-infra-engineer-hiring", "role-infra-engineer-jd", "role-infra-engineer-market", "role-infra-engineer-onboarding"]
 sources:

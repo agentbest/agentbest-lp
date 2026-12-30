@@ -4,7 +4,7 @@ description: "面接の思い込みは、気をつけるだけでは減りませ
 category: "選考・内定"
 tags: ["面接", "バイアス", "評価"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "面接の思い込み対策"
 related: ["sel-structured-interview", "sel-interview-training", "sel-hiring-decision", "sel-document-points"]
 sources:

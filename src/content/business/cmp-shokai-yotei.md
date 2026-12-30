@@ -4,7 +4,7 @@ description: "紹介予定派遣は、社員としての採用を予定して最
 category: "採用手法の比較"
 tags: ["紹介予定派遣", "人材派遣", "試用期間"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "紹介予定派遣とは"
 related: ["cmp-temp-staff", "cmp-freelance", "cmp-hellowork", "cmp-when-ad"]
 sources:

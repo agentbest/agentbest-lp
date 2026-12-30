@@ -4,7 +4,7 @@ description: "内定を他社と比べられたら、条件を足す前に候補
 category: "選考・内定"
 tags: ["内定", "オファー", "他社比較"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "他社と比較中"
 related: ["sel-offer-meeting", "sel-salary-negotiation", "sel-acceptance-deadline", "sel-offer-decline"]
 sources:

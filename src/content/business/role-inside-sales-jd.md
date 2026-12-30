@@ -4,7 +4,7 @@ description: "インサイドセールスの求人票は、職種名のすぐ後
 category: "職種別の採用"
 tags: ["インサイドセールス", "求人票", "必須条件"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "誰から誰へ"
 related: ["role-inside-sales-hiring", "role-inside-sales-market", "role-inside-sales-interview", "role-inside-sales-salary"]
 sources:

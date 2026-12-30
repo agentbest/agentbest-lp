@@ -4,7 +4,7 @@ description: "DX推進担当の求人票には、担当しない仕事の欄を�
 category: "職種別の採用"
 tags: ["DX推進担当", "求人票", "必須条件"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "担当しない仕事"
 related: ["role-dx-promotion-hiring", "role-dx-promotion-market", "role-dx-promotion-interview", "role-dx-promotion-salary", "role-dx-promotion-onboarding"]
 sources:

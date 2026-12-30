@@ -4,7 +4,7 @@ description: "初回は、求人を伝えるだけでなく依頼先を見極め
 category: "エージェントの選び方"
 tags: ["エージェント", "打ち合わせ", "質問例"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "初回の8質問"
 related: ["choose-agency", "choose-red-flags", "choose-specialist", "choose-by-role"]
 sources:

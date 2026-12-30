@@ -4,7 +4,7 @@ description: "人材紹介からスカウトに比重を移してよいのは、
 category: "採用手法の比較"
 tags: ["スカウト", "人材紹介", "採用の内製化"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "スカウト移行"
 related: ["cmp-scout-plus-agency", "cmp-in-house-recruiter", "cmp-switch-to-agency", "cmp-portfolio"]
 sources:

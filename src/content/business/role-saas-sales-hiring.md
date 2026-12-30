@@ -4,7 +4,7 @@ description: "SaaS営業の採用は、商談の前・最中・契約後のど�
 category: "職種別の採用"
 tags: ["SaaS営業", "法人営業", "人材紹介"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "詰まりはどこか"
 related: ["role-saas-sales-jd", "role-saas-sales-interview", "role-saas-sales-market", "role-saas-sales-salary", "role-saas-sales-onboarding"]
 sources:

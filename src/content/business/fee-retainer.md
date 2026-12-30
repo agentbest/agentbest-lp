@@ -4,7 +4,7 @@ description: "着手金型は、採用が決まる前に費用の一部を払い
 category: "手数料・契約"
 tags: ["着手金", "リテイナー", "人材紹介", "契約"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "着手金型とは"
 related: ["fee-structure", "fee-fixed-vs-rate", "fee-negotiation", "contract-basics", "contract-term"]
 sources:

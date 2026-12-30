@@ -4,7 +4,7 @@ description: "人材紹介会社を総合型・特化型・ハイクラス型・
 category: "人材紹介の基本"
 tags: ["人材紹介会社", "特化型", "ハイクラス"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "紹介会社の型"
 related: ["agency-vs-headhunter", "agency-ca-ra", "agency-how-many", "agency-one-person"]
 sources:

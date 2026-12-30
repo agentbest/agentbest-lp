@@ -4,7 +4,7 @@ description: "EMがテックリードより低くても、任せる決定の重�
 category: "職種別の採用"
 tags: ["EM採用", "年収", "エンジニアリングマネージャー"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "TLとの逆転"
 related: ["role-em-hiring", "role-em-market", "role-em-interview", "role-em-jd", "role-em-onboarding"]
 sources:

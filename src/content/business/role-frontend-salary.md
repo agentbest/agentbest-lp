@@ -4,7 +4,7 @@ description: "画面担当を一段下の等級にする根拠はありません
 category: "職種別の採用"
 tags: ["フロントエンド採用", "年収", "賃金統計"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "画面の重さ"
 related: ["role-frontend-hiring", "role-frontend-interview", "role-frontend-jd", "role-frontend-market"]
 sources:

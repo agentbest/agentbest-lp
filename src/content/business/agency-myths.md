@@ -4,7 +4,7 @@ description: "「高い」「質が低い」「丸投げできる」は、どれ
 category: "人材紹介の基本"
 tags: ["人材紹介", "費用対効果", "推薦の質"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "紹介の3つの誤解"
 related: ["agency-merit-demerit", "agency-failure-factors", "agency-how-many", "agency-internal-setup"]
 sources:

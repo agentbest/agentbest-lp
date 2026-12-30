@@ -4,7 +4,7 @@ description: "内部監査の担当者の求人票は、冒頭の3行だけで�
 category: "職種別の採用"
 tags: ["内部監査", "求人票", "応募条件"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "報告先を書く"
 related: ["role-internal-audit-hiring", "role-internal-audit-interview", "role-internal-audit-market", "role-internal-audit-salary"]
 sources:

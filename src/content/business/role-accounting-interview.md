@@ -4,7 +4,7 @@ description: "経理の面接は、合わない残高に気づき、処理を止
 category: "職種別の採用"
 tags: ["経理採用", "面接", "職務経歴書"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "残高の追い方"
 related: ["role-accounting-hiring", "role-accounting-jd", "role-accounting-onboarding", "role-accounting-market"]
 sources:

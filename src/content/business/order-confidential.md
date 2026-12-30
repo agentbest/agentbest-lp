@@ -4,7 +4,7 @@ description: "非公開の求人は、何を、誰に、いつまで伏せるか
 category: "求人の依頼"
 tags: ["非公開求人", "人材紹介", "守秘"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "極秘の求人依頼"
 related: ["order-how-to", "order-new-position", "order-replacement", "order-hearing"]
 sources:

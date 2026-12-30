@@ -4,7 +4,7 @@ description: "経理の求人票は「業務全般」を月初から順の仕事
 category: "職種別の採用"
 tags: ["経理採用", "求人票", "必須条件"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "月の流れで書く"
 related: ["role-accounting-hiring", "role-accounting-interview", "role-accounting-salary", "role-accounting-market"]
 sources:

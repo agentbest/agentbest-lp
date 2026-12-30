@@ -4,7 +4,7 @@ description: "前職調査は、本人の同意なしに前の会社や知人へ
 category: "選考・内定"
 tags: ["前職調査", "身元調査", "個人情報", "経歴確認"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "前職調査の可否"
 related: ["sel-reference-check", "sel-ng-questions", "sel-document-points", "sel-health-check", "sel-interview-questions"]
 sources:

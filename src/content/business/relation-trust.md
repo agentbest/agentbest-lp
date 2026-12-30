@@ -4,7 +4,7 @@ description: "紹介会社との信頼は、言ったことがそのとおりに
 category: "エージェントの選び方"
 tags: ["人材紹介", "信頼関係", "エージェント管理"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "信頼関係の作り方"
 related: ["relation-ng-behaviors", "relation-thanks", "relation-priority", "relation-exclusive-deal"]
 sources:

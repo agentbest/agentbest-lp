@@ -4,7 +4,7 @@ description: "労働条件の明示は、募集するとき、最初に示した
 category: "選考・内定"
 tags: ["労働条件", "労働条件通知書", "求人票", "内定"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "労働条件の明示"
 related: ["sel-offer-design", "sel-offer-meeting", "sel-health-check", "contract-offer-letter", "order-job-description"]
 sources:

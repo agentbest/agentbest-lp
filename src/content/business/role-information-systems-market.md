@@ -4,7 +4,7 @@ description: "社内SEの候補者には、人数の答えで終わらせず、2
 category: "職種別の採用"
 tags: ["社内SE採用", "情報システム", "採用市場"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "1人情シス"
 related: ["role-information-systems-hiring", "role-information-systems-jd", "role-information-systems-interview", "role-information-systems-salary"]
 sources:

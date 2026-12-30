@@ -4,7 +4,7 @@ description: "中途採用の人物像は、年齢や性格のプロフィール
 category: "求人の依頼"
 tags: ["ペルソナ", "人物像", "採用要件"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "人物像の決め方"
 related: ["order-must-want", "order-hearing", "order-job-description", "order-team-info", "order-new-position"]
 sources:

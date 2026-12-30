@@ -4,7 +4,7 @@ description: "組込みエンジニアの面接は、たまに出る不具合な
 category: "職種別の採用"
 tags: ["組込みエンジニア採用", "面接", "職務経歴書"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "不具合の追い方"
 related: ["role-embedded-hiring", "role-embedded-jd", "role-embedded-market", "role-embedded-onboarding"]
 sources:

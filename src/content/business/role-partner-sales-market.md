@@ -4,7 +4,7 @@ description: "直販と案件が重なったときの決め方と決める人を
 category: "職種別の採用"
 tags: ["パートナーセールス", "採用市場", "代理店営業"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "直販との線引き"
 related: ["role-partner-sales-hiring", "role-partner-sales-jd", "role-partner-sales-salary", "role-partner-sales-interview"]
 sources:

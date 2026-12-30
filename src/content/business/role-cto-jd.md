@@ -4,7 +4,7 @@ description: "CTO・VPoEの求人票は、肩書きを1つに絞り、入社後�
 category: "職種別の採用"
 tags: ["CTO採用", "VPoE", "求人票"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "1枚に1席"
 related: ["role-cto-hiring", "role-cto-interview", "role-cto-market", "role-cto-salary"]
 sources:

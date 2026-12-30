@@ -4,7 +4,7 @@ description: "カスタマーサクセスには公的な賃金の区分がない
 category: "職種別の採用"
 tags: ["カスタマーサクセス採用", "年収", "賃金制度"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "契約の重さ"
 related: ["role-cs-hiring", "role-cs-market", "role-cs-jd", "role-cs-interview"]
 sources:

@@ -4,7 +4,7 @@ description: "DX推進担当の面接では、入れた製品の数ではなく�
 category: "職種別の採用"
 tags: ["DX推進担当", "面接", "質問例"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "終わらせたか"
 related: ["role-dx-promotion-hiring", "role-dx-promotion-jd", "role-dx-promotion-market", "role-dx-promotion-salary", "role-dx-promotion-onboarding"]
 sources:

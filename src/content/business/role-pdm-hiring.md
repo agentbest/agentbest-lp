@@ -4,7 +4,7 @@ description: "PdMの採用は、いま誰が何を作るかを決めているか
 category: "職種別の採用"
 tags: ["PdM採用", "プロダクトマネージャー", "人材紹介"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "誰が決めてるか"
 related: ["role-pdm-jd", "role-pdm-interview", "role-pdm-market", "role-pdm-salary", "role-pdm-onboarding"]
 sources:

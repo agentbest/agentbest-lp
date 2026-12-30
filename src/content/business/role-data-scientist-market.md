@@ -4,7 +4,7 @@ description: "データサイエンティストは公的統計で見えない職
 category: "職種別の採用"
 tags: ["データサイエンティスト採用", "採用市場", "中途採用"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "データの実情"
 related: ["role-data-scientist-hiring", "role-data-scientist-jd", "role-data-scientist-salary", "role-data-scientist-interview"]
 sources:

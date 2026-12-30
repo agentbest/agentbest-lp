@@ -4,7 +4,7 @@ description: "BtoBマーケターを採る前に、問い合わせから受注�
 category: "職種別の採用"
 tags: ["BtoBマーケター採用", "マーケティング", "人材紹介"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "細い場所はどこ"
 related: ["role-marketing-jd", "role-marketing-interview", "role-marketing-market", "role-marketing-salary", "role-marketing-onboarding"]
 sources:

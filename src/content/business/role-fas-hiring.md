@@ -4,7 +4,7 @@ description: "FASの採用は、財務調査、価値の算定、再生などの
 category: "職種別の採用"
 tags: ["FAS", "財務アドバイザリー", "人材紹介", "財務デューデリジェンス"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "足りない役割"
 related: ["role-fas-jd", "role-fas-interview", "role-fas-market", "role-fas-salary", "role-fas-onboarding"]
 sources:

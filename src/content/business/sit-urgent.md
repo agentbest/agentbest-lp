@@ -4,7 +4,7 @@ description: "1か月以内の採用は、まず目標を内定の承諾に置�
 category: "状況別の採用"
 tags: ["急ぎの採用", "選考スピード", "採用計画"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "1か月で採る"
 related: ["sit-mass", "sit-executive", "sit-sme", "sit-career-change"]
 sources:

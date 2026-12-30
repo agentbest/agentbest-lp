@@ -5,7 +5,7 @@ category: "エージェントの選び方"
 tags: ["人材紹介", "エージェント管理", "採用業務"]
 pubDate: 2026-12-12
 related: ["relation-ats", "relation-agency-count-trend", "relation-review", "relation-kpi", "relation-exclusive-deal"]
-updated: 2026-12-30
+updated: 2026-12-31
 short: "依頼先の管理"
 sources:
   - name: "職業安定法（e-Gov法令検索）"

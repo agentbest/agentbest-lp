@@ -4,7 +4,7 @@ description: "経営企画の採用は、決算月を起点にした1年の予�
 category: "職種別の採用"
 tags: ["経営企画", "採用要件", "人材紹介"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "年間予定表"
 related: ["role-corp-planning-jd", "role-corp-planning-interview", "role-corp-planning-market", "role-corp-planning-salary", "role-corp-planning-onboarding"]
 sources:

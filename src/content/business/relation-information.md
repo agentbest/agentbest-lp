@@ -5,7 +5,7 @@ category: "エージェントの選び方"
 tags: ["人材紹介", "情報共有", "守秘義務"]
 pubDate: 2026-12-12
 related: ["relation-briefing", "relation-get-referrals", "relation-trust", "relation-onboarding-agency"]
-updated: 2026-12-30
+updated: 2026-12-31
 short: "情報の仕分け"
 sources:
   - name: "職業安定法（e-Gov法令検索）"

@@ -4,7 +4,7 @@ description: "人材紹介は、条件に合う人が少なく、1人の影響�
 category: "人材紹介の基本"
 tags: ["人材紹介", "採用手法", "採用計画"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "向き不向き"
 related: ["agency-merit-demerit", "agency-first-time", "agency-small-company", "agency-startup"]
 sources:

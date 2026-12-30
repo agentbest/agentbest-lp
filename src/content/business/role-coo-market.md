@@ -4,7 +4,7 @@ description: "COO候補は資金や株主の事情まで調べて会社を選び
 category: "職種別の採用"
 tags: ["COO", "事業責任者", "採用市場"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "会社の裏側"
 related: ["role-coo-hiring", "role-coo-jd", "role-coo-interview", "role-coo-salary", "role-coo-onboarding"]
 sources:

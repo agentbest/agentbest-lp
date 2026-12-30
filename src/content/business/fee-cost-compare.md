@@ -4,7 +4,7 @@ description: "人材紹介、求人広告、スカウトは、料金表ではな
 category: "手数料・契約"
 tags: ["採用単価", "求人広告", "スカウト", "人材紹介"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "1人あたりの費用"
 related: ["fee-structure", "fee-budget", "fee-fixed-vs-rate", "fee-negotiation"]
 sources:

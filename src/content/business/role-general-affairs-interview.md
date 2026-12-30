@@ -4,7 +4,7 @@ description: "総務の面接は、経歴書の「総務全般」を発注・期
 category: "職種別の採用"
 tags: ["総務採用", "面接", "職務経歴書"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "発注・期日・例外"
 related: ["role-general-affairs-hiring", "role-general-affairs-jd", "role-general-affairs-onboarding", "role-general-affairs-salary"]
 sources:

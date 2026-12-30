@@ -4,7 +4,7 @@ description: "事業開発の入社直後は、誰に連絡してよいか、何
 category: "職種別の採用"
 tags: ["事業開発採用", "BizDev", "オンボーディング"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "外に出る許可"
 related: ["role-bizdev-hiring", "role-bizdev-interview", "role-bizdev-jd", "role-bizdev-salary", "sel-onboarding"]
 sources:

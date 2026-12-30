@@ -4,7 +4,7 @@ description: "推薦が集まる求人票は、紹介会社の担当者が人を
 category: "求人の依頼"
 tags: ["求人票", "人材紹介", "推薦"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "集まる求人票"
 related: ["order-job-description", "order-must-want", "order-why-hiring", "order-examples-bad", "order-checklist"]
 sources:

@@ -4,7 +4,7 @@ description: "引き止めへの備えの中心は、条件の上乗せではな
 category: "選考・内定"
 tags: ["カウンターオファー", "内定", "退職交渉"]
 pubDate: 2026-12-12
-updated: 2026-12-30
+updated: 2026-12-31
 short: "引き止め対策"
 related: ["sel-offer-decline", "sel-join-date", "sel-pre-onboarding", "sel-acceptance-deadline"]
 sources:
