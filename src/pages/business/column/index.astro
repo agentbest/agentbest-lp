@@ -19,6 +19,7 @@ const FIRST = `
   role-web-engineer-hiring role-pm-hiring role-consultant-hiring role-ma-advisor-hiring role-saas-sales-hiring role-accounting-hiring
   sit-first-midcareer sit-first-engineer sit-first-cfo sit-seed sit-unknown-company sit-urgent
   cmp-agency-vs-scout cmp-agency-vs-ad cmp-agency-vs-referral cmp-agency-vs-rpo cmp-mix cmp-cost-time
+  mkt-midcareer-trend mkt-job-openings-ratio mkt-salary-rise mkt-law-changes mkt-ai-impact mkt-next-year
 `.trim().split(/\s+/);
 const rank = (s: string) => (FIRST.includes(s) ? FIRST.indexOf(s) : 999);
 const top6 = (list: typeof posts) => [...list].sort((a, b) => rank(a.slug) - rank(b.slug)).slice(0, 6);

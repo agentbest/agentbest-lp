@@ -1,11 +1,11 @@
 ---
-/* 企業さま向けコラムの分類ページ。職種別だけは職種ごとにまとめて並べる */
+/* 企業さま向けコラムの分類ページ。職種別は職種ごと、状況別は成長段階と業界ごとにまとめて並べる */
 import { getCollection } from 'astro:content';
 import Layout from '../../../../layouts/Layout.astro';
 import Header from '../../../../components/Header.astro';
 import FooterSites from '../../../../components/FooterSites.astro';
 import ColumnCards from '../../../../components/ColumnCards.astro';
-import { BUSINESS_CATEGORIES, ROLE_GROUPS, ROLE_KINDS } from '../../../../lib/businessColumn';
+import { BUSINESS_CATEGORIES, ROLE_GROUPS, ROLE_KINDS, INDUSTRIES, INDUSTRY_KINDS, INDUSTRY_JOBS, PHASES, PHASE_JOBS } from '../../../../lib/businessColumn';
 
 export async function getStaticPaths() {
   const all = await getCollection('business');
@@ -15,12 +15,26 @@ export async function getStaticPaths() {
 const { cat, posts } = Astro.props;
 const sorted = [...posts].sort((a, b) => b.data.pubDate.getTime() - a.data.pubDate.getTime() || a.slug.localeCompare(b.slug));
 const bySlug = new Map(posts.map((p) => [p.slug, p]));
-const groups = cat.slug !== 'roles' ? [] : ROLE_GROUPS.map((g) => ({
-  name: g.name,
-  jobs: g.jobs.map(([key, label]) => ({ key, label, posts: ROLE_KINDS.map((k) => bySlug.get(`role-${key}-${k}`)).filter((p) => p !== undefined) })).filter((j) => j.posts.length > 0),
-}));
-const used = new Set(groups.flatMap((g) => g.jobs.flatMap((j) => j.posts.map((p) => p.slug))));
-const rest = sorted.filter((p) => !used.has(p.slug));
+const pick = (slugs: string[]) => slugs.map((s) => bySlug.get(s)).filter((p) => p !== undefined);
+const make = (name: string, jobs: [string, string][], slugs: (key: string) => string[]) => ({
+  name, jobs: jobs.map(([key, label]) => ({ key, label, posts: pick(slugs(key)) })).filter((j) => j.posts.length > 0),
+});
+const grouped = (cat.slug === 'roles' ? [
+  ...ROLE_GROUPS.map((g) => make(g.name, g.jobs, (key) => ROLE_KINDS.map((k) => `role-${key}-${k}`))),
+  make('業界別に見る職種', INDUSTRIES.map(([k, l]) => [`ind-${k}`, `${l}の職種別の採用`]), (key) => INDUSTRY_JOBS.map((j) => `${key}-${j}`)),
+] : cat.slug === 'situations' ? [
+  make('会社の成長段階', PHASES.map(([k, l]) => [`phase-${k}`, `${l}の採用`]), (key) => PHASE_JOBS.map((j) => `${key}-${j}`)),
+  make('業界', INDUSTRIES.map(([k, l]) => [`ind-${k}`, `${l}の採用`]), (key) => INDUSTRY_KINDS.map((k) => `${key}-${k}`)),
+] : cat.slug === 'compare' ? [
+  make('職種ごとの採用経路', ROLE_GROUPS.map((g, i) => [`route-${i + 1}`, `${g.name}の採用経路`]), (key) => ROLE_GROUPS[Number(key.slice(6)) - 1].jobs.map(([j]) => `role-${j}-channel`)),
+] : []).filter((g) => g.jobs.length > 0);
+const used = new Set(grouped.flatMap((g) => g.jobs.flatMap((j) => j.posts.map((p) => p.slug))));
+const others = sorted.filter((p) => !used.has(p.slug));
+// 状況別と手法の比較は、まとまりに入らない記事を先頭に見出し付きで置く
+const LEAD: Record<string, [string, string]> = { situations: ['採用の状況', 'よくある採用の状況'], compare: ['手法の比較', '採用手法の比べ方'] };
+const lead = LEAD[cat.slug] && others.length > 0 ? [{ name: LEAD[cat.slug][0], jobs: [{ key: 'cases', label: LEAD[cat.slug][1], posts: others }] }] : [];
+const groups = [...lead, ...grouped];
+const rest = lead.length > 0 ? [] : others;
 const SITE = 'https://www.agent-best.net';
 const title = `${cat.name}のコラム（${posts.length}本）｜採用ご担当者さま向け｜エージェントベスト`;
 const description = `${cat.lead}中途採用を進める企業さま向けに、${cat.name}の記事を${posts.length}本まとめています。`;
@@ -55,7 +69,7 @@ const crumbLd = {
         {rest.length > 0 && <ColumnCards posts={rest} />}
         <nav class="bg-other" aria-label="ほかの分類">
           <b>ほかの分類</b>
-          {BUSINESS_CATEGORIES.filter((c) => c.slug !== cat.slug && c.slug !== 'market').map((c) => <a href={`/business/column/category/${c.slug}/`}>{c.name}</a>)}
+          {BUSINESS_CATEGORIES.filter((c) => c.slug !== cat.slug).map((c) => <a href={`/business/column/category/${c.slug}/`}>{c.name}</a>)}
         </nav>
       </div>
     </section>

@@ -8,8 +8,8 @@ updated: 2026-12-31
 short: "探すか進めるか"
 related: ["role-corp-dev-jd", "role-corp-dev-interview", "role-corp-dev-market", "role-corp-dev-salary", "role-corp-dev-onboarding"]
 sources:
-  - name: "中小企業庁「中小M&Aガイドライン（第3版）」"
-    url: "https://www.chusho.meti.go.jp/zaimu/shoukei/download/m_and_a_guideline.pdf"
+  - name: "中小企業庁「中小M&Aガイドライン（第3版）」（2024年8月）"
+    url: "https://www.chusho.meti.go.jp/zaimu/shoukei/m_and_a_guideline.html"
   - name: "中小企業庁「中小PMIガイドライン」"
     url: "https://www.chusho.meti.go.jp/zaimu/shoukei/download/pmi_guideline.pdf"
   - name: "経済産業省「スタートアップM&Aガイダンス」"
