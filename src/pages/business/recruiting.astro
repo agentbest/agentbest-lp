@@ -93,10 +93,10 @@ const faqs = [
 ];
 
 
-/* 企業向けコラム（/business/column/）の新着。0本のあいだは節ごと出さない */
-const columns = (await getCollection('business'))
-  .sort((a, b) => b.data.pubDate.getTime() - a.data.pubDate.getTime())
-  .slice(0, 6);
+/* 企業向けコラム（/business/column/）から、相談の前に読まれる話題を1本ずつ。0本のあいだは節ごと出さない */
+const COLUMN_PICKS = ['agency-first-time', 'fee-market', 'cmp-agency-vs-scout', 'order-job-description', 'sel-document-points', 'role-security-hiring'];
+const allColumns = await getCollection('business');
+const columns = COLUMN_PICKS.flatMap((s) => allColumns.filter((c) => c.slug === s));
 
 const title = '人材紹介のご依頼（採用企業さま向け）｜IT・スタートアップ・M&A・コンサル｜株式会社エージェントベスト';
 const description =

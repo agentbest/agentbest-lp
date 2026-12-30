@@ -64,6 +64,16 @@ function readNews() {
 
 const ARTICLES = readArticles();
 const NEWS = readNews();
+// 企業さま向けコラム（/business/column/）。updated（中身を直した日）があればそれ、無ければ公開日
+const COLUMN_DIR = new URL('./src/content/business/', import.meta.url);
+const COLUMN_LASTMOD = new Map();
+for (const f of fs.readdirSync(COLUMN_DIR)) {
+  if (!f.endsWith('.md')) continue;
+  const head = fs.readFileSync(new URL(f, COLUMN_DIR), 'utf-8').slice(0, 2000);
+  const d = new Date((/^updated:\s*(\S+)/m.exec(head) || /^pubDate:\s*(\S+)/m.exec(head) || [])[1]);
+  if (!Number.isNaN(d.getTime())) COLUMN_LASTMOD.set(f.slice(0, -3), d);
+}
+const COLUMN_NEWEST = COLUMN_LASTMOD.size ? new Date(Math.max(...[...COLUMN_LASTMOD.values()].map((d) => d.getTime()))) : null;
 const BUILT_AT = new Date();
 
 // 先付けの日付が紛れ込んだ場合の保険。未来の lastmod はサイトマップとして不正なので頭打ちにする。
@@ -136,7 +146,12 @@ export default defineConfig({
         // /cases 配下（トップ・パターン・事例詳細）はまとめて生成日
         const isCases = item.url.includes('/cases/');
 
+        // コラムの記事はその記事の日、一覧と分類はコラム全体の最新日
+        const col = /\/business\/column\/(?:([^/]+)\/)?/.exec(item.url);
+        const colDate = col && (COLUMN_LASTMOD.get(col[1]) || COLUMN_NEWEST);
+
         const d =
+          colDate ||
           (item.url.includes('/cases/guide/') && CASE_GUIDES_LASTMOD) ||
           (isCases && CASES_LASTMOD) ||
           (newsSlug && NEWS_LASTMOD.get(newsSlug)) ||

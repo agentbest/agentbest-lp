@@ -5,9 +5,23 @@ import { getCollection } from 'astro:content';
 import Layout from '../../../layouts/Layout.astro';
 import Header from '../../../components/Header.astro';
 import FooterSites from '../../../components/FooterSites.astro';
+import ColumnCards from '../../../components/ColumnCards.astro';
 import { BUSINESS_CATEGORIES } from '../../../lib/businessColumn';
 
-const posts = (await getCollection('business')).sort((a, b) => b.data.pubDate.getTime() - a.data.pubDate.getTime());
+const posts = (await getCollection('business')).sort((a, b) => b.data.pubDate.getTime() - a.data.pubDate.getTime() || a.slug.localeCompare(b.slug));
+// 分類ごとに6本だけ出し、残りは分類のページへ。最初に読むとよい記事を先に置く
+const FIRST = `
+  agency-first-time what-is-recruiting-agency how-agency-works agency-merit-demerit agency-timeline agency-check-before-contract
+  fee-market fee-structure fee-refund contract-basics fee-budget contract-direct-hire
+  choose-agency choose-questions choose-red-flags relation-no-referrals relation-briefing agency-how-many
+  order-how-to order-job-description order-must-want order-salary-range order-hearing order-revise
+  sel-ng-questions sel-document-points sel-interview-design sel-offer-meeting sel-offer-decline sel-feedback-speed
+  role-web-engineer-hiring role-pm-hiring role-consultant-hiring role-ma-advisor-hiring role-saas-sales-hiring role-accounting-hiring
+  sit-first-midcareer sit-first-engineer sit-first-cfo sit-seed sit-unknown-company sit-urgent
+  cmp-agency-vs-scout cmp-agency-vs-ad cmp-agency-vs-referral cmp-agency-vs-rpo cmp-mix cmp-cost-time
+`.trim().split(/\s+/);
+const rank = (s: string) => (FIRST.includes(s) ? FIRST.indexOf(s) : 999);
+const top6 = (list: typeof posts) => [...list].sort((a, b) => rank(a.slug) - rank(b.slug)).slice(0, 6);
 const groups = BUSINESS_CATEGORIES.map((c) => ({ ...c, posts: posts.filter((p) => p.data.category === c.name) })).filter((g) => g.posts.length > 0);
 
 const title = '採用ご担当者さま向けコラム｜人材紹介の使い方・中途採用の進め方｜株式会社エージェントベスト';
@@ -22,6 +36,12 @@ const description = '人材紹介の仕組みや手数料、エージェント�
         <span class="eyebrow">Column for Companies</span>
         <h1>採用ご担当者さま向けコラム</h1>
         <p class="bc-lead">人材紹介の使い方と、中途採用の進め方をまとめています。転職をお考えの方向けの記事は<a href="https://jobs.agent-best.net/media/">転職メディア</a>へ。</p>
+        <form class="bc-search" id="bc-search" role="search" onsubmit="return false">
+          <label for="bc-q">コラムを探す</label>
+          <input id="bc-q" type="search" placeholder="例：手数料、面接、エンジニア" autocomplete="off" />
+          <p id="bc-count" aria-live="polite"></p>
+          <ul id="bc-result"></ul>
+        </form>
         <nav class="bc-cats" aria-label="カテゴリ">
           {groups.map((g) => <a href={`#${g.slug}`}>{g.name}（{g.posts.length}）</a>)}
         </nav>
@@ -37,11 +57,8 @@ const description = '人材紹介の仕組みや手数料、エージェント�
         <div class="wrap">
           <h2>{g.name}</h2>
           <p class="bc-glead">{g.lead}</p>
-          <ul class="bc-list">
-            {g.posts.map((p) => (
-              <li><a href={`/business/column/${p.slug}/`}>{p.data.title}</a></li>
-            ))}
-          </ul>
+          <ColumnCards posts={top6(g.posts)} />
+          {g.posts.length > 6 && <p class="bc-more"><a href={`/business/column/category/${g.slug}/`}>{g.name}の記事をすべて見る（{g.posts.length}本）→</a></p>}
         </div>
       </section>
     ))}
@@ -50,7 +67,7 @@ const description = '人材紹介の仕組みや手数料、エージェント�
       <div class="wrap">
         <h2>人材紹介のご依頼・ご相談</h2>
         <p>IT・スタートアップ・M&amp;A・コンサルティングの4領域で、当社が面談した候補者をご紹介します。</p>
-        <a class="btn" href="/business/recruiting/">人材紹介について見る <span class="arrow" aria-hidden="true">→</span></a>
+        <a class="btn btn--on-dark" href="/business/recruiting/">人材紹介について見る <span class="arrow" aria-hidden="true">→</span></a>
       </div>
     </section>
   </main>
@@ -74,11 +91,16 @@ const description = '人材紹介の仕組みや手数料、エージェント�
     .bc-group:nth-of-type(even) { background: var(--paper-deep); }
     .bc-group h2 { font-size: clamp(1.3rem, 3vw, 1.7rem); letter-spacing: 0.04em; }
     .bc-glead { color: var(--slate); margin-top: 0.6rem; font-size: 0.92rem; }
-    .bc-list { list-style: none; padding: 0; margin: 1.4rem 0 0; display: grid; grid-template-columns: 1fr 1fr; gap: 0 2rem; }
-    @media (max-width: 720px) { .bc-list { grid-template-columns: 1fr; } }
-    .bc-list li { border-bottom: 1px solid var(--hairline); }
-    .bc-list a { display: block; padding: 0.9rem 0.2rem; line-height: 1.7; font-weight: 600; }
-    .bc-list a:hover { color: var(--teal); }
+    .bc-more { margin-top: 1.6rem; }
+    .bc-more a { color: var(--teal); text-decoration: underline; text-underline-offset: 3px; font-weight: 600; }
+    .bc-search { margin-top: 1.8rem; max-width: 640px; }
+    .bc-search label { display: block; font-weight: 700; font-size: 0.9rem; margin-bottom: 0.5rem; }
+    .bc-search input { width: 100%; padding: 0.8rem 1rem; font: inherit; font-size: 1rem; background: #fff; color: var(--ink); border: 1px solid var(--slate-mute); border-radius: 3px; }
+    #bc-count { margin-top: 0.7rem; font-size: 0.86rem; color: var(--slate); }
+    #bc-result { list-style: none; padding: 0; margin: 0.4rem 0 0; }
+    #bc-result :global(li) { border-bottom: 1px solid var(--hairline); }
+    #bc-result :global(a) { display: block; padding: 0.7rem 0.2rem; line-height: 1.7; font-weight: 600; }
+    #bc-result :global(small) { display: block; font-weight: 400; color: var(--slate); font-size: 0.78rem; }
     .bc-cta { background: var(--ink); color: var(--paper); text-align: center; }
     .bc-cta p { margin: 1rem 0 1.6rem; color: #AEB6C2; line-height: 1.9; }
     .site-footer { background: var(--ink); color: var(--paper); padding-top: clamp(40px, 6vw, 64px); border-top: 1px solid var(--hairline-on-dark); }
@@ -88,3 +110,28 @@ const description = '人材紹介の仕組みや手数料、エージェント�
     .footer-base small { color: var(--slate-mute); letter-spacing: 0.06em; }
   </style>
 </Layout>
+
+<script>
+  // 入力した言葉を全部含む記事を、題名・分類・タグから探す（一覧は最初の入力のときに1回だけ読む）
+  const q = document.getElementById('bc-q') as HTMLInputElement;
+  const out = document.getElementById('bc-result')!;
+  const cnt = document.getElementById('bc-count')!;
+  const norm = (s: string) => s.normalize('NFKC').toLowerCase();
+  let rows: Promise<{ r: string[]; k: string }[]> | null = null;
+  const load = () => (rows ??= fetch('/business/column/list.json').then((x) => x.json()).then((d: string[][]) => d.map((r) => ({ r, k: norm(r.join(' ')) }))).catch((e) => { rows = null; throw e; }));
+  const run = async () => {
+    const words = norm(q.value).split(/\s+/).filter(Boolean);
+    if (!words.length) { out.replaceChildren(); cnt.textContent = ''; return; }
+    const before = q.value;
+    let all;
+    try { all = await load(); } catch { cnt.textContent = '一覧を読み込めませんでした。時間をおいてお試しください。'; return; }
+    if (q.value !== before) return;
+    const hit = all.filter((x) => words.every((w) => x.k.includes(w)));
+    cnt.textContent = hit.length ? `${hit.length}本見つかりました${hit.length > 20 ? '（先頭の20本を表示）' : ''}` : '見つかりませんでした。短い言葉でお試しください。';
+    out.replaceChildren(...hit.slice(0, 20).map(({ r }) => {
+      const li = document.createElement('li'), a = document.createElement('a'), s = document.createElement('small');
+      a.href = `/business/column/${r[0]}/`; a.textContent = r[1]; s.textContent = r[2]; a.append(s); li.append(a); return li;
+    }));
+  };
+  q.addEventListener('input', run);
+</script>

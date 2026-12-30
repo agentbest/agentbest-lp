@@ -1,0 +1,29 @@
+---
+/* 企業さま向けコラムの一覧で使う、アイキャッチ付きの記事カード */
+import { eyeOf } from '../lib/businessColumn';
+interface Props { posts: { slug: string; data: { title: string } }[] }
+const { posts } = Astro.props;
+---
+<ul class="cc-list">
+  {posts.map((p) => (
+    <li>
+      <a href={`/business/column/${p.slug}/`}>
+        <img src={eyeOf(p.slug)} alt="" width="1200" height="630" loading="lazy" decoding="async" />
+        <span>{p.data.title}</span>
+      </a>
+    </li>
+  ))}
+</ul>
+<style>
+  .cc-list { list-style: none; padding: 0; margin: 1.4rem 0 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.8rem 1.4rem; }
+  .cc-list img { display: block; width: 100%; height: auto; border: 1px solid var(--hairline); border-radius: 3px; }
+  .cc-list span { display: block; margin-top: 0.7rem; line-height: 1.7; font-weight: 600; font-size: 0.95rem; }
+  .cc-list a:hover span { color: var(--teal); }
+  @media (max-width: 900px) { .cc-list { grid-template-columns: 1fr 1fr; } }
+  @media (max-width: 560px) {
+    .cc-list { grid-template-columns: 1fr; gap: 0; }
+    .cc-list a { display: flex; gap: 0.9rem; align-items: center; padding: 0.8rem 0; border-bottom: 1px solid var(--hairline); }
+    .cc-list img { width: 116px; flex: none; }
+    .cc-list span { margin: 0; font-size: 0.9rem; }
+  }
+</style>

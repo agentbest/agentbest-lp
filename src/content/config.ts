@@ -47,6 +47,8 @@ const business = defineCollection({
     ]),
     tags: z.array(z.string()).default([]),
     pubDate: z.date(),
+    updated: z.date().optional(), // 中身を直した日。無ければ公開日だけ出す
+    short: z.string().optional(), // 一覧の画像に入れる短い言葉
     related: z.array(z.string()).optional(),
     sources: z.array(z.object({ name: z.string(), url: z.string().optional() })).optional(),
   }),

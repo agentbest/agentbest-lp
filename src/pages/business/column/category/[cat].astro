@@ -1,0 +1,99 @@
+---
+/* 企業さま向けコラムの分類ページ。職種別だけは職種ごとにまとめて並べる */
+import { getCollection } from 'astro:content';
+import Layout from '../../../../layouts/Layout.astro';
+import Header from '../../../../components/Header.astro';
+import FooterSites from '../../../../components/FooterSites.astro';
+import ColumnCards from '../../../../components/ColumnCards.astro';
+import { BUSINESS_CATEGORIES, ROLE_GROUPS, ROLE_KINDS } from '../../../../lib/businessColumn';
+
+export async function getStaticPaths() {
+  const all = await getCollection('business');
+  return BUSINESS_CATEGORIES.map((c) => ({ params: { cat: c.slug }, props: { cat: c, posts: all.filter((p) => p.data.category === c.name) } }))
+    .filter((x) => x.props.posts.length > 0);
+}
+const { cat, posts } = Astro.props;
+const sorted = [...posts].sort((a, b) => b.data.pubDate.getTime() - a.data.pubDate.getTime() || a.slug.localeCompare(b.slug));
+const bySlug = new Map(posts.map((p) => [p.slug, p]));
+const groups = cat.slug !== 'roles' ? [] : ROLE_GROUPS.map((g) => ({
+  name: g.name,
+  jobs: g.jobs.map(([key, label]) => ({ key, label, posts: ROLE_KINDS.map((k) => bySlug.get(`role-${key}-${k}`)).filter((p) => p !== undefined) })).filter((j) => j.posts.length > 0),
+}));
+const used = new Set(groups.flatMap((g) => g.jobs.flatMap((j) => j.posts.map((p) => p.slug))));
+const rest = sorted.filter((p) => !used.has(p.slug));
+const SITE = 'https://www.agent-best.net';
+const title = `${cat.name}のコラム（${posts.length}本）｜採用ご担当者さま向け｜エージェントベスト`;
+const description = `${cat.lead}中途採用を進める企業さま向けに、${cat.name}の記事を${posts.length}本まとめています。`;
+const crumbLd = {
+  '@context': 'https://schema.org', '@type': 'BreadcrumbList',
+  itemListElement: [
+    { '@type': 'ListItem', position: 1, name: '採用ご担当者さまへ', item: `${SITE}/business/` },
+    { '@type': 'ListItem', position: 2, name: 'コラム', item: `${SITE}/business/column/` },
+    { '@type': 'ListItem', position: 3, name: cat.name, item: `${SITE}/business/column/category/${cat.slug}/` },
+  ],
+};
+---
+<Layout title={title} description={description}>
+  <script type="application/ld+json" is:inline set:html={JSON.stringify(crumbLd)} />
+  <Header />
+  <main class="bg">
+    <section class="bg-hero">
+      <div class="wrap">
+        <p class="bg-crumb"><a href="/business/">採用ご担当者さまへ</a> ／ <a href="/business/column/">コラム</a> ／ {cat.name}</p>
+        <h1>{cat.name}</h1>
+        <p class="bg-lead">{cat.lead}</p>
+        {groups.map((g) => (
+          <p class="bg-jobs"><b>{g.name}</b>{g.jobs.map((j) => <a href={`#${j.key}`}>{j.label}</a>)}</p>
+        ))}
+      </div>
+    </section>
+    <section class="section bg-body">
+      <div class="wrap">
+        {groups.flatMap((g) => g.jobs).map((j) => (
+          <section id={j.key} class="bg-job"><h2>{j.label}</h2><ColumnCards posts={j.posts} /></section>
+        ))}
+        {rest.length > 0 && <ColumnCards posts={rest} />}
+        <nav class="bg-other" aria-label="ほかの分類">
+          <b>ほかの分類</b>
+          {BUSINESS_CATEGORIES.filter((c) => c.slug !== cat.slug && c.slug !== 'market').map((c) => <a href={`/business/column/category/${c.slug}/`}>{c.name}</a>)}
+        </nav>
+      </div>
+    </section>
+    <section class="section bc-cta">
+      <div class="wrap">
+        <h2>人材紹介のご依頼・ご相談</h2>
+        <p>IT・スタートアップ・M&amp;A・コンサルティングの4領域で、当社が面談した候補者をご紹介します。</p>
+        <a class="btn btn--on-dark" href="/business/recruiting/">人材紹介について見る <span class="arrow" aria-hidden="true">→</span></a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <p class="footer-meta">株式会社エージェントベスト　有料職業紹介事業 許可番号 13-ユ-316964<br />東京都港区六本木4-8-7　嶋田ビル5階</p>
+      <FooterSites />
+    </div>
+    <div class="wrap footer-base"><small>&copy; {new Date().getFullYear()} Agent Best Inc.</small></div>
+  </footer>
+
+  <style>
+    .bg-hero { padding-block: clamp(48px, 7vw, 84px) clamp(20px, 3vw, 32px); }
+    .bg-crumb { font-size: 0.8rem; color: var(--slate); margin-bottom: 1.2rem; }
+    .bg-crumb a, .bg-jobs a, .bg-other a { color: var(--teal); text-decoration: underline; text-underline-offset: 3px; }
+    .bg-hero h1 { font-size: clamp(1.7rem, 4vw, 2.4rem); letter-spacing: 0.04em; }
+    .bg-lead { color: var(--slate); margin-top: 0.8rem; line-height: 2; }
+    .bg-jobs { margin-top: 0.9rem; font-size: 0.88rem; line-height: 2; display: flex; flex-wrap: wrap; gap: 0 1.1rem; }
+    .bg-jobs b, .bg-other b { flex-basis: 100%; }
+    .bg-body { padding-top: 0; }
+    .bg-job { margin-top: 2.8rem; scroll-margin-top: 90px; }
+    .bg-job h2 { font-size: clamp(1.15rem, 2.6vw, 1.4rem); padding-bottom: 0.5rem; border-bottom: 2px solid var(--teal); }
+    .bg-other { margin-top: 3.4rem; font-size: 0.9rem; line-height: 2; display: flex; flex-wrap: wrap; gap: 0 1.2rem; }
+    .bc-cta { background: var(--ink); color: var(--paper); text-align: center; }
+    .bc-cta p { margin: 1rem 0 1.6rem; color: #AEB6C2; line-height: 1.9; }
+    .site-footer { background: var(--ink); color: var(--paper); padding-top: clamp(40px, 6vw, 64px); border-top: 1px solid var(--hairline-on-dark); }
+    .footer-inner { display: grid; gap: 28px; padding-bottom: 40px; }
+    .footer-meta { color: #AEB6C2; font-size: 0.82rem; line-height: 1.9; }
+    .footer-base { border-top: 1px solid var(--hairline-on-dark); padding-block: 1.6rem; }
+    .footer-base small { color: var(--slate-mute); letter-spacing: 0.06em; }
+  </style>
+</Layout>
