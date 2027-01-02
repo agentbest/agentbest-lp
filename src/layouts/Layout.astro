@@ -12,6 +12,8 @@ export interface Props {
   image?: string;
   /** false で右下のチャット相談を出さない */
   chat?: boolean;
+  /** 最初に見える大きい画像。先に読み込ませる（トップのヒーローなど） */
+  preloadImage?: string;
 }
 const {
   title = '株式会社エージェントベスト｜20代・30代ハイクラスのための転職エージェント',
@@ -19,7 +21,11 @@ const {
   noindex = false,
   image,
   chat = true,
+  preloadImage,
 } = Astro.props;
+
+const fontCss =
+  'https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@400;500;600;700&family=Noto+Sans+JP:wght@300;400;500;700&display=swap';
 
 // 右下のチャット相談：相談フォームのページと、採用企業向けのページには出さない
 const showChat = chat && !/^\/(consultation|business|contact)(\/|$)/.test(Astro.url.pathname);
@@ -66,10 +72,11 @@ const ogImage = new URL(image || '/ogp/home.png', Astro.site).href;
     <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@400;500;600;700;800&family=Noto+Sans+JP:wght@300;400;500;700&display=swap"
-      rel="stylesheet"
-    />
+    {preloadImage && <link rel="preload" as="image" href={preloadImage} fetchpriority="high" />}
+    {/* フォントのCSSは圧縮後でも約250KBあり、普通に読むと描画が止まる。media="print" で読み始め、届いたら all に切り替える。
+        届くまでは端末のフォントで文字が先に出る（display=swap）。太さは実際に使っているものだけ（明朝の800は未使用） */}
+    <link rel="stylesheet" href={fontCss} media="print" onload="this.onload=null;this.media='all'" />
+    <noscript><link rel="stylesheet" href={fontCss} /></noscript>
     <!-- Google Analytics 4 -->
     <script is:inline async src="https://www.googletagmanager.com/gtag/js?id=G-1XXMP8Y1B4"></script>
     <script is:inline>
